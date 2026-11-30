@@ -37,7 +37,7 @@ for(let i=0;i<Math.floor(L/1.25);i++){if(rackRegistry.length>=3 && i%2===0){cons
 g.position.set(x,0,z);if(turn)g.rotation.y=Math.PI/2;g.userData={x,z,len,depth,axis};rackRegistry.push(g);scene.add(g);return g}
 // Bố cục bám sơ đồ tay: ba đoạn nối tiếp dọc kho; các kệ ngang ngắn, không tạo các lối kệ dài song song.
 // KHÚC 1 · Một kệ dọc sát trái, một kệ ngang phía trên bên phải, một kệ ngang phía dưới bên trái. Lối trống ở cuối thông sang khúc 2.
-rack(-5.35,8.05,5.4,1.10,'z',10);rack(4.40,5.9,6.4,1.10,'x',12);rack(-3.85,14.3,4.1,1.10,'x',8);
+rack(-5.35,8.05,5.4,1.10,'z',10);rack(5.40,5.9,4.4,1.10,'x',8);rack(-3.85,14.3,4.1,1.10,'x',8);
 // KHÚC 2 · Theo sơ đồ: ba kệ ngang phía trên-trái, ba đoạn kệ dọc bên phải, một kệ dọc dưới-trái và ba kệ ngang dưới-phải.
 rack(-3.65,-12.8,4.5,1.05,'x',8);rack(-3.65,-10.2,4.5,1.05,'x',8);rack(-3.65,-7.6,4.5,1.05,'x',8);
 rack(7.35,-12.9,1.3,1.0,'z',4);rack(7.35,-11.4,1.3,1.0,'z',4);rack(7.35,-9.9,1.3,1.0,'z',4);
