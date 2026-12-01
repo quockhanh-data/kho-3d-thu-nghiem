@@ -28,7 +28,7 @@ rack(-5.35,8.05,5.4,1.10,'z',10);rack(5.40,5.9,4.4,1.10,'x',8);rack(-3.85,14.3,4
 const demoDrawers=rackRegistry[0],drawerWhite=mat('#edece4'),drawerColors=['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'],drawerLabel=mat('#e4c568'),drawerHandle=mat('#a5aeb1');
 for(const level of [1,2,3]){const deckY=.28+level*.57;for(let column=0;column<13;column++){const x=-2.49+column*.415;for(let row=0;row<3;row++){const y=deckY+.125+row*.145;const drawer=new THREE.Mesh(new THREE.BoxGeometry(.38,.135,.70),row===2?mat(drawerColors[column%drawerColors.length]):drawerWhite);drawer.position.set(x,y,0);drawer.castShadow=true;demoDrawers.add(drawer);const label=new THREE.Mesh(new THREE.BoxGeometry(.18,.022,.012),drawerLabel);label.position.set(x,y+.03,.356);demoDrawers.add(label);const handle=new THREE.Mesh(new THREE.TorusGeometry(.035,.007,6,16,Math.PI),drawerHandle);handle.position.set(x,y-.012,.365);handle.rotation.z=Math.PI;demoDrawers.add(handle)}}}
 // KHÚC 2 · Theo sơ đồ: ba kệ ngang phía trên-trái, ba đoạn kệ dọc bên phải, một kệ dọc dưới-trái và ba kệ ngang dưới-phải.
-rack(-2.4,-12.8,7.0,1.05,'x',14);rack(-2.4,-10.2,7.0,1.05,'x',14);rack(-2.4,-7.6,7.0,1.05,'x',14);
+rack(-2.4,-12.8,7.0,1.45,'x',14);rack(-2.4,-10.2,7.0,1.45,'x',14);rack(-2.4,-7.6,7.0,1.45,'x',14);
 rack(7.35,-12.9,1.3,1.0,'z',4);rack(7.35,-11.4,1.3,1.0,'z',4);rack(7.35,-9.9,1.3,1.0,'z',4);
 rack(-5.35,2.9,4.8,1.1,'z',8);rack(4.2,1.45,6.0,1.05,'x',8);rack(4.2,3.15,6.0,1.05,'x',8);rack(4.2,4.6,6.0,1.05,'x',8);// KHÚC 3 · Kho lạnh: ba dãy kệ ngang bên trái và một dãy kệ dài sát tường phải, theo ảnh.
 rack(-3.35,-21.85,4.9,1.08,'x',8);rack(-3.35,-19.65,4.9,1.08,'x',8);rack(-3.35,-17.45,4.9,1.08,'x',8);rack(7.35,-18.65,9.2,1.10,'z',8);
