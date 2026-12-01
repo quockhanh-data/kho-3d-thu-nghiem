@@ -24,7 +24,7 @@ function door(x,z,rot=0){const g=new THREE.Group();const panel=new THREE.Mesh(ne
 const {rackRegistry,rack}=taoKeHang({THREE,scene,steel,beam,binMat,dark,boxMat,mat});
 // Bố cục bám sơ đồ tay: ba đoạn nối tiếp dọc kho; các kệ ngang ngắn, không tạo các lối kệ dài song song.
 // KHÚC 1 · Một kệ dọc sát trái, một kệ ngang phía trên bên phải, một kệ ngang phía dưới bên trái. Lối trống ở cuối thông sang khúc 2.
-rack(-5.35,8.05,5.4,1.10,'z',10);rack(5.40,5.9,4.4,1.10,'x',8);rack(-3.85,14.3,4.1,1.10,'x',8);
+rack(-5.35,8.40,5.4,1.10,'z',10);rack(5.40,5.9,4.4,1.10,'x',8);rack(-3.85,14.3,4.1,1.10,'x',8);
 // Hộp nhựa minh họa theo ảnh: tầng 2, 3, 4, tính từ dưới lên.
 const demoDrawers=rackRegistry[0],drawerWhite=mat('#edece4'),drawerColors=['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'],drawerLabel=mat('#e4c568'),drawerHandle=mat('#a5aeb1');
 for(const level of [1,2,3]){const deckY=.28+level*.57;for(let column=0;column<13;column++){const x=-2.49+column*.415;for(let row=0;row<3;row++){const y=deckY+.125+row*.145;const drawer=new THREE.Mesh(new THREE.BoxGeometry(.38,.135,.70),row===2?mat(drawerColors[column%drawerColors.length]):drawerWhite);drawer.position.set(x,y,0);drawer.castShadow=true;demoDrawers.add(drawer);const label=new THREE.Mesh(new THREE.BoxGeometry(.18,.022,.012),drawerLabel);label.position.set(x,y+.03,.356);demoDrawers.add(label);const handle=new THREE.Mesh(new THREE.TorusGeometry(.035,.007,6,16,Math.PI),drawerHandle);handle.position.set(x,y-.012,.365);handle.rotation.z=Math.PI;demoDrawers.add(handle)}}}
