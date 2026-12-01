@@ -8,7 +8,29 @@ const camera=new THREE.PerspectiveCamera(42,innerWidth/(innerHeight-76),.1,150);
 const renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;
 const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,0,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.49;controls.enablePan=true;controls.screenSpacePanning=true;controls.minDistance=1.5;controls.maxDistance=85;controls.zoomToCursor=true;controls.mouseButtons.LEFT=THREE.MOUSE.ROTATE;controls.mouseButtons.RIGHT=THREE.MOUSE.PAN;controls.rotateSpeed=1.2;controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
 scene.add(new THREE.HemisphereLight(0xffffff,0x87937f,2));const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(-10,22,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);scene.add(sun);
-const mat=(c,r=.82)=>new THREE.MeshStandardMaterial({color:c,roughness:r});const floorMat=mat('#6c8274'),wallMat=mat('#e8dfcf'),steel=mat('#174f7a'),beam=mat('#2472a6'),binMat=mat('#315bcb'),dark=mat('#172d48'),boxMat=mat('#b99669'),deskMat=mat('#c99350');
+function createFloorPixelTexture(){
+  const c=document.createElement('canvas');
+  c.width=128;c.height=128;
+  const ctx=c.getContext('2d');
+  ctx.fillStyle='#6b8173';
+  ctx.fillRect(0,0,128,128);
+  ctx.fillStyle='rgba(255,255,255,0.035)';
+  ctx.fillRect(4,4,120,120);
+  ctx.strokeStyle='rgba(235,245,240,0.20)';
+  ctx.lineWidth=3;
+  ctx.beginPath();ctx.moveTo(0,1.5);ctx.lineTo(128,1.5);ctx.moveTo(1.5,0);ctx.lineTo(1.5,128);ctx.stroke();
+  ctx.strokeStyle='rgba(24,42,33,0.16)';
+  ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(0,127);ctx.lineTo(128,127);ctx.moveTo(127,0);ctx.lineTo(127,128);ctx.stroke();
+  const tex=new THREE.CanvasTexture(c);
+  tex.wrapS=THREE.RepeatWrapping;
+  tex.wrapT=THREE.RepeatWrapping;
+  tex.repeat.set(14/0.5,38.45/0.5);
+  tex.colorSpace=THREE.SRGBColorSpace;
+  tex.anisotropy=8;
+  return tex;
+}
+const mat=(c,r=.82)=>new THREE.MeshStandardMaterial({color:c,roughness:r});const floorMat=new THREE.MeshStandardMaterial({map:createFloorPixelTexture(),roughness:.85}),wallMat=mat('#e8dfcf'),steel=mat('#174f7a'),beam=mat('#2472a6'),binMat=mat('#315bcb'),dark=mat('#172d48'),boxMat=mat('#b99669'),deskMat=mat('#c99350');
 const floor=new THREE.Mesh(new THREE.BoxGeometry(14,.18,38.45),floorMat);floor.position.set(1,-.1,-4.225);floor.receiveShadow=true;scene.add(floor);
 // Ba khúc theo chiều dài kho, tách rõ bằng hai vạch ngang trên sàn như sơ đồ tay.
 const coldPanelMat=mat('#cfdee5');
@@ -89,74 +111,73 @@ function lightRack(r){
     if(!Array.isArray(o.material)&&o.material.emissive){o.material.emissive.set('#fbbf24');o.material.emissiveIntensity=.35}
   });
 }
-const NAV_BOUNDS={minX:-5.62,maxX:7.62,minZ:-23.08,maxZ:14.62,step:0.16};
+const PIXEL_GRID={x0:-6.0,zTop:15.0,step:0.5,cols:28,rows:77};
 function getWarehouseObstacles(){
   const obs=[
-    {x0:-6.0,x1:-4.8,z0:5.24,z1:5.46,pad:0.22},
-    {x0:-2.8,x1:8.0,z0:5.24,z1:5.46,pad:0.22},
-    {x0:-6.0,x1:3.15,z0:-13.91,z1:-13.69,pad:0.22},
-    {x0:4.45,x1:8.0,z0:-13.91,z1:-13.69,pad:0.22},
-    {x0:4.33,x1:4.57,z0:-13.80,z1:-12.50,pad:0.20},
-    {x0:-0.35,x1:2.15,z0:-0.90,z1:0.80,pad:0.24}
+    {x0:-6.0,x1:-4.8,z0:5.24,z1:5.46,pad:0.16},
+    {x0:-2.8,x1:8.0,z0:5.24,z1:5.46,pad:0.16},
+    {x0:-6.0,x1:3.15,z0:-13.91,z1:-13.69,pad:0.16},
+    {x0:4.45,x1:8.0,z0:-13.91,z1:-13.69,pad:0.16},
+    {x0:4.33,x1:4.57,z0:-13.80,z1:-12.50,pad:0.14},
+    {x0:-0.35,x1:2.15,z0:-0.90,z1:0.80,pad:0.16}
   ];
   for(const r of racks){
     const hx=(r.axis==='x'?r.len:r.depth)/2,hz=(r.axis==='x'?r.depth:r.len)/2;
-    obs.push({x0:r.x-hx,x1:r.x+hx,z0:r.z-hz,z1:r.z+hz,pad:0.18});
+    obs.push({x0:r.x-hx,x1:r.x+hx,z0:r.z-hz,z1:r.z+hz,pad:0.14});
   }
   return obs;
 }
+function cellCenter(cx,rz){
+  return{x:PIXEL_GRID.x0+(cx+0.5)*PIXEL_GRID.step,z:PIXEL_GRID.zTop-(rz+0.5)*PIXEL_GRID.step};
+}
+function worldToCell(x,z){
+  const cx=Math.max(1,Math.min(PIXEL_GRID.cols-2,Math.floor((x-PIXEL_GRID.x0)/PIXEL_GRID.step)));
+  const rz=Math.max(1,Math.min(PIXEL_GRID.rows-2,Math.floor((PIXEL_GRID.zTop-z)/PIXEL_GRID.step)));
+  return[cx,rz];
+}
 function isPointBlocked(x,z,obs){
-  if(x<NAV_BOUNDS.minX||x>NAV_BOUNDS.maxX||z<NAV_BOUNDS.minZ||z>NAV_BOUNDS.maxZ)return true;
+  if(x<-5.55||x>7.55||z<-23.05||z>14.55)return true;
   for(const o of obs){
     if(x>=o.x0-o.pad&&x<=o.x1+o.pad&&z>=o.z0-o.pad&&z<=o.z1+o.pad)return true;
   }
   return false;
 }
-function isSegmentClear(ax,az,bx,bz,obs){
-  const dist=Math.hypot(bx-ax,bz-az),steps=Math.max(2,Math.ceil(dist/0.08));
-  for(let i=0;i<=steps;i++){
-    const t=i/steps;
-    if(isPointBlocked(ax+(bx-ax)*t,az+(bz-az)*t,obs))return false;
-  }
-  return true;
-}
 function buildNavGrid(obs){
-  const {minX,maxX,minZ,maxZ,step}=NAV_BOUNDS;
-  const cols=Math.floor((maxX-minX)/step)+1,rows=Math.floor((maxZ-minZ)/step)+1;
+  const {cols,rows}=PIXEL_GRID;
   const blocked=new Uint8Array(cols*rows);
   for(let rz=0;rz<rows;rz++){
-    const z=minZ+rz*step;
     for(let cx=0;cx<cols;cx++){
-      if(isPointBlocked(minX+cx*step,z,obs))blocked[rz*cols+cx]=1;
+      const {x,z}=cellCenter(cx,rz);
+      if(isPointBlocked(x,z,obs))blocked[rz*cols+cx]=1;
     }
   }
-  return{cols,rows,blocked,minX,minZ,step};
+  return{cols,rows,blocked};
 }
 function snapGridCell(x,z,grid){
-  let cx=Math.max(0,Math.min(grid.cols-1,Math.round((x-grid.minX)/grid.step)));
-  let cz=Math.max(0,Math.min(grid.rows-1,Math.round((z-grid.minZ)/grid.step)));
-  if(!grid.blocked[cz*grid.cols+cx])return[cx,cz];
-  for(let rad=1;rad<=12;rad++){
+  const [cx,rz]=worldToCell(x,z);
+  if(!grid.blocked[rz*grid.cols+cx])return[cx,rz];
+  for(let rad=1;rad<=8;rad++){
     for(let dz=-rad;dz<=rad;dz++){
       for(let dx=-rad;dx<=rad;dx++){
         if(Math.abs(dx)!==rad&&Math.abs(dz)!==rad)continue;
-        const nx=cx+dx,nz=cz+dz;
+        const nx=cx+dx,nz=rz+dz;
         if(nx>=0&&nx<grid.cols&&nz>=0&&nz<grid.rows&&!grid.blocked[nz*grid.cols+nx])return[nx,nz];
       }
     }
   }
-  return[cx,cz];
+  return[cx,rz];
 }
-function findAStarPath(start,goal,grid){
+function findPixelPath(start,goal,grid){
   const [sx,sz]=snapGridCell(start.x,start.z,grid);
   const [gx,gz]=snapGridCell(goal.x,goal.z,grid);
-  const total=grid.cols*grid.rows,startIdx=sz*grid.cols+sx,goalIdx=gz*grid.cols+gx;
-  const gScore=new Float32Array(total).fill(Infinity);
-  const cameFrom=new Int32Array(total).fill(-1);
-  const closed=new Uint8Array(total);
+  const totalStates=grid.cols*grid.rows*4;
+  const gScore=new Float32Array(totalStates).fill(Infinity);
+  const cameFrom=new Int32Array(totalStates).fill(-1);
+  const closed=new Uint8Array(totalStates);
+  const dirs=[[1,0],[-1,0],[0,1],[0,-1]];
   const heap=[];
-  const push=(idx,f)=>{
-    heap.push([idx,f]);
+  const push=(state,f)=>{
+    heap.push([state,f]);
     let i=heap.length-1;
     while(i>0){
       const p=(i-1)>>1;
@@ -181,204 +202,114 @@ function findAStarPath(start,goal,grid){
     }
     return top;
   };
-  gScore[startIdx]=0;
-  push(startIdx,Math.hypot(gx-sx,gz-sz));
-  const dirs=[[1,0,1],[-1,0,1],[0,1,1],[0,-1,1],[1,1,Math.SQRT2],[1,-1,Math.SQRT2],[-1,1,Math.SQRT2],[-1,-1,Math.SQRT2]];
-  let found=false;
+  const h=(cx,rz)=>Math.abs(gx-cx)+Math.abs(gz-rz);
+  const startCell=sz*grid.cols+sx;
+  for(let d=0;d<4;d++){
+    const s=startCell*4+d;
+    gScore[s]=0;
+    push(s,h(sx,sz));
+  }
+  let endState=-1;
   while(heap.length){
     const [cur]=pop();
-    if(cur===goalIdx){found=true;break}
     if(closed[cur])continue;
     closed[cur]=1;
-    const cx=cur%grid.cols,cz=(cur/grid.cols)|0;
-    for(const [dx,dz,cost] of dirs){
+    const cell=(cur/4)|0,dir=cur%4;
+    const cx=cell%grid.cols,cz=(cell/grid.cols)|0;
+    if(cx===gx&&cz===gz){endState=cur;break}
+    for(let nd=0;nd<4;nd++){
+      const [dx,dz]=dirs[nd];
       const nx=cx+dx,nz=cz+dz;
       if(nx<0||nx>=grid.cols||nz<0||nz>=grid.rows)continue;
-      const nIdx=nz*grid.cols+nx;
-      if(closed[nIdx]||grid.blocked[nIdx])continue;
-      if(dx!==0&&dz!==0&&(grid.blocked[cz*grid.cols+nx]||grid.blocked[nz*grid.cols+cx]))continue;
-      const ng=gScore[cur]+cost;
-      if(ng<gScore[nIdx]){
-        cameFrom[nIdx]=cur;
-        gScore[nIdx]=ng;
-        push(nIdx,ng+Math.hypot(gx-nx,gz-nz));
+      const nCell=nz*grid.cols+nx;
+      if(grid.blocked[nCell])continue;
+      const nState=nCell*4+nd;
+      if(closed[nState])continue;
+      const ng=gScore[cur]+1+(nd!==dir?0.35:0);
+      if(ng<gScore[nState]){
+        cameFrom[nState]=cur;
+        gScore[nState]=ng;
+        push(nState,ng+h(nx,nz));
       }
     }
   }
-  if(!found)return null;
-  const raw=[];
-  let cur=goalIdx;
+  if(endState===-1)return null;
+  const cells=[];
+  let cur=endState;
   while(cur!==-1){
-    const cx=cur%grid.cols,cz=(cur/grid.cols)|0;
-    raw.push(new THREE.Vector3(grid.minX+cx*grid.step,.042,grid.minZ+cz*grid.step));
+    const cell=(cur/4)|0;
+    const cx=cell%grid.cols,cz=(cell/grid.cols)|0;
+    const {x,z}=cellCenter(cx,cz);
+    cells.push(new THREE.Vector3(x,.028,z));
     cur=cameFrom[cur];
   }
-  raw.reverse();
-  raw[0]=new THREE.Vector3(start.x,.042,start.z);
-  raw[raw.length-1]=new THREE.Vector3(goal.x,.042,goal.z);
-  return raw;
+  cells.reverse();
+  return cells;
 }
-function smoothRoutePoints(raw,obs){
-  if(!raw||raw.length<2)return raw||[];
-  const simplified=[raw[0]];
-  let i=0;
-  while(i<raw.length-1){
-    let furthest=i+1;
-    for(let j=raw.length-1;j>i+1;j--){
-      if(isSegmentClear(raw[i].x,raw[i].z,raw[j].x,raw[j].z,obs)){furthest=j;break}
-    }
-    simplified.push(raw[furthest]);
-    i=furthest;
-  }
-  if(simplified.length<3)return simplified;
-  const curved=[simplified[0]];
-  for(let k=1;k<simplified.length-1;k++){
-    const prev=simplified[k-1],curr=simplified[k],next=simplified[k+1];
-    const v1=prev.clone().sub(curr),v2=next.clone().sub(curr);
-    const d1=v1.length(),d2=v2.length();
-    if(d1<.05||d2<.05){curved.push(curr);continue}
-    v1.normalize();v2.normalize();
-    if(v1.dot(v2)<-0.995){curved.push(curr);continue}
-    let cut=Math.min(0.75,d1*0.42,d2*0.42);
-    while(cut>0.12){
-      const p1=curr.clone().addScaledVector(v1,cut);
-      const p2=curr.clone().addScaledVector(v2,cut);
-      const mid=p1.clone().add(p2).multiplyScalar(0.25).addScaledVector(curr,0.5);
-      if(!isPointBlocked(mid.x,mid.z,obs))break;
-      cut*=0.65;
-    }
-    const p1=curr.clone().addScaledVector(v1,cut),p2=curr.clone().addScaledVector(v2,cut);
-    const bez=new THREE.QuadraticBezierCurve3(p1,curr,p2);
-    const segPts=bez.getPoints(10);
-    for(const pt of segPts)curved.push(pt);
-  }
-  curved.push(simplified[simplified.length-1]);
-  return curved;
-}
-function getApproachCandidates(r,item,boxWorldPos){
-  const hx=(r.axis==='x'?r.len:r.depth)/2,hz=(r.axis==='x'?r.depth:r.len)/2,off=0.62;
-  const bz=boxWorldPos?boxWorldPos.z:r.z,bx=boxWorldPos?boxWorldPos.x:r.x;
-  const cand=[];
+function getApproachCandidates(r,item){
+  const hx=(r.axis==='x'?r.len:r.depth)/2,hz=(r.axis==='x'?r.depth:r.len)/2,off=0.55;
+  const faces=[],ends=[];
   if(r.axis==='z'){
-    const front={x:r.x+hx+off,z:bz,facePos:new THREE.Vector3(r.x+hx,1.5,bz)};
-    const back={x:r.x-hx-off,z:bz,facePos:new THREE.Vector3(r.x-hx,1.5,bz)};
-    if(item?.face==='sau')cand.push(back,front);else cand.push(front,back);
-    cand.push({x:r.x,z:r.z+hz+off,facePos:new THREE.Vector3(r.x,1.5,r.z+hz)},{x:r.x,z:r.z-hz-off,facePos:new THREE.Vector3(r.x,1.5,r.z-hz)});
+    const front={x:r.x+hx+off,z:r.z};
+    const back={x:r.x-hx-off,z:r.z};
+    if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
+    ends.push({x:r.x,z:r.z+hz+off},{x:r.x,z:r.z-hz-off});
   }else{
-    const front={x:bx,z:r.z+hz+off,facePos:new THREE.Vector3(bx,1.5,r.z+hz)};
-    const back={x:bx,z:r.z-hz-off,facePos:new THREE.Vector3(bx,1.5,r.z-hz)};
-    if(item?.face==='sau')cand.push(back,front);else cand.push(front,back);
-    cand.push({x:r.x-hx-off,z:r.z,facePos:new THREE.Vector3(r.x-hx,1.5,r.z)},{x:r.x+hx+off,z:r.z,facePos:new THREE.Vector3(r.x+hx,1.5,r.z)});
+    const front={x:r.x,z:r.z+hz+off};
+    const back={x:r.x,z:r.z-hz-off};
+    if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
+    ends.push({x:r.x-hx-off,z:r.z},{x:r.x+hx+off,z:r.z});
   }
-  return cand;
+  return{faces,ends};
 }
-function routePoints(r,item,boxWorldPos){
-  const start=new THREE.Vector3(3.8,.042,14.05);
+function routePoints(r,item){
+  const start={x:3.75,z:14.25};
   const obs=getWarehouseObstacles(),grid=buildNavGrid(obs);
-  const cands=getApproachCandidates(r,item,boxWorldPos).filter(c=>!isPointBlocked(c.x,c.z,obs));
-  let bestPath=null,bestGoal=null,bestLen=Infinity;
-  for(const c of cands){
-    const raw=findAStarPath(start,c,grid);
-    if(!raw)continue;
-    let len=0;
-    for(let i=1;i<raw.length;i++)len+=raw[i].distanceTo(raw[i-1]);
-    if(len<bestLen){bestLen=len;bestPath=raw;bestGoal=c;if(item?.face&&c===cands[0])break}
-  }
-  if(!bestPath){
-    const fallback=getApproachCandidates(r,item,boxWorldPos)[0];
-    const raw=findAStarPath(start,fallback,grid)||[start,new THREE.Vector3(fallback.x,.042,fallback.z)];
-    bestPath=raw;bestGoal=fallback;
-  }
-  return{points:smoothRoutePoints(bestPath,obs),goal:bestGoal};
+  const {faces,ends}=getApproachCandidates(r,item);
+  const tryGroup=group=>{
+    let best=null,bestGoal=null,bestScore=Infinity;
+    for(const c of group){
+      if(isPointBlocked(c.x,c.z,obs))continue;
+      const path=findPixelPath(start,c,grid);
+      if(!path)continue;
+      const score=path.length;
+      if(score<bestScore){
+        bestScore=score;best=path;bestGoal=c;
+        if(item?.face&&c===group[0])break;
+      }
+    }
+    return best?{points:best,goal:bestGoal}:null;
+  };
+  const faceRes=tryGroup(faces);
+  if(faceRes)return faceRes;
+  const endRes=tryGroup(ends);
+  if(endRes)return endRes;
+  return null;
 }
-function createChevronTexture(){
+function createPixelTileTexture(){
   const c=document.createElement('canvas');
-  c.width=256;c.height=128;
+  c.width=128;c.height=128;
   const ctx=c.getContext('2d');
-  const bg=ctx.createLinearGradient(0,0,0,128);
-  bg.addColorStop(0,'rgba(34,211,238,0)');
-  bg.addColorStop(0.14,'rgba(34,211,238,0.85)');
-  bg.addColorStop(0.24,'rgba(6,182,212,0.42)');
-  bg.addColorStop(0.76,'rgba(6,182,212,0.42)');
-  bg.addColorStop(0.86,'rgba(34,211,238,0.85)');
-  bg.addColorStop(1,'rgba(34,211,238,0)');
-  ctx.fillStyle=bg;
-  ctx.fillRect(0,0,256,128);
+  ctx.fillStyle='rgba(6,182,212,0.52)';
+  ctx.beginPath();
+  ctx.roundRect(6,6,116,116,18);
+  ctx.fill();
+  ctx.strokeStyle='rgba(165,243,252,0.95)';
+  ctx.lineWidth=8;
+  ctx.stroke();
   ctx.strokeStyle='rgba(255,255,255,0.96)';
-  ctx.lineWidth=14;
+  ctx.lineWidth=12;
   ctx.lineCap='round';
   ctx.lineJoin='round';
-  for(const cx of [52,180]){
-    ctx.beginPath();
-    ctx.moveTo(cx-26,34);
-    ctx.lineTo(cx+22,64);
-    ctx.lineTo(cx-26,94);
-    ctx.stroke();
-  }
+  ctx.beginPath();
+  ctx.moveTo(46,36);
+  ctx.lineTo(84,64);
+  ctx.lineTo(46,92);
+  ctx.stroke();
   const tex=new THREE.CanvasTexture(c);
-  tex.wrapS=THREE.RepeatWrapping;
-  tex.wrapT=THREE.ClampToEdgeWrapping;
   tex.colorSpace=THREE.SRGBColorSpace;
   tex.anisotropy=8;
   return tex;
-}
-function createGlowBandTexture(){
-  const c=document.createElement('canvas');
-  c.width=64;c.height=128;
-  const ctx=c.getContext('2d');
-  const g=ctx.createLinearGradient(0,0,0,128);
-  g.addColorStop(0,'rgba(34,211,238,0)');
-  g.addColorStop(0.3,'rgba(34,211,238,0.22)');
-  g.addColorStop(0.5,'rgba(103,232,249,0.34)');
-  g.addColorStop(0.7,'rgba(34,211,238,0.22)');
-  g.addColorStop(1,'rgba(34,211,238,0)');
-  ctx.fillStyle=g;
-  ctx.fillRect(0,0,64,128);
-  const tex=new THREE.CanvasTexture(c);
-  tex.wrapS=THREE.RepeatWrapping;
-  tex.wrapT=THREE.ClampToEdgeWrapping;
-  tex.colorSpace=THREE.SRGBColorSpace;
-  return tex;
-}
-function buildRibbonGeometry(pts,width,y,tileLen=0.72){
-  const clean=[pts[0]];
-  for(let i=1;i<pts.length;i++){
-    if(pts[i].distanceTo(clean[clean.length-1])>0.015)clean.push(pts[i]);
-  }
-  if(clean.length<2)return new THREE.BufferGeometry();
-  const pos=[],uvs=[],idx=[],half=width/2;
-  let dist=0;
-  for(let i=0;i<clean.length;i++){
-    if(i>0)dist+=clean[i].distanceTo(clean[i-1]);
-    const tPrev=i>0?clean[i].clone().sub(clean[i-1]).setY(0).normalize():null;
-    const tNext=i<clean.length-1?clean[i+1].clone().sub(clean[i]).setY(0).normalize():null;
-    let nx,nz,scale=1;
-    if(tPrev&&tNext){
-      const n1x=-tPrev.z,n1z=tPrev.x,n2x=-tNext.z,n2z=tNext.x;
-      const mx=n1x+n2x,mz=n1z+n2z,ml=Math.hypot(mx,mz);
-      if(ml>0.001){
-        nx=mx/ml;nz=mz/ml;
-        scale=Math.min(1.45,1/Math.max(0.5,nx*n1x+nz*n1z));
-      }else{nx=n1x;nz=n1z}
-    }else{
-      const t=tNext||tPrev;
-      nx=-t.z;nz=t.x;
-    }
-    const u=dist/tileLen;
-    pos.push(clean[i].x+nx*half*scale,y,clean[i].z+nz*half*scale);
-    pos.push(clean[i].x-nx*half*scale,y,clean[i].z-nz*half*scale);
-    uvs.push(u,0,u,1);
-    if(i<clean.length-1){
-      const b=i*2;
-      idx.push(b,b+2,b+1,b+1,b+2,b+3);
-    }
-  }
-  const geo=new THREE.BufferGeometry();
-  geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
-  geo.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));
-  geo.setIndex(idx);
-  geo.computeVertexNormals();
-  return geo;
 }
 function addFloatingBeacon(x,y,z,horizontal=false){
   const pin=new THREE.Group();
@@ -403,27 +334,37 @@ function drawRoute(r,item,box){
   clearRoute();
   let boxPos=null;
   if(box){boxPos=new THREE.Vector3();box.getWorldPosition(boxPos)}
-  const {points:pts,goal}=routePoints(r,item,boxPos);
-  if(pts.length<2)return;
-  const glowTex=createGlowBandTexture();
-  const glowMat=new THREE.MeshBasicMaterial({map:glowTex,transparent:true,depthWrite:false,side:THREE.DoubleSide});
-  routeGroup.add(new THREE.Mesh(buildRibbonGeometry(pts,0.72,0.032,1.0),glowMat));
-  const chevronTex=createChevronTexture();
-  const chevronMat=new THREE.MeshBasicMaterial({map:chevronTex,transparent:true,depthWrite:false,side:THREE.DoubleSide});
-  routeGroup.add(new THREE.Mesh(buildRibbonGeometry(pts,0.42,0.042,0.72),chevronMat));
+  const route=routePoints(r,item);
+  if(!route||route.points.length<2){toast('Chưa tìm được lối đi phù hợp đến kệ này.');return}
+  const {points:pts,goal}=route;
+  const tileTex=createPixelTileTexture();
+  const tileGeo=new THREE.PlaneGeometry(0.41,0.41);
+  const pixelTiles=[];
+  for(let i=0;i<pts.length;i++){
+    const pt=pts[i];
+    let dx,dz;
+    if(i<pts.length-1){
+      dx=pts[i+1].x-pt.x;dz=pts[i+1].z-pt.z;
+    }else{
+      dx=r.x-pt.x;dz=r.z-pt.z;
+      if(Math.abs(dx)>=Math.abs(dz)){dx=Math.sign(dx);dz=0}else{dx=0;dz=Math.sign(dz)}
+    }
+    const matTile=new THREE.MeshBasicMaterial({map:tileTex,color:'#22d3ee',transparent:true,opacity:0.55,depthWrite:false,side:THREE.DoubleSide});
+    const tile=new THREE.Mesh(tileGeo,matTile);
+    tile.position.set(pt.x,0.026,pt.z);
+    tile.rotation.set(-Math.PI/2,0,Math.atan2(-dz,dx));
+    routeGroup.add(tile);
+    pixelTiles.push({mesh:tile,mat:matTile});
+  }
   const startPt=pts[0],endPt=pts[pts.length-1];
-  const startDot=new THREE.Mesh(new THREE.CircleGeometry(0.15,32),new THREE.MeshBasicMaterial({color:'#22d3ee',side:THREE.DoubleSide}));
-  startDot.rotation.x=-Math.PI/2;startDot.position.set(startPt.x,0.048,startPt.z);routeGroup.add(startDot);
-  const startInner=new THREE.Mesh(new THREE.RingGeometry(0.21,0.27,32),new THREE.MeshBasicMaterial({color:'#a5f3fc',transparent:true,opacity:0.9,side:THREE.DoubleSide}));
-  startInner.rotation.x=-Math.PI/2;startInner.position.set(startPt.x,0.049,startPt.z);routeGroup.add(startInner);
+  const startDot=new THREE.Mesh(new THREE.CircleGeometry(0.13,32),new THREE.MeshBasicMaterial({color:'#67e8f9',side:THREE.DoubleSide}));
+  startDot.rotation.x=-Math.PI/2;startDot.position.set(startPt.x,0.036,startPt.z);routeGroup.add(startDot);
   const startPulseMat=new THREE.MeshBasicMaterial({color:'#22d3ee',transparent:true,opacity:0.85,side:THREE.DoubleSide,depthWrite:false});
   const startPulse=new THREE.Mesh(new THREE.RingGeometry(0.18,0.25,32),startPulseMat);
-  startPulse.rotation.x=-Math.PI/2;startPulse.position.set(startPt.x,0.047,startPt.z);routeGroup.add(startPulse);
-  const targetDisc=new THREE.Mesh(new THREE.CircleGeometry(0.36,32),new THREE.MeshBasicMaterial({color:'#22d3ee',transparent:true,opacity:0.24,side:THREE.DoubleSide,depthWrite:false}));
-  targetDisc.rotation.x=-Math.PI/2;targetDisc.position.set(endPt.x,0.046,endPt.z);routeGroup.add(targetDisc);
-  const targetRingMat=new THREE.MeshBasicMaterial({color:'#67e8f9',transparent:true,opacity:0.95,side:THREE.DoubleSide,depthWrite:false});
-  const targetRing=new THREE.Mesh(new THREE.RingGeometry(0.24,0.34,32),targetRingMat);
-  targetRing.rotation.x=-Math.PI/2;targetRing.position.set(endPt.x,0.050,endPt.z);routeGroup.add(targetRing);
+  startPulse.rotation.x=-Math.PI/2;startPulse.position.set(startPt.x,0.035,startPt.z);routeGroup.add(startPulse);
+  const targetRingMat=new THREE.MeshBasicMaterial({color:'#fde047',transparent:true,opacity:0.95,side:THREE.DoubleSide,depthWrite:false});
+  const targetRing=new THREE.Mesh(new THREE.RingGeometry(0.24,0.32,32),targetRingMat);
+  targetRing.rotation.x=-Math.PI/2;targetRing.position.set(endPt.x,0.038,endPt.z);routeGroup.add(targetRing);
   let beacon=null,cageMat=null;
   if(box&&boxPos){
     const bb=new THREE.Box3().setFromObject(box),size=new THREE.Vector3(),center=new THREE.Vector3();
@@ -453,7 +394,7 @@ function drawRoute(r,item,box){
     const bx=goal?(endPt.x*0.35+r.x*0.65):r.x,bz=goal?(endPt.z*0.35+r.z*0.65):r.z;
     beacon=addFloatingBeacon(bx,3.35,bz,false);
   }
-  routeAnimState={chevronTex,startPulse,startPulseMat,targetRing,targetRingMat,beacon,cageMat};
+  routeAnimState={pixelTiles,startPulse,startPulseMat,targetRing,targetRingMat,beacon,cageMat};
 }
 function showItem(item){
   const r=rackFor(item);
@@ -501,7 +442,14 @@ function animate(){
   lastAnimTime=now;
   if(highlightedBox)highlightedBox.material.emissiveIntensity=0.7+1.3*(0.5+0.5*Math.sin(now/220));
   if(routeAnimState){
-    routeAnimState.chevronTex.offset.x-=dt*1.9;
+    const tiles=routeAnimState.pixelTiles,n=tiles.length;
+    const wave=((t*12)%(n+8))-4;
+    for(let i=0;i<n;i++){
+      const dist=Math.abs(i-wave);
+      const boost=Math.max(0,1-dist/3.2);
+      tiles[i].mat.opacity=0.45+0.52*boost;
+      tiles[i].mesh.scale.setScalar(1+0.09*boost);
+    }
     const pulse=(t*0.75)%1;
     routeAnimState.startPulse.scale.setScalar(1+pulse*1.7);
     routeAnimState.startPulseMat.opacity=(1-pulse)*0.85;
