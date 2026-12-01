@@ -2,56 +2,89 @@
   {
     "code": "09TBP-KH1605",
     "name": "Nối hơi giảm 8/6",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "10",
+    "binRow": "3"
   },
   {
     "code": "09TBP-KH0137",
     "name": "Nối hơi 8/13 (Nối hơi ren 13*8)",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "11",
+    "binRow": "3"
   },
   {
     "code": "09TBP-KH0170",
     "name": "Nối hơi 10/13 (Nối hơi ren 13/10)",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "11",
+    "binRow": "2"
   },
   {
     "code": "09TBP-KH0174",
     "name": "Nối hơi 13/6 (Nối hơi ren 13*6)",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "11",
+    "binRow": "1"
   },
   {
     "code": "09TBP-KH0146",
     "name": "Nối hơi 21/8",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "12",
+    "binRow": "4"
   },
   {
     "code": "09TBP-KH0145",
     "name": "Nối hơi 21/12 (Nối hơi ren 12*21)",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "12",
+    "binRow": "3"
   },
   {
     "code": "09TBP-KH0147",
     "name": "Nối hơi 21/16",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "12",
+    "binRow": "2"
   },
   {
     "code": "09TBP-KH2657",
     "name": "Nối hơi chữ Y 10/8 (ren 10)",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "12",
+    "binRow": "1"
   },
   {
     "code": "09TBP-KH1970",
     "name": "Nối hơi chữ Y 6/13",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "13",
+    "binRow": "3"
   },
   {
     "code": "09TBP-KH1149",
     "name": "Nối hơi chữ Y 8/13",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "13",
+    "binRow": "2"
   },
   {
     "code": "09TBP-KH0127",
     "name": "Co nối hơi 13.1/10",
-    "rack": "A01"
+    "rack": "A01",
+    "level": 4,
+    "bin": "13",
+    "binRow": "1"
   }
 ]
