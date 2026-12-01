@@ -1,8 +1,11 @@
 // Tạo khung kệ, tầng kệ và các khay nhựa.
 export function taoKeHang({THREE,scene,steel,beam,binMat,dark,boxMat,mat}) {
 const rackRegistry=[];
+// Dùng chung hình khối và vật liệu để vẽ nhiều bộ phận khay trong ít lượt hơn.
+const unitBox=new THREE.BoxGeometry(1,1,1), labelYellow=mat('#e6cc75'), labelPink=mat('#eaa19b');
 function rack(x,z,len,depth,axis='z',bins=9,opts={}){
-  const g=new THREE.Group();
+  const g=new THREE.Group(),batches=new Map();
+  function addBatch(material,w,h,d,x,y,z){let matrices=batches.get(material);if(!matrices){matrices=[];batches.set(material,matrices)}const matrix=new THREE.Matrix4();matrix.compose(new THREE.Vector3(x,y,z),new THREE.Quaternion(),new THREE.Vector3(w,h,d));matrices.push(matrix)}
   const turn=axis==='z',L=len,D=depth;
   const style=opts.style??(rackRegistry.length<3?'frame':rackRegistry.length<=5?'doubleBins':'simpleBins');
   const levels=opts.levels??5,levelStep=opts.levelStep??.57,baseY=opts.baseY??.28,postH=opts.postH??3.15;
@@ -21,11 +24,13 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
       const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail);
       const divider=new THREE.Mesh(new THREE.BoxGeometry(L-.18,.47,.09),dark);divider.position.set(0,y+.29,0);g.add(divider);
       const bw=colPitch-.035;
-      for(const face of [-1,1])for(let row=0;row<2;row++){const base=y+.10+row*.225;for(let i=0;i<totalCols;i++){const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);const makePart=(w,h,d,px,py,pz,color)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),color);m.position.set(px,py,pz);g.add(m)};const inner=face*.10,front=face*(D*.46),mid=(inner+front)/2,depth=Math.abs(front-inner);makePart(bw,.035,depth,bx,base,mid,binMat);makePart(bw,.18,.035,bx,base+.09,inner,binMat);for(const side of [-1,1])makePart(.025,.18,depth,bx+side*(bw/2-.012),base+.09,mid,binMat);makePart(bw,.055,.035,bx,base+.035,front,binMat);makePart(bw*.76,.023,.012,bx,base+.052,front+face*.022,mat(i%2?'#e6cc75':'#eaa19b'))}}
+      for(const face of [-1,1])for(let row=0;row<2;row++){const base=y+.10+row*.225;for(let i=0;i<totalCols;i++){const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);const makePart=(w,h,d,px,py,pz,color)=>addBatch(color,w,h,d,px,py,pz);const inner=face*.10,front=face*(D*.46),mid=(inner+front)/2,depth=Math.abs(front-inner);makePart(bw,.035,depth,bx,base,mid,binMat);makePart(bw,.18,.035,bx,base+.09,inner,binMat);for(const side of [-1,1])makePart(.025,.18,depth,bx+side*(bw/2-.012),base+.09,mid,binMat);makePart(bw,.055,.035,bx,base+.035,front,binMat);makePart(bw*.76,.023,.012,bx,base+.052,front+face*.022,(i%2?labelYellow:labelPink))}}
     }else if(style==='simpleBins'){
       for(const row of [-1,1]){const n=Math.max(3,Math.round(bins/2));for(let i=0;i<n;i++){const bw=(L-.24)/n-.045;const bx=-L/2+.12+(i+.5)*(L-.24)/n;const b=new THREE.Mesh(new THREE.BoxGeometry(bw,.34,D*.43),binMat);b.position.set(bx,y+.27,row*D*.245);b.castShadow=true;g.add(b);const front=new THREE.Mesh(new THREE.BoxGeometry(bw*.88,.035,.035),mat(i%3===0?'#f1ca62':'#e6a456'));front.position.set(bx,y+.22,row*D*.46);g.add(front);const inner=new THREE.Mesh(new THREE.BoxGeometry(bw*.78,.08,D*.30),dark);inner.position.set(bx,y+.37,row*D*.245);g.add(inner)}}
     }
   }
+  // Mỗi nhóm cùng màu chỉ cần một đối tượng vẽ cho toàn bộ khay của kệ.
+  for(const [material,matrices] of batches){const mesh=new THREE.InstancedMesh(unitBox,material,matrices.length);matrices.forEach((matrix,i)=>mesh.setMatrixAt(i,matrix));mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();g.add(mesh)}
   if(hasRoof){const roof=new THREE.Mesh(new THREE.BoxGeometry(L,.10,D),dark);roof.position.set(0,opts.roofY??3.16,0);roof.castShadow=true;roof.receiveShadow=true;g.add(roof)}
   if(style==='doubleBins'){const topDeck=new THREE.Mesh(new THREE.BoxGeometry(L,.10,D),dark);topDeck.position.set(0,3.16,0);topDeck.castShadow=true;topDeck.receiveShadow=true;g.add(topDeck);for(const z of [-D/2,D/2]){const topRail=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.08),beam);topRail.position.set(0,3.16,z);g.add(topRail)}}
   if(style==='simpleBins'){for(let i=0;i<Math.floor(L/1.25);i++){if(i%2===0){const c=new THREE.Mesh(new THREE.BoxGeometry(.85,.55,.7),boxMat);c.position.set(-L/2+.6+i*1.2,3.45,0);c.castShadow=true;g.add(c)}}}
