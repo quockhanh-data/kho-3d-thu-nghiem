@@ -1,6 +1,6 @@
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js';
-import {taoKeHang} from './ke-hang.js?v=bo-cuc-ke-r-mai';
+import {taoKeHang} from './ke-hang.js?v=giao-dien-antigravity-2';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -27,21 +27,21 @@ function createFloorPixelTexture(){
   const tex=new THREE.CanvasTexture(c);
   tex.wrapS=THREE.RepeatWrapping;
   tex.wrapT=THREE.RepeatWrapping;
-  tex.repeat.set(14/0.5,47.45/0.5);
+  tex.repeat.set(14/0.5,49.45/0.5);
   tex.colorSpace=THREE.SRGBColorSpace;
   tex.anisotropy=8;
   return tex;
 }
 const mat=(c,r=.82)=>new THREE.MeshStandardMaterial({color:c,roughness:r});const floorMat=new THREE.MeshStandardMaterial({map:createFloorPixelTexture(),roughness:.85}),wallMat=mat('#e8dfcf'),steel=mat('#174f7a'),beam=mat('#2472a6'),binMat=mat('#315bcb'),dark=mat('#172d48'),boxMat=mat('#b99669'),deskMat=mat('#c99350');
-const floor=new THREE.Mesh(new THREE.BoxGeometry(14,.18,47.45),floorMat);floor.position.set(1,-.1,-8.725);floor.receiveShadow=true;scene.add(floor);
+const floor=new THREE.Mesh(new THREE.BoxGeometry(14,.18,49.45),floorMat);floor.position.set(1,-.1,-9.725);floor.receiveShadow=true;scene.add(floor);
 // Ba khúc theo chiều dài kho, tách rõ bằng hai vạch ngang trên sàn như sơ đồ tay.
 const coldPanelMat=mat('#cfdee5');
-for(const x of [-5.76,7.76]){const panel=new THREE.Mesh(new THREE.BoxGeometry(.045,4.0,9.55),coldPanelMat);panel.position.set(x,2.1,-27.62);scene.add(panel)}
-const coldEndPanel=new THREE.Mesh(new THREE.BoxGeometry(13.8,4.0,.045),coldPanelMat);coldEndPanel.position.set(1,2.1,-32.19);scene.add(coldEndPanel);
-const coldDividerPanel=new THREE.Mesh(new THREE.BoxGeometry(3.55,4.0,.045),coldPanelMat);coldDividerPanel.position.set(6.22,2.1,-22.69);scene.add(coldDividerPanel);const sectionLineMat=new THREE.MeshStandardMaterial({color:'#d5c3a4',roughness:.9});for(const z of [-22.8,5.35]){const parts=z<0?[[-1.425,9.15],[6.225,3.55]]:[[-5.4,1.2],[2.6,10.8]];for(const [x,w] of parts){const wallSeg=new THREE.Mesh(new THREE.BoxGeometry(w,4.0,.22),wallMat);wallSeg.position.set(x,2.0,z);wallSeg.castShadow=true;wallSeg.receiveShadow=true;scene.add(wallSeg)}}
+for(const x of [-5.76,7.76]){const panel=new THREE.Mesh(new THREE.BoxGeometry(.045,4.0,9.55),coldPanelMat);panel.position.set(x,2.1,-29.62);scene.add(panel)}
+const coldEndPanel=new THREE.Mesh(new THREE.BoxGeometry(13.8,4.0,.045),coldPanelMat);coldEndPanel.position.set(1,2.1,-34.19);scene.add(coldEndPanel);
+const coldDividerPanel=new THREE.Mesh(new THREE.BoxGeometry(3.55,4.0,.045),coldPanelMat);coldDividerPanel.position.set(6.22,2.1,-24.69);scene.add(coldDividerPanel);const sectionLineMat=new THREE.MeshStandardMaterial({color:'#d5c3a4',roughness:.9});for(const z of [-24.8,5.35]){const parts=z<0?[[-1.425,9.15],[6.225,3.55]]:[[-5.4,1.2],[2.6,10.8]];for(const [x,w] of parts){const wallSeg=new THREE.Mesh(new THREE.BoxGeometry(w,4.0,.22),wallMat);wallSeg.position.set(x,2.0,z);wallSeg.castShadow=true;wallSeg.receiveShadow=true;scene.add(wallSeg)}}
 const walls=new THREE.Group();scene.add(walls);function wall(x,y,z,w,h,d){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),wallMat);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;walls.add(m)}
 // End walls and side wall sections with realistic door gaps
-wall(-5.9,2.1,-21.30,.22,4.2,22.30);wall(-5.9,2.1,3.125,.22,4.2,23.75);wall(7.9,2.1,-8.725,.22,4.2,47.45);wall(1,2.1,-32.35,14,4.2,.22);wall(-1.9,2.1,14.9,8.2,4.2,.22);wall(6.5,2.1,14.9,3.0,4.2,.22);
+wall(-5.9,2.1,-23.65,.22,4.2,21.60);wall(-5.9,2.1,1.775,.22,4.2,26.45);wall(7.9,2.1,-9.725,.22,4.2,49.45);wall(1,2.1,-34.35,14,4.2,.22);wall(-1.9,2.1,14.9,8.2,4.2,.22);wall(6.5,2.1,14.9,3.0,4.2,.22);
 // doorway openings are shown by outlined gray door panels in their marked approximate places
 function door(x,z,rot=0){const g=new THREE.Group();const panel=new THREE.Mesh(new THREE.BoxGeometry(1.3,2.3,.08),mat('#9ca9b7'));panel.position.set(.65,1.15,0);panel.castShadow=true;g.add(panel);const frame=new THREE.Mesh(new THREE.BoxGeometry(1.42,2.42,.12),dark);frame.position.set(.65,1.21,0);frame.material=mat('#647488');g.add(frame);g.position.set(x,0,z);g.rotation.y=rot;scene.add(g)}
 // rack builder: five shelves, twin rows of blue open-front parts bins each level
@@ -55,45 +55,62 @@ for(const level of [1,2,3]){const deckY=.28+level*.57;for(let column=0;column<13
 // Nhãn tầng trên cột đứng của KỆ U, tính từ dưới lên.
 for(let level=1;level<=5;level++){const c=document.createElement('canvas');c.width=160;c.height=96;const ctx=c.getContext('2d');ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,160,96);ctx.fillStyle='#24333c';ctx.font='bold 62px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('U'+level,80,51);const label=new THREE.Mesh(new THREE.PlaneGeometry(.23,.14),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),side:THREE.DoubleSide}));label.position.set(2.70,.28+(level-1)*.57,.612);demoDrawers.add(label)}
 // KHÚC 2 · Kéo dài ra, chia làm 2 nửa với bàn máy tính làm trung tâm.
-// Nửa trên Khúc 2 (từ bàn hướng về kho lạnh): B01..B06.
-rack(-2.4,-21.8,7.0,1.45,'x',14,{style:'doubleBins'});rack(-2.4,-19.2,7.0,1.45,'x',14,{style:'doubleBins'});rack(-2.4,-16.6,7.0,1.45,'x',14,{style:'doubleBins'});
-rack(7.35,-21.9,1.3,1.0,'z',4,{style:'simpleBins'});rack(7.35,-20.4,1.3,1.0,'z',4,{style:'simpleBins'});rack(7.35,-18.9,1.3,1.0,'z',4,{style:'simpleBins'});
+// Nửa trên Khúc 2 (từ bàn hướng về kho lạnh): KỆ A, KỆ B, KỆ C, KỆ D lấy chuẩn 23 ô (8.05m: 12 trái + 11 phải) và KỆ Đ sát vách kho lạnh.
+rack(-1.875,-13.90,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+rack(-1.875,-16.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+rack(-1.875,-19.10,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+rack(-1.875,-21.70,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+rack(-2.4,-24.10,7.0,1.05,'x',10,{style:'simpleBins',roof:true});
 // Nửa dưới Khúc 2 (từ vách ngăn Khúc 1 tới bàn máy tính):
 // Trái: B07 -> KỆ V PHỐT, BU LÔNG (khung 5 tầng giống KỆ U) kéo từ KỆ R tới mí đầu KỆ O; kế bên là KỆ X BU LÔNG (6 tầng, thấp hơn KỆ V).
 const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,rail:false});
 rack(-5.35,-5.80,4.8,1.10,'z',8,{style:'frame',levels:6,baseY:0.22,levelStep:0.48,postH:3.15,roof:true,roofY:3.10,rail:false});
-// Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN: KỆ Q, KỆ P, KỆ O, KỆ N.
+rack(-5.35,-9.55,2.4,1.10,'z',4,{style:'frame',levels:4,baseY:0.20,levelStep:0.50,postH:2.05,roof:true,roofY:1.98,rail:false});
+// Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
 rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
-rack(4.30,2.05,6.8,1.45,'x',14,{style:'doubleBins'});
-rack(4.30,-0.75,6.8,1.45,'x',14,{style:'doubleBins'});
-rack(4.30,-3.55,6.8,1.45,'x',14,{style:'doubleBins'});
-rack(4.30,-6.35,6.8,1.45,'x',14,{style:'doubleBins'});
+rack(3.675,2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+rack(3.675,-0.75,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+rack(3.675,-3.55,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+rack(3.675,-6.35,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
+// Kệ M DỆT và KỆ L DỆT sát tường phải, dùng khung kệ 5 tầng giống KỆ V.
+const rackM=rack(7.35,-10.60,6.2,1.05,'z',10,{style:'frame',levels:5,roof:true,rail:false});
+const rackL=rack(7.35,-18.00,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,rail:false});
 // KHÚC 3 · Kho lạnh: ba dãy kệ ngang bên trái và một dãy kệ dài sát tường phải, theo ảnh.
-rack(-3.35,-30.85,4.9,1.08,'x',8,{style:'simpleBins'});rack(-3.35,-28.65,4.9,1.08,'x',8,{style:'simpleBins'});rack(-3.35,-26.45,4.9,1.08,'x',8,{style:'simpleBins'});rack(7.35,-27.65,9.2,1.10,'z',8,{style:'simpleBins'});
-// Raise walls and racks A01 & KỆ V to give extra room.
-demoDrawers.scale.y=1.45;rackV.scale.y=1.45;scene.traverse(o=>{if(o.isMesh&&(o.material===wallMat||o.material===coldPanelMat)){o.position.y*=1.45;o.scale.y*=1.45}});
+rack(-3.35,-32.85,4.9,1.08,'x',8,{style:'simpleBins'});rack(-3.35,-30.65,4.9,1.08,'x',8,{style:'simpleBins'});rack(-3.35,-28.45,4.9,1.08,'x',8,{style:'simpleBins'});rack(7.35,-29.65,9.2,1.10,'z',8,{style:'simpleBins'});
+// Raise walls and racks A01, KỆ V, KỆ M & KỆ L to give extra room.
+demoDrawers.scale.y=1.45;rackV.scale.y=1.45;rackM.scale.y=1.45;rackL.scale.y=1.45;scene.traverse(o=>{if(o.isMesh&&(o.material===wallMat||o.material===coldPanelMat)){o.position.y*=1.45;o.scale.y*=1.45}});
 // Cooling unit mounted on the cold-room end wall.
-const coldUnit=new THREE.Group();const coldBox=new THREE.Mesh(new THREE.BoxGeometry(1.65,.78,.34),mat('#dbe5ec'));coldBox.position.set(0,3.25,-32.07);coldBox.castShadow=true;coldUnit.add(coldBox);const fanRing=new THREE.Mesh(new THREE.TorusGeometry(.25,.045,10,28),mat('#657b8b'));fanRing.position.set(0,3.28,-31.87);fanRing.rotation.x=Math.PI/2;coldUnit.add(fanRing);const fanHub=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,.07,16),mat('#596c79'));fanHub.position.set(0,3.28,-31.84);fanHub.rotation.x=Math.PI/2;coldUnit.add(fanHub);scene.add(coldUnit);
+const coldUnit=new THREE.Group();const coldBox=new THREE.Mesh(new THREE.BoxGeometry(1.65,.78,.34),mat('#dbe5ec'));coldBox.position.set(0,3.25,-34.07);coldBox.castShadow=true;coldUnit.add(coldBox);const fanRing=new THREE.Mesh(new THREE.TorusGeometry(.25,.045,10,28),mat('#657b8b'));fanRing.position.set(0,3.28,-33.87);fanRing.rotation.x=Math.PI/2;coldUnit.add(fanRing);const fanHub=new THREE.Mesh(new THREE.CylinderGeometry(.055,.055,.07,16),mat('#596c79'));fanHub.position.set(0,3.28,-33.84);fanHub.rotation.x=Math.PI/2;coldUnit.add(fanHub);scene.add(coldUnit);
 // Nhãn ba khúc của mặt bằng.
 function makeLabel(text,z){const c=document.createElement('canvas');c.width=512;c.height=128;const ctx=c.getContext('2d');ctx.fillStyle='#ffffffd9';ctx.fillRect(0,0,512,128);ctx.fillStyle='#263648';ctx.font='bold 48px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,256,64);const tex=new THREE.CanvasTexture(c);const sprite=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true}));sprite.position.set(0,3.9,z);sprite.scale.set(3.4,.85,1);scene.add(sprite)}
-// work table placed as the center of Khúc 2 (right after KỆ N)
-const desk=new THREE.Group();const top=new THREE.Mesh(new THREE.BoxGeometry(2.5,.16,1.7),deskMat);top.position.y=1.02;top.castShadow=true;desk.add(top);for(const x of [-1,1])for(const z of [-.65,.65]){const leg=new THREE.Mesh(new THREE.BoxGeometry(.12,1,.12),mat('#8b6236'));leg.position.set(x,.5,z);desk.add(leg)}const mon=new THREE.Mesh(new THREE.BoxGeometry(.85,.65,.08),dark);mon.position.set(0,1.48,-.35);desk.add(mon);desk.position.set(0.9,0,-9.45);scene.add(desk);
+// work table + chair + cooler placed beside KỆ M DỆT matching real photo
+const desk=new THREE.Group();const top=new THREE.Mesh(new THREE.BoxGeometry(2.5,.16,1.7),deskMat);top.position.y=1.02;top.castShadow=true;desk.add(top);for(const x of [-1,1])for(const z of [-.65,.65]){const leg=new THREE.Mesh(new THREE.BoxGeometry(.12,1,.12),mat('#8b6236'));leg.position.set(x,.5,z);desk.add(leg)}const mon=new THREE.Mesh(new THREE.BoxGeometry(.85,.65,.08),dark);mon.position.set(0,1.48,-.35);desk.add(mon);
+const chair=new THREE.Group();const seat=new THREE.Mesh(new THREE.BoxGeometry(.62,.10,.58),mat('#1f242c',.55));seat.position.y=.52;seat.castShadow=true;chair.add(seat);const back=new THREE.Mesh(new THREE.BoxGeometry(.60,.70,.10),mat('#1f242c',.55));back.position.set(0,.88,.25);back.castShadow=true;chair.add(back);for(const sx of [-.25,.25])for(const sz of [-.22,.22]){const cl=new THREE.Mesh(new THREE.CylinderGeometry(.022,.022,.50,8),mat('#94a3b8',.35));cl.position.set(sx,.25,sz);chair.add(cl)}chair.position.set(.10,0,1.05);desk.add(chair);
+const cooler=new THREE.Group();const cBody=new THREE.Mesh(new THREE.BoxGeometry(.44,1.05,.62),mat('#e2e8f0',.6));cBody.position.y=.525;cBody.castShadow=true;cooler.add(cBody);const cGrill=new THREE.Mesh(new THREE.BoxGeometry(.03,.66,.50),mat('#94a3b8',.7));cGrill.position.set(-.22,.62,0);cooler.add(cGrill);cooler.position.set(1.52,0,-.25);desk.add(cooler);
+desk.position.set(4.35,0,-9.55);scene.add(desk);
 // three doors along the walls, placed according to X marks in the sketch
 // upper right side door, left side mid door (at Khúc 2 center desk), lower right end door
-const doorGroup=new THREE.Group();scene.add(doorGroup);function doorMark(x,z,angle){const doorWidth=(z>10)?1.6:1.3;const d=new THREE.Mesh(new THREE.BoxGeometry(doorWidth,2.2,.12),mat('#738194'));d.position.set(x,1.1,z);d.rotation.y=angle;d.castShadow=true;doorGroup.add(d);const swing=new THREE.Mesh(new THREE.BoxGeometry((z>10)?1.65:1.35,.04,.16),mat('#d6dbe0'));swing.position.set(x,2.24,z);swing.rotation.y=angle;doorGroup.add(swing)}doorMark(4.45,-22.15,Math.PI/2);for(const x of [3.15,4.45]){const jamb=new THREE.Mesh(new THREE.BoxGeometry(.10,2.4,.18),mat('#d9e4e9'));jamb.position.set(x,1.2,-22.8);doorGroup.add(jamb)}const coldHeader=new THREE.Mesh(new THREE.BoxGeometry(1.4,.12,.18),mat('#d9e4e9'));coldHeader.position.set(3.8,2.4,-22.8);doorGroup.add(coldHeader);doorMark(-5.78,-9.45,Math.PI/2);doorMark(3.8,14.78,0);
-const rackCodes=['A01','A02','A03','B01','B02','B03','B04','B05','B06','B07','X01','B10','Q01','P01','O01','N01','C01','C02','C03','C04'];
+const doorGroup=new THREE.Group();scene.add(doorGroup);function doorMark(x,z,angle,height=2.2){const doorWidth=(z>10)?1.6:1.3;const d=new THREE.Mesh(new THREE.BoxGeometry(doorWidth,height,.12),mat('#738194'));d.position.set(x,height/2,z);d.rotation.y=angle;d.castShadow=true;doorGroup.add(d);const swing=new THREE.Mesh(new THREE.BoxGeometry((z>10)?1.65:1.35,.04,.16),mat('#d6dbe0'));swing.position.set(x,height+.04,z);swing.rotation.y=angle;doorGroup.add(swing)}doorMark(4.45,-24.15,Math.PI/2);for(const x of [3.15,4.45]){const jamb=new THREE.Mesh(new THREE.BoxGeometry(.10,2.4,.18),mat('#d9e4e9'));jamb.position.set(x,1.2,-24.8);doorGroup.add(jamb)}const coldHeader=new THREE.Mesh(new THREE.BoxGeometry(1.4,.12,.18),mat('#d9e4e9'));coldHeader.position.set(3.8,2.4,-24.8);doorGroup.add(coldHeader);doorMark(-5.78,-12.15,Math.PI/2,3.20);const exitC=document.createElement('canvas');exitC.width=128;exitC.height=48;const ex=exitC.getContext('2d');ex.fillStyle='#15803d';ex.fillRect(0,0,128,48);ex.fillStyle='#fff';ex.font='bold 30px system-ui';ex.textAlign='center';ex.textBaseline='middle';ex.fillText('EXIT',64,25);const exitSign=new THREE.Mesh(new THREE.BoxGeometry(.08,.22,.56),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(exitC)}));exitSign.position.set(-5.74,3.45,-12.15);doorGroup.add(exitSign);doorMark(3.8,14.78,0);
+const rackCodes=['A01','A02','A03','B03','KB1','KC1','KD1','KDD','B07','X01','X02','B10','Q01','P01','O01','N01','M01','L01','C01','C02','C03','C04'];
 const rackTagTitles={
   A01:['KỆ U','VẬT TƯ PHỤ',34,24],
   A02:['S','VẬT TƯ PHỤ',38,24],
   A03:['KỆ T','VẬT TƯ PHỤ',34,24],
-  B03:['Kệ A','BẠC ĐẠN',34,26],
+  B03:['KỆ A','BẠC ĐẠN',34,26],
+  KB1:['KỆ B','TẠO SỢI',34,24],
+  KC1:['KỆ C','BẾ BAO',34,24],
+  KD1:['KỆ D','BẾ BAO',34,24],
+  KDD:['KỆ Đ','BẾ BAO',34,24],
   B07:['KỆ V','PHỐT, BU LÔNG',34,22],
   X01:['KỆ X','BU LÔNG',34,24],
+  X02:['KỆ NHỎ','4 TẦNG',30,22],
   B10:['KỆ R','DÂY ĐAI',34,24],
   Q01:['KỆ Q','CÔNG CỤ, DỤNG CỤ',34,19],
   P01:['KỆ P','IN',34,26],
   O01:['KỆ O','TRÁNG',34,26],
-  N01:['KỆ N','XY LANH',34,24]
+  N01:['KỆ N','XY LANH',34,24],
+  M01:['KỆ M','DỆT',34,24],
+  L01:['KỆ L','DỆT',34,24]
 };
 function makeRackTag(code,x,z){
   const c=document.createElement('canvas');c.width=280;c.height=96;const q=c.getContext('2d');
@@ -108,17 +125,17 @@ function makeRackTag(code,x,z){
   }
   const tex=new THREE.CanvasTexture(c);
   const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false}));
-  sp.position.set(x,(code==='A01'||code==='B07')?5.15:3.8,z);
+  sp.position.set(x,['A01','B07','M01','L01'].includes(code)?5.15:code==='X02'?2.65:3.8,z);
   sp.scale.set(t?(code==='Q01'?2.35:2.15):1.35,t?.82:.5,1);
   scene.add(sp);
 }
-const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<16?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;makeRackTag(id,g.userData.x,g.userData.z);return{id,section,group:g,...g.userData}});
+const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;makeRackTag(id,g.userData.x,g.userData.z);return{id,section,group:g,...g.userData}});
 const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false;try{const response=await fetch('./vat-tu.json?v=u4-52-ma');if(!response.ok)throw new Error('Không tải được dữ liệu');const data=await response.json();if(!Array.isArray(data))throw new Error('Dữ liệu không hợp lệ');sharedItems=data}catch{sharedLoadError=true}let items;try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}let selectedItem=null,currentEditCode=null;let routeGroup=new THREE.Group();scene.add(routeGroup);
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function saveItems(){localStorage.setItem(storageKey,JSON.stringify(items));renderItems()}
-const RACK_ALIASES={'KỆ U':'A01','KỆ U VẬT TƯ PHỤ':'A01','KỆ T':'A03','KỆ T VẬT TƯ PHỤ':'A03','KỆ V':'B07','KỆ V PHỐT, BU LÔNG':'B07','KỆ X':'X01','KỆ X BU LÔNG':'X01','KỆ X BU LONG':'X01','KỆ R':'B10','KỆ R DÂY ĐAI':'B10','KỆ Q':'Q01','KỆ Q CÔNG CỤ, DỤNG CỤ':'Q01','KỆ P':'P01','KỆ P IN':'P01','KỆ O':'O01','KỆ O TRÁNG':'O01','KỆ N':'N01','KỆ N XY LANH':'N01'};
-const RACK_DISPLAY_NAMES={A01:'U VẬT TƯ PHỤ',A02:'S VẬT TƯ PHỤ',A03:'T VẬT TƯ PHỤ',B03:'A BẠC ĐẠN',B07:'V PHỐT, BU LÔNG',X01:'X BU LÔNG',B10:'R DÂY ĐAI',Q01:'Q CÔNG CỤ, DỤNG CỤ',P01:'P IN',O01:'O TRÁNG',N01:'N XY LANH'};
+const RACK_ALIASES={'KỆ U':'A01','KỆ U VẬT TƯ PHỤ':'A01','KỆ T':'A03','KỆ T VẬT TƯ PHỤ':'A03','KỆ A':'B03','KỆ A BẠC ĐẠN':'B03','KỆ B':'KB1','KỆ B TẠO SỢI':'KB1','KỆ C':'KC1','KỆ C BẾ BAO':'KC1','KỆ D':'KD1','KỆ D BẾ BAO':'KD1','KỆ Đ':'KDD','KỆ Đ BẾ BAO':'KDD','KỆ V':'B07','KỆ V PHỐT, BU LÔNG':'B07','KỆ X':'X01','KỆ X BU LÔNG':'X01','KỆ X BU LONG':'X01','KỆ NHỎ':'X02','KỆ NHỎ 4 TẦNG':'X02','KỆ R':'B10','KỆ R DÂY ĐAI':'B10','KỆ Q':'Q01','KỆ Q CÔNG CỤ, DỤNG CỤ':'Q01','KỆ P':'P01','KỆ P IN':'P01','KỆ O':'O01','KỆ O TRÁNG':'O01','KỆ N':'N01','KỆ N XY LANH':'N01','KỆ M':'M01','KỆ M DỆT':'M01','KỆ L':'L01','KỆ L DỆT':'L01'};
+const RACK_DISPLAY_NAMES={A01:'U VẬT TƯ PHỤ',A02:'S VẬT TƯ PHỤ',A03:'T VẬT TƯ PHỤ',B03:'A BẠC ĐẠN',KB1:'B TẠO SỢI',KC1:'C BẾ BAO',KD1:'D BẾ BAO',KDD:'Đ BẾ BAO',B07:'V PHỐT, BU LÔNG',X01:'X BU LÔNG',X02:'NHỎ 4 TẦNG',B10:'R DÂY ĐAI',Q01:'Q CÔNG CỤ, DỤNG CỤ',P01:'P IN',O01:'O TRÁNG',N01:'N XY LANH',M01:'M DỆT',L01:'L DỆT'};
 function rackId(value){return RACK_ALIASES[value]||value}function rackFor(item){return racks.find(r=>r.id===rackId(item.rack))}
 function levelNumber(value){return Number(String(value??'').replace(/^U/i,''))}function rackDisplay(id){const rid=rackId(id);return RACK_DISPLAY_NAMES[rid]||id}function locationText(item){const r=rackFor(item);return [item.warehouse?'Kho '+item.warehouse:'',item.rack?'Kệ '+rackDisplay(item.rack):'Chưa gán kệ',item.level?(rackId(item.rack)==='A01'?'Tầng U'+levelNumber(item.level):'Tầng '+item.level):'Chưa gán tầng',item.face?'Mặt '+item.face:'',item.bin?'Cột '+item.bin:'',item.binRow?'Hộp '+item.binRow:''].filter(Boolean).join(' · ')}
 function stockStatus(i){if(i.quantity==null)return 'Chưa có số lượng tồn';if(i.minStock!=null&&Number(i.quantity)<Number(i.minStock))return 'Dưới mức tối thiểu';if(i.maxStock!=null&&Number(i.quantity)>Number(i.maxStock))return 'Trên mức tối đa';if(i.minStock!=null||i.maxStock!=null)return 'Trong mức đã đặt';return 'Chưa đặt mức tồn'}
@@ -155,15 +172,15 @@ function lightRack(r){
     if(!Array.isArray(o.material)&&o.material.emissive){o.material.emissive.set('#fbbf24');o.material.emissiveIntensity=.35}
   });
 }
-const PIXEL_GRID={x0:-6.0,zTop:15.0,step:0.5,cols:28,rows:95};
+const PIXEL_GRID={x0:-6.0,zTop:15.0,step:0.5,cols:28,rows:99};
 function getWarehouseObstacles(){
   const obs=[
     {x0:-6.0,x1:-4.8,z0:5.24,z1:5.46,pad:0.16},
     {x0:-2.8,x1:8.0,z0:5.24,z1:5.46,pad:0.16},
-    {x0:-6.0,x1:3.15,z0:-22.91,z1:-22.69,pad:0.16},
-    {x0:4.45,x1:8.0,z0:-22.91,z1:-22.69,pad:0.16},
-    {x0:4.33,x1:4.57,z0:-22.80,z1:-21.50,pad:0.14},
-    {x0:-0.35,x1:2.15,z0:-10.30,z1:-8.60,pad:0.16}
+    {x0:-6.0,x1:3.15,z0:-24.91,z1:-24.69,pad:0.16},
+    {x0:4.45,x1:8.0,z0:-24.91,z1:-24.69,pad:0.16},
+    {x0:4.33,x1:4.57,z0:-24.80,z1:-23.50,pad:0.14},
+    {x0:3.10,x1:6.02,z0:-10.40,z1:-8.40,pad:0.16}
   ];
   for(const r of racks){
     const hx=(r.axis==='x'?r.len:r.depth)/2,hz=(r.axis==='x'?r.depth:r.len)/2;
@@ -180,7 +197,7 @@ function worldToCell(x,z){
   return[cx,rz];
 }
 function isPointBlocked(x,z,obs){
-  if(x<-5.55||x>7.55||z<-32.05||z>14.55)return true;
+  if(x<-5.55||x>7.55||z<-34.05||z>14.55)return true;
   for(const o of obs){
     if(x>=o.x0-o.pad&&x<=o.x1+o.pad&&z>=o.z0-o.pad&&z<=o.z1+o.pad)return true;
   }
