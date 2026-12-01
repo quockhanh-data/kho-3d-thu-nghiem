@@ -5,7 +5,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "10",
-    "binRow": "3"
+    "binRow": "2"
   },
   {
     "code": "09TBP-KH0137",
@@ -13,7 +13,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "11",
-    "binRow": "3"
+    "binRow": "2"
   },
   {
     "code": "09TBP-KH0170",
@@ -21,7 +21,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "11",
-    "binRow": "2"
+    "binRow": "3"
   },
   {
     "code": "09TBP-KH0174",
@@ -29,7 +29,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "11",
-    "binRow": "1"
+    "binRow": "4"
   },
   {
     "code": "09TBP-KH0146",
@@ -37,7 +37,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "12",
-    "binRow": "4"
+    "binRow": "1"
   },
   {
     "code": "09TBP-KH0145",
@@ -45,7 +45,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "12",
-    "binRow": "3"
+    "binRow": "2"
   },
   {
     "code": "09TBP-KH0147",
@@ -53,7 +53,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "12",
-    "binRow": "2"
+    "binRow": "3"
   },
   {
     "code": "09TBP-KH2657",
@@ -61,7 +61,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "12",
-    "binRow": "1"
+    "binRow": "4"
   },
   {
     "code": "09TBP-KH1970",
@@ -69,7 +69,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "13",
-    "binRow": "3"
+    "binRow": "2"
   },
   {
     "code": "09TBP-KH1149",
@@ -77,7 +77,7 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "13",
-    "binRow": "2"
+    "binRow": "3"
   },
   {
     "code": "09TBP-KH0127",
@@ -85,6 +85,6 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "13",
-    "binRow": "1"
+    "binRow": "4"
   }
 ]
