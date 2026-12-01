@@ -2,7 +2,7 @@
 export function taoKeHang({THREE,scene,steel,beam,binMat,dark,boxMat,mat}) {
 const rackRegistry=[];function rack(x,z,len,depth,axis='z',bins=9){const g=new THREE.Group();const turn=axis==='z';const L=len,D=depth;const postH=3.15;for(const sx of [-L/2,L/2])for(const dz of [-D/2,D/2]){const p=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);p.position.set(sx,postH/2,dz);p.castShadow=true;g.add(p)}
 if(rackRegistry.length>=3&&rackRegistry.length<=5){for(const dz of [-D/2,D/2]){const middle=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);middle.position.set(0,postH/2,dz);middle.castShadow=true;g.add(middle)}}
-for(let level=0;level<5;level++){const y=.28+level*.57;const deck=new THREE.Mesh(new THREE.BoxGeometry(L,.10,D),dark);deck.position.set(0,y,0);deck.castShadow=true;deck.receiveShadow=true;g.add(deck);const rail=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.08),beam);rail.position.set(0,y+.07,D/2);g.add(rail);if(rackRegistry.length>=3&&rackRegistry.length<=5){const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail)}
+for(let level=0;level<5;level++){const y=.28+level*.57;const deck=new THREE.Mesh(new THREE.BoxGeometry(L,.10,D),dark);deck.position.set(0,y,0);deck.castShadow=true;deck.receiveShadow=true;g.add(deck);const rail=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.08),beam);rail.position.set(0,y+.07,D/2);if(rackRegistry.length!==0)g.add(rail);if(rackRegistry.length>=3&&rackRegistry.length<=5){const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail)}
 if(rackRegistry.length>=3&&rackRegistry.length<=5){
 // Hai mặt tách biệt: mỗi mặt 20 cột hộp, mỗi cột hai ngăn trên và dưới.
 const divider=new THREE.Mesh(new THREE.BoxGeometry(L-.18,.47,.09),dark);divider.position.set(0,y+.29,0);g.add(divider);
