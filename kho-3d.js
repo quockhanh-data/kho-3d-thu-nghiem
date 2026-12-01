@@ -65,7 +65,13 @@ rack(-2.4,-24.10,7.0,1.05,'x',10,{style:'simpleBins',roof:true});
 // Trái: B07 -> KỆ V PHỐT, BU LÔNG (khung 5 tầng giống KỆ U) kéo từ KỆ R tới mí đầu KỆ O; kế bên là KỆ X BU LÔNG (6 tầng, thấp hơn KỆ V).
 const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,rail:false});
 rack(-5.35,-5.80,4.8,1.10,'z',8,{style:'frame',levels:6,baseY:0.22,levelStep:0.48,postH:3.15,roof:true,roofY:3.10,rail:false});
-rack(-5.35,-9.55,2.4,1.10,'z',4,{style:'frame',levels:4,baseY:0.20,levelStep:0.50,postH:2.05,roof:true,roofY:1.98,rail:false});
+const smallRack=rack(-5.35,-9.55,2.4,1.10,'z',4,{style:'frame',levels:4,baseY:0.20,levelStep:0.50,postH:2.05,roof:true,roofY:1.98,rail:false});
+// Bốn chồng hộp nhựa trên kệ nhỏ; mỗi chồng có bốn ngăn.
+const smallRackSteel=mat('#858b88'),smallRackDeck=mat('#777d79'),smallDrawerWhite=mat('#efefea'),smallDrawerYellow=mat('#e2c359');
+smallRack.traverse(o=>{if(o.isMesh){if(o.material===steel||o.material===beam)o.material=smallRackSteel;else if(o.material===dark)o.material=smallRackDeck}});
+const smallColors=['#e6d5a0','#aab9df','#e8b4c3','#a9ceb6'].map(c=>mat(c));
+for(let column=0;column<4;column++){const x=-.87+column*.58;for(let row=0;row<4;row++){const y=2.09+row*.18;const front=new THREE.Mesh(new THREE.BoxGeometry(.52,.17,.68),row===3?smallColors[column]:smallDrawerWhite);front.position.set(x,y,0);front.castShadow=true;smallRack.add(front);const trim=new THREE.Mesh(new THREE.BoxGeometry(.52,.025,.70),smallColors[column]);trim.position.set(x,y-.075,0);smallRack.add(trim);const label=new THREE.Mesh(new THREE.BoxGeometry(.24,.025,.012),smallDrawerYellow);label.position.set(x,y+.035,.348);smallRack.add(label);if(row<3){const handle=new THREE.Mesh(new THREE.TorusGeometry(.042,.009,6,16,Math.PI),smallColors[column]);handle.position.set(x,y-.01,.356);handle.rotation.z=Math.PI;smallRack.add(handle)}}}
+
 // Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
 rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
 rack(3.675,2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11});
@@ -125,7 +131,7 @@ function makeRackTag(code,x,z){
   }
   const tex=new THREE.CanvasTexture(c);
   const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false}));
-  sp.position.set(x,['A01','B07','M01','L01'].includes(code)?5.15:code==='X02'?2.65:3.8,z);
+  sp.position.set(x,['A01','B07','M01','L01'].includes(code)?5.15:code==='X02'?3.55:3.8,z);
   sp.scale.set(t?(code==='Q01'?2.35:2.15):1.35,t?.82:.5,1);
   scene.add(sp);
 }
