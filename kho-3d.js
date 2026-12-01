@@ -5,23 +5,24 @@ import {demoItems} from './du-lieu-mau.js';
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color('#eef2f5');scene.fog=new THREE.Fog('#eef2f5',35,75);
 const camera=new THREE.PerspectiveCamera(42,innerWidth/(innerHeight-76),.1,150);camera.position.set(20,24,28);
-const renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
 const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,0,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.49;controls.enablePan=true;controls.screenSpacePanning=true;controls.minDistance=1.5;controls.maxDistance=85;controls.zoomToCursor=true;controls.mouseButtons.LEFT=THREE.MOUSE.ROTATE;controls.mouseButtons.RIGHT=THREE.MOUSE.PAN;controls.rotateSpeed=1.2;controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
 scene.add(new THREE.HemisphereLight(0xffffff,0x87937f,2));const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(-10,22,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);scene.add(sun);
 function createFloorPixelTexture(){
   const c=document.createElement('canvas');
   c.width=128;c.height=128;
   const ctx=c.getContext('2d');
-  ctx.fillStyle='#6b8173';
+  ctx.fillStyle='#63796c';
   ctx.fillRect(0,0,128,128);
-  ctx.fillStyle='rgba(255,255,255,0.035)';
-  ctx.fillRect(4,4,120,120);
-  ctx.strokeStyle='rgba(235,245,240,0.20)';
-  ctx.lineWidth=3;
-  ctx.beginPath();ctx.moveTo(0,1.5);ctx.lineTo(128,1.5);ctx.moveTo(1.5,0);ctx.lineTo(1.5,128);ctx.stroke();
-  ctx.strokeStyle='rgba(24,42,33,0.16)';
+  ctx.strokeStyle='rgba(255,255,255,0.065)';
+  ctx.lineWidth=1.5;
+  ctx.beginPath();ctx.moveTo(0,0.75);ctx.lineTo(128,0.75);ctx.moveTo(0.75,0);ctx.lineTo(0.75,128);ctx.stroke();
+  ctx.strokeStyle='rgba(220,245,235,0.16)';
   ctx.lineWidth=2;
-  ctx.beginPath();ctx.moveTo(0,127);ctx.lineTo(128,127);ctx.moveTo(127,0);ctx.lineTo(127,128);ctx.stroke();
+  ctx.beginPath();
+  ctx.moveTo(0,1);ctx.lineTo(10,1);
+  ctx.moveTo(1,0);ctx.lineTo(1,10);
+  ctx.stroke();
   const tex=new THREE.CanvasTexture(c);
   tex.wrapS=THREE.RepeatWrapping;
   tex.wrapT=THREE.RepeatWrapping;
@@ -286,44 +287,187 @@ function routePoints(r,item){
   if(endRes)return endRes;
   return null;
 }
-function createPixelTileTexture(){
+function buildSmoothCurvePath(pts){
+  if(pts.length<2)return null;
+  const corners=[pts[0]];
+  for(let i=1;i<pts.length-1;i++){
+    const dx1=Math.sign(pts[i].x-pts[i-1].x),dz1=Math.sign(pts[i].z-pts[i-1].z);
+    const dx2=Math.sign(pts[i+1].x-pts[i].x),dz2=Math.sign(pts[i+1].z-pts[i].z);
+    if(dx1!==dx2||dz1!==dz2)corners.push(pts[i]);
+  }
+  corners.push(pts[pts.length-1]);
+  const cp=new THREE.CurvePath();
+  if(corners.length===2){
+    cp.add(new THREE.LineCurve3(corners[0].clone(),corners[1].clone()));
+    return cp;
+  }
+  let cur=corners[0].clone();
+  for(let i=1;i<corners.length-1;i++){
+    const corner=corners[i],next=corners[i+1];
+    const v1=cur.clone().sub(corner),v2=next.clone().sub(corner);
+    const d1=v1.length(),d2=v2.length();
+    if(d1<0.05||d2<0.05)continue;
+    v1.normalize();v2.normalize();
+    const r=Math.min(0.85,d1*0.42,d2*0.42);
+    const p1=corner.clone().addScaledVector(v1,r),p2=corner.clone().addScaledVector(v2,r);
+    if(cur.distanceTo(p1)>0.02)cp.add(new THREE.LineCurve3(cur,p1));
+    cp.add(new THREE.QuadraticBezierCurve3(p1,corner.clone(),p2));
+    cur=p2;
+  }
+  const end=corners[corners.length-1].clone();
+  if(cur.distanceTo(end)>0.02)cp.add(new THREE.LineCurve3(cur,end));
+  return cp;
+}
+function buildRibbonGeometry(pts,width,y,tileLen=0.85){
+  const clean=[pts[0]];
+  for(let i=1;i<pts.length;i++){
+    if(pts[i].distanceTo(clean[clean.length-1])>0.015)clean.push(pts[i]);
+  }
+  if(clean.length<2)return new THREE.BufferGeometry();
+  const pos=[],uvs=[],idx=[],half=width/2;
+  let dist=0;
+  for(let i=0;i<clean.length;i++){
+    if(i>0)dist+=clean[i].distanceTo(clean[i-1]);
+    const tPrev=i>0?clean[i].clone().sub(clean[i-1]).setY(0).normalize():null;
+    const tNext=i<clean.length-1?clean[i+1].clone().sub(clean[i]).setY(0).normalize():null;
+    let nx,nz,scale=1;
+    if(tPrev&&tNext){
+      const n1x=-tPrev.z,n1z=tPrev.x,n2x=-tNext.z,n2z=tNext.x;
+      const mx=n1x+n2x,mz=n1z+n2z,ml=Math.hypot(mx,mz);
+      if(ml>0.001){nx=mx/ml;nz=mz/ml;scale=Math.min(1.4,1/Math.max(0.5,nx*n1x+nz*n1z))}
+      else{nx=n1x;nz=n1z}
+    }else{
+      const t=tNext||tPrev;
+      nx=-t.z;nz=t.x;
+    }
+    const u=dist/tileLen;
+    pos.push(clean[i].x+nx*half*scale,y,clean[i].z+nz*half*scale);
+    pos.push(clean[i].x-nx*half*scale,y,clean[i].z-nz*half*scale);
+    uvs.push(u,0,u,1);
+    if(i<clean.length-1){
+      const b=i*2;
+      idx.push(b,b+2,b+1,b+1,b+2,b+3);
+    }
+  }
+  const geo=new THREE.BufferGeometry();
+  geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));
+  geo.setAttribute('uv',new THREE.Float32BufferAttribute(uvs,2));
+  geo.setIndex(idx);
+  geo.computeVertexNormals();
+  return geo;
+}
+function createGlowBandTexture(){
+  const c=document.createElement('canvas');
+  c.width=64;c.height=128;
+  const ctx=c.getContext('2d');
+  const g=ctx.createLinearGradient(0,0,0,128);
+  g.addColorStop(0,'rgba(14,165,233,0)');
+  g.addColorStop(0.28,'rgba(34,211,238,0.16)');
+  g.addColorStop(0.5,'rgba(103,232,249,0.34)');
+  g.addColorStop(0.72,'rgba(34,211,238,0.16)');
+  g.addColorStop(1,'rgba(14,165,233,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,64,128);
+  const tex=new THREE.CanvasTexture(c);
+  tex.wrapS=THREE.RepeatWrapping;tex.wrapT=THREE.ClampToEdgeWrapping;tex.colorSpace=THREE.SRGBColorSpace;
+  return tex;
+}
+function createSleekChevronTexture(){
+  const c=document.createElement('canvas');
+  c.width=256;c.height=128;
+  const ctx=c.getContext('2d');
+  const bg=ctx.createLinearGradient(0,0,0,128);
+  bg.addColorStop(0,'rgba(56,189,248,0)');
+  bg.addColorStop(0.10,'rgba(125,211,252,0.85)');
+  bg.addColorStop(0.18,'rgba(14,165,233,0.34)');
+  bg.addColorStop(0.5,'rgba(6,182,212,0.48)');
+  bg.addColorStop(0.82,'rgba(14,165,233,0.34)');
+  bg.addColorStop(0.90,'rgba(125,211,252,0.85)');
+  bg.addColorStop(1,'rgba(56,189,248,0)');
+  ctx.fillStyle=bg;ctx.fillRect(0,0,256,128);
+  for(const cx of [64,192]){
+    const grad=ctx.createLinearGradient(cx-44,0,cx+24,0);
+    grad.addColorStop(0,'rgba(255,255,255,0)');
+    grad.addColorStop(0.6,'rgba(224,242,254,0.85)');
+    grad.addColorStop(1,'rgba(255,255,255,0.98)');
+    ctx.strokeStyle=grad;
+    ctx.lineWidth=11;
+    ctx.lineCap='round';
+    ctx.lineJoin='round';
+    ctx.beginPath();
+    ctx.moveTo(cx-24,34);
+    ctx.lineTo(cx+18,64);
+    ctx.lineTo(cx-24,94);
+    ctx.stroke();
+  }
+  const tex=new THREE.CanvasTexture(c);
+  tex.wrapS=THREE.RepeatWrapping;tex.wrapT=THREE.ClampToEdgeWrapping;tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
+  return tex;
+}
+function createRadialGlowTexture(inner='rgba(103,232,249,0.95)',mid='rgba(34,211,238,0.35)'){
   const c=document.createElement('canvas');
   c.width=128;c.height=128;
   const ctx=c.getContext('2d');
-  ctx.fillStyle='rgba(6,182,212,0.52)';
-  ctx.beginPath();
-  ctx.roundRect(6,6,116,116,18);
-  ctx.fill();
-  ctx.strokeStyle='rgba(165,243,252,0.95)';
-  ctx.lineWidth=8;
-  ctx.stroke();
-  ctx.strokeStyle='rgba(255,255,255,0.96)';
-  ctx.lineWidth=12;
-  ctx.lineCap='round';
-  ctx.lineJoin='round';
-  ctx.beginPath();
-  ctx.moveTo(46,36);
-  ctx.lineTo(84,64);
-  ctx.lineTo(46,92);
-  ctx.stroke();
+  const g=ctx.createRadialGradient(64,64,2,64,64,62);
+  g.addColorStop(0,inner);
+  g.addColorStop(0.35,mid);
+  g.addColorStop(1,'rgba(0,0,0,0)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,128,128);
   const tex=new THREE.CanvasTexture(c);
   tex.colorSpace=THREE.SRGBColorSpace;
-  tex.anisotropy=8;
+  return tex;
+}
+function createTechRingTexture(color='#67e8f9'){
+  const c=document.createElement('canvas');
+  c.width=256;c.height=256;
+  const ctx=c.getContext('2d');
+  ctx.translate(128,128);
+  ctx.strokeStyle=color;
+  ctx.lineCap='round';
+  ctx.lineWidth=8;
+  for(let i=0;i<4;i++){
+    const a=i*Math.PI/2;
+    ctx.beginPath();ctx.arc(0,0,104,a+0.14,a+Math.PI/2-0.14);ctx.stroke();
+  }
+  ctx.lineWidth=3.5;
+  ctx.globalAlpha=0.7;
+  ctx.beginPath();ctx.arc(0,0,82,0,Math.PI*2);ctx.stroke();
+  const tex=new THREE.CanvasTexture(c);
+  tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
+  return tex;
+}
+function createBeamFadeTexture(){
+  const c=document.createElement('canvas');
+  c.width=64;c.height=128;
+  const ctx=c.getContext('2d');
+  const g=ctx.createLinearGradient(0,0,0,128);
+  g.addColorStop(0,'rgba(56,189,248,0)');
+  g.addColorStop(0.65,'rgba(56,189,248,0.10)');
+  g.addColorStop(1,'rgba(125,211,252,0.34)');
+  ctx.fillStyle=g;ctx.fillRect(0,0,64,128);
+  const tex=new THREE.CanvasTexture(c);
+  tex.colorSpace=THREE.SRGBColorSpace;
   return tex;
 }
 function addFloatingBeacon(x,y,z,horizontal=false){
   const pin=new THREE.Group();
-  const pinMat=new THREE.MeshStandardMaterial({color:'#fbbf24',emissive:'#f59e0b',emissiveIntensity:0.95,roughness:0.22,metalness:0.15});
-  const cone=new THREE.Mesh(new THREE.ConeGeometry(0.16,0.32,24),pinMat);
-  cone.rotation.x=Math.PI;
-  cone.position.y=0.16;
-  pin.add(cone);
-  const shaft=new THREE.Mesh(new THREE.CylinderGeometry(0.05,0.05,0.26,16),pinMat);
-  shaft.position.y=0.43;
-  pin.add(shaft);
-  const halo=new THREE.Mesh(new THREE.TorusGeometry(0.20,0.022,10,28),new THREE.MeshBasicMaterial({color:'#fde047',transparent:true,opacity:0.88}));
-  halo.rotation.x=Math.PI/2;
-  halo.position.y=0.55;
+  const s=new THREE.Shape();
+  s.moveTo(0,0);
+  s.lineTo(0.13,0.19);
+  s.lineTo(0.045,0.16);
+  s.lineTo(0.045,0.38);
+  s.lineTo(-0.045,0.38);
+  s.lineTo(-0.045,0.16);
+  s.lineTo(-0.13,0.19);
+  s.closePath();
+  const bladeGeo=new THREE.ExtrudeGeometry(s,{depth:0.036,bevelEnabled:true,bevelThickness:0.012,bevelSize:0.010,bevelSegments:2});
+  bladeGeo.translate(0,0,-0.018);
+  const pinMat=new THREE.MeshStandardMaterial({color:'#fde047',emissive:'#f59e0b',emissiveIntensity:0.95,roughness:0.18,metalness:0.35});
+  const b1=new THREE.Mesh(bladeGeo,pinMat);
+  const b2=new THREE.Mesh(bladeGeo,pinMat);
+  b2.rotation.y=Math.PI/2;
+  pin.add(b1,b2);
+  const halo=new THREE.Sprite(new THREE.SpriteMaterial({map:createRadialGlowTexture('rgba(254,240,138,0.85)','rgba(251,191,36,0.32)'),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));
+  halo.position.y=0.22;halo.scale.set(0.75,0.75,1);
   pin.add(halo);
   if(horizontal)pin.rotation.z=-Math.PI/2;
   pin.position.set(x,y,z);
@@ -336,65 +480,61 @@ function drawRoute(r,item,box){
   if(box){boxPos=new THREE.Vector3();box.getWorldPosition(boxPos)}
   const route=routePoints(r,item);
   if(!route||route.points.length<2){toast('Chưa tìm được lối đi phù hợp đến kệ này.');return}
-  const {points:pts,goal}=route;
-  const tileTex=createPixelTileTexture();
-  const tileGeo=new THREE.PlaneGeometry(0.41,0.41);
-  const pixelTiles=[];
-  for(let i=0;i<pts.length;i++){
-    const pt=pts[i];
-    let dx,dz;
-    if(i<pts.length-1){
-      dx=pts[i+1].x-pt.x;dz=pts[i+1].z-pt.z;
-    }else{
-      dx=r.x-pt.x;dz=r.z-pt.z;
-      if(Math.abs(dx)>=Math.abs(dz)){dx=Math.sign(dx);dz=0}else{dx=0;dz=Math.sign(dz)}
-    }
-    const matTile=new THREE.MeshBasicMaterial({map:tileTex,color:'#22d3ee',transparent:true,opacity:0.55,depthWrite:false,side:THREE.DoubleSide});
-    const tile=new THREE.Mesh(tileGeo,matTile);
-    tile.position.set(pt.x,0.026,pt.z);
-    tile.rotation.set(-Math.PI/2,0,Math.atan2(-dz,dx));
-    routeGroup.add(tile);
-    pixelTiles.push({mesh:tile,mat:matTile});
+  const curvePath=buildSmoothCurvePath(route.points);
+  if(!curvePath)return;
+  const totalLen=curvePath.getLength();
+  const pts=curvePath.getSpacedPoints(Math.max(24,Math.round(totalLen*6)));
+  const glowTex=createGlowBandTexture();
+  routeGroup.add(new THREE.Mesh(buildRibbonGeometry(pts,0.92,0.020,1.0),new THREE.MeshBasicMaterial({map:glowTex,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide})));
+  const chevronTex=createSleekChevronTexture();
+  routeGroup.add(new THREE.Mesh(buildRibbonGeometry(pts,0.34,0.028,0.85),new THREE.MeshBasicMaterial({map:chevronTex,transparent:true,depthWrite:false,side:THREE.DoubleSide})));
+  const orbTex=createRadialGlowTexture('rgba(255,255,255,0.95)','rgba(56,189,248,0.55)');
+  const orbGeo=new THREE.PlaneGeometry(0.28,0.28);
+  const orbCount=Math.max(4,Math.min(10,Math.round(totalLen/2.2)));
+  const orbs=[];
+  for(let i=0;i<orbCount;i++){
+    const m=new THREE.MeshBasicMaterial({map:orbTex,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide});
+    const mesh=new THREE.Mesh(orbGeo,m);
+    mesh.rotation.x=-Math.PI/2;
+    routeGroup.add(mesh);
+    orbs.push({mesh,offset:i/orbCount});
   }
   const startPt=pts[0],endPt=pts[pts.length-1];
-  const startDot=new THREE.Mesh(new THREE.CircleGeometry(0.13,32),new THREE.MeshBasicMaterial({color:'#67e8f9',side:THREE.DoubleSide}));
-  startDot.rotation.x=-Math.PI/2;startDot.position.set(startPt.x,0.036,startPt.z);routeGroup.add(startDot);
-  const startPulseMat=new THREE.MeshBasicMaterial({color:'#22d3ee',transparent:true,opacity:0.85,side:THREE.DoubleSide,depthWrite:false});
-  const startPulse=new THREE.Mesh(new THREE.RingGeometry(0.18,0.25,32),startPulseMat);
-  startPulse.rotation.x=-Math.PI/2;startPulse.position.set(startPt.x,0.035,startPt.z);routeGroup.add(startPulse);
-  const targetRingMat=new THREE.MeshBasicMaterial({color:'#fde047',transparent:true,opacity:0.95,side:THREE.DoubleSide,depthWrite:false});
-  const targetRing=new THREE.Mesh(new THREE.RingGeometry(0.24,0.32,32),targetRingMat);
-  targetRing.rotation.x=-Math.PI/2;targetRing.position.set(endPt.x,0.038,endPt.z);routeGroup.add(targetRing);
+  const startGlow=new THREE.Mesh(new THREE.PlaneGeometry(0.95,0.95),new THREE.MeshBasicMaterial({map:createRadialGlowTexture(),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}));
+  startGlow.rotation.x=-Math.PI/2;startGlow.position.set(startPt.x,0.024,startPt.z);routeGroup.add(startGlow);
+  const startRing=new THREE.Mesh(new THREE.PlaneGeometry(0.56,0.56),new THREE.MeshBasicMaterial({map:createTechRingTexture('#7dd3fc'),transparent:true,depthWrite:false,side:THREE.DoubleSide}));
+  startRing.rotation.x=-Math.PI/2;startRing.position.set(startPt.x,0.032,startPt.z);routeGroup.add(startRing);
+  const startPulseMat=new THREE.MeshBasicMaterial({color:'#38bdf8',transparent:true,opacity:0.85,side:THREE.DoubleSide,depthWrite:false});
+  const startPulse=new THREE.Mesh(new THREE.RingGeometry(0.18,0.23,32),startPulseMat);
+  startPulse.rotation.x=-Math.PI/2;startPulse.position.set(startPt.x,0.033,startPt.z);routeGroup.add(startPulse);
+  const targetGlow=new THREE.Mesh(new THREE.PlaneGeometry(1.15,1.15),new THREE.MeshBasicMaterial({map:createRadialGlowTexture('rgba(253,224,71,0.75)','rgba(34,211,238,0.35)'),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide}));
+  targetGlow.rotation.x=-Math.PI/2;targetGlow.position.set(endPt.x,0.025,endPt.z);routeGroup.add(targetGlow);
+  const targetRing=new THREE.Mesh(new THREE.PlaneGeometry(0.76,0.76),new THREE.MeshBasicMaterial({map:createTechRingTexture('#fde047'),transparent:true,depthWrite:false,side:THREE.DoubleSide}));
+  targetRing.rotation.x=-Math.PI/2;targetRing.position.set(endPt.x,0.034,endPt.z);routeGroup.add(targetRing);
+  const beamMat=new THREE.MeshBasicMaterial({map:createBeamFadeTexture(),transparent:true,blending:THREE.AdditiveBlending,depthWrite:false,side:THREE.DoubleSide});
+  const beamMesh=new THREE.Mesh(new THREE.CylinderGeometry(0.28,0.34,1.25,32,1,true),beamMat);
+  beamMesh.position.set(endPt.x,0.65,endPt.z);routeGroup.add(beamMesh);
   let beacon=null,cageMat=null;
   if(box&&boxPos){
     const bb=new THREE.Box3().setFromObject(box),size=new THREE.Vector3(),center=new THREE.Vector3();
     bb.getSize(size);bb.getCenter(center);
-    const cageGeo=new THREE.BoxGeometry(size.x+0.08,size.y+0.08,size.z+0.08);
-    const edges=new THREE.EdgesGeometry(cageGeo);
-    cageMat=new THREE.LineBasicMaterial({color:'#fef08a',transparent:true,opacity:1});
-    const cage=new THREE.LineSegments(edges,cageMat);
-    cage.position.copy(center);
-    routeGroup.add(cage);
-    const shell=new THREE.Mesh(cageGeo,new THREE.MeshBasicMaterial({color:'#fbbf24',transparent:true,opacity:0.22,depthWrite:false}));
-    shell.position.copy(center);
-    routeGroup.add(shell);
-    beacon=addFloatingBeacon(bb.max.x+0.20,center.y,center.z,true);
+    const cageGeo=new THREE.BoxGeometry(size.x+0.06,size.y+0.06,size.z+0.06);
+    cageMat=new THREE.LineBasicMaterial({color:'#fef08a',transparent:true,opacity:0.95});
+    const cage=new THREE.LineSegments(new THREE.EdgesGeometry(cageGeo),cageMat);
+    cage.position.copy(center);routeGroup.add(cage);
+    const shell=new THREE.Mesh(cageGeo,new THREE.MeshBasicMaterial({color:'#fbbf24',transparent:true,opacity:0.20,depthWrite:false}));
+    shell.position.copy(center);routeGroup.add(shell);
+    beacon=addFloatingBeacon(bb.max.x+0.18,center.y,center.z,true);
   }else{
     const hx=(r.axis==='x'?r.len:r.depth)/2,hz=(r.axis==='x'?r.depth:r.len)/2;
-    const rackH=r.id==='A01'?4.6:3.25;
-    const cageGeo=new THREE.BoxGeometry(hx*2+0.14,rackH,hz*2+0.14);
-    const edges=new THREE.EdgesGeometry(cageGeo);
-    cageMat=new THREE.LineBasicMaterial({color:'#fde047',transparent:true,opacity:0.95});
-    const cage=new THREE.LineSegments(edges,cageMat);
-    cage.position.set(r.x,rackH/2,r.z);
-    routeGroup.add(cage);
-    const shell=new THREE.Mesh(cageGeo,new THREE.MeshBasicMaterial({color:'#fbbf24',transparent:true,opacity:0.12,depthWrite:false}));
-    shell.position.set(r.x,rackH/2,r.z);
-    routeGroup.add(shell);
-    const bx=goal?(endPt.x*0.35+r.x*0.65):r.x,bz=goal?(endPt.z*0.35+r.z*0.65):r.z;
+    const baseGeo=new THREE.PlaneGeometry(hx*2+0.36,hz*2+0.36);
+    cageMat=new THREE.LineBasicMaterial({color:'#fde047',transparent:true,opacity:0.9});
+    const foot=new THREE.LineSegments(new THREE.EdgesGeometry(baseGeo),cageMat);
+    foot.rotation.x=-Math.PI/2;foot.position.set(r.x,0.032,r.z);routeGroup.add(foot);
+    const bx=route.goal?(endPt.x*0.35+r.x*0.65):r.x,bz=route.goal?(endPt.z*0.35+r.z*0.65):r.z;
     beacon=addFloatingBeacon(bx,3.35,bz,false);
   }
-  routeAnimState={pixelTiles,startPulse,startPulseMat,targetRing,targetRingMat,beacon,cageMat};
+  routeAnimState={chevronTex,curvePath,totalLen,orbs,startRing,startPulse,startPulseMat,targetRing,beacon,cageMat};
 }
 function showItem(item){
   const r=rackFor(item);
@@ -442,28 +582,27 @@ function animate(){
   lastAnimTime=now;
   if(highlightedBox)highlightedBox.material.emissiveIntensity=0.7+1.3*(0.5+0.5*Math.sin(now/220));
   if(routeAnimState){
-    const tiles=routeAnimState.pixelTiles,n=tiles.length;
-    const wave=((t*12)%(n+8))-4;
-    for(let i=0;i<n;i++){
-      const dist=Math.abs(i-wave);
-      const boost=Math.max(0,1-dist/3.2);
-      tiles[i].mat.opacity=0.45+0.52*boost;
-      tiles[i].mesh.scale.setScalar(1+0.09*boost);
+    routeAnimState.chevronTex.offset.x-=dt*2.2;
+    const speed=Math.max(0.14,2.8/Math.max(4,routeAnimState.totalLen));
+    for(const o of routeAnimState.orbs){
+      const u=(t*speed+o.offset)%1;
+      const p=routeAnimState.curvePath.getPointAt(u);
+      o.mesh.position.set(p.x,0.036,p.z);
+      const fade=Math.sin(u*Math.PI);
+      o.mesh.material.opacity=0.25+0.75*fade;
     }
+    routeAnimState.startRing.rotation.z=t*0.9;
+    routeAnimState.targetRing.rotation.z=-t*1.1;
     const pulse=(t*0.75)%1;
     routeAnimState.startPulse.scale.setScalar(1+pulse*1.7);
     routeAnimState.startPulseMat.opacity=(1-pulse)*0.85;
-    const ringWave=0.5+0.5*Math.sin(t*4.2);
-    routeAnimState.targetRing.scale.setScalar(1+0.14*ringWave);
-    routeAnimState.targetRingMat.opacity=0.6+0.35*ringWave;
     if(routeAnimState.beacon){
       const b=routeAnimState.beacon;
       if(b.horizontal){
-        b.pin.position.x=b.baseX+Math.sin(t*4.5)*0.09;
-        b.pin.rotation.x=t*1.6;
+        b.pin.position.x=b.baseX+Math.sin(t*4.2)*0.07;
       }else{
-        b.pin.position.y=b.baseY+Math.sin(t*3.8)*0.14;
-        b.pin.rotation.y=t*1.4;
+        b.pin.position.y=b.baseY+Math.sin(t*3.6)*0.12;
+        b.pin.rotation.y=t*1.3;
       }
     }
     if(routeAnimState.cageMat)routeAnimState.cageMat.opacity=0.55+0.45*(0.5+0.5*Math.sin(t*4.5));
