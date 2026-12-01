@@ -86,5 +86,333 @@
     "level": "U4",
     "bin": "13",
     "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1293",
+    "name": "Co hơi phi 6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0125",
+    "name": "Co hơi phi 8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1292",
+    "name": "Co hơi phi 10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0213",
+    "name": "Co hơi phi 16",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0126",
+    "name": "Co hơi phi 18",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1296",
+    "name": "Co hơi ren 08/21",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH2439",
+    "name": "Co hơi ren 9.6/6 (khí nén)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH244",
+    "name": "Co hơi ren 9.6/8 (khí nén)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0218",
+    "name": "Co hơi ren 12/21",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1297",
+    "name": "Co hơi ren 13/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH2194",
+    "name": "Co hơi ren 13/10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0221",
+    "name": "Co hơi ren 21/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1295",
+    "name": "Co hơi ren 21/10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1797",
+    "name": "Co hơi chịu nhiệt FESTO ren 9.7/8 (NPQH-L-G18-Q8-P10)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0220",
+    "name": "Co hơi chịu nhiệt ngắn FESTO ren 13.1/8 (NPQH-L-G14-Q8-P10)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1809",
+    "name": "Co hơi chịu nhiệt FESTO dài 13.1/8 (NPQH-LL-G14-Q8-P10)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1566",
+    "name": "Nối hơi phi 4",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1603",
+    "name": "Nối hơi phi 6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0183",
+    "name": "Nối hơi phi 8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1144",
+    "name": "Nối hơi phi 10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0216",
+    "name": "Nối hơi phi 12",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1148",
+    "name": "Nối hơi phi 16",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1541",
+    "name": "Nối hơi phi 18",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1729",
+    "name": "Nối hơi chịu nhiệt FESTO ren ngoài 9.7/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "6",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0863",
+    "name": "Nối hơi chịu nhiệt FESTO ren 13.1/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1604",
+    "name": "Nối hơi ren 8/6 ly",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1146",
+    "name": "Nối hơi ren 8/21",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH2367",
+    "name": "Nối hơi ren 10/17",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1147",
+    "name": "Nối hơi ren 13/12",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1143",
+    "name": "Nối hơi ren 16/21",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1145",
+    "name": "Nối hơi ren 17/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1142",
+    "name": "Nối hơi ren 21/10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0124",
+    "name": "Nối hơi T phi 8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0124.1",
+    "name": "Nối hơi T phi 8/6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0153",
+    "name": "Nối hơi T phi 12",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1291",
+    "name": "Nối hơi T phi 16",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH3050",
+    "name": "Nối hơi giảm 6/4",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1653",
+    "name": "Nối hơi giảm 10/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1652",
+    "name": "Nối hơi giảm 12/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1654",
+    "name": "Nối hơi giảm 12/10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0129",
+    "name": "Nối hơi Y 17/8 (ren 17) loại chịu nhớt",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U4",
+    "bin": "13",
+    "binRow": "1"
   }
 ]
