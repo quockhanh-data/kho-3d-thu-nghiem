@@ -1,3 +1,4 @@
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js';
 import {taoKeHang} from './ke-hang.js?v=mai-ke-u';
 import {demoItems} from './du-lieu-mau.js';
@@ -575,6 +576,7 @@ form.elements.rack.addEventListener('change',()=>{updateLevelLabels();if(rackId(
 results.addEventListener('click',e=>{const b=e.target.closest('button[data-action]');if(!b)return;const i=items.find(x=>x.code===b.dataset.code);if(!i)return;if(b.dataset.action==='route')showItem(i);if(b.dataset.action==='edit')openEditor(i);if(b.dataset.action==='delete'){if(sharedItems.some(x=>x.code===i.code)){let deleted;try{deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]');if(!Array.isArray(deleted))deleted=[]}catch{deleted=[]}if(!deleted.includes(i.code))deleted.push(i.code);localStorage.setItem(deletedKey,JSON.stringify(deleted))}items=items.filter(x=>x.code!==i.code);if(selectedItem?.code===i.code){selectedItem=null;clearRoute();restoreRackColors()}saveItems()}});
 renderItems();
 const {focusRack, updateCameraFlight} = taoDieuKhienCamera({THREE, camera, controls, canvas, racks, rackRegistry, toast, walls});
+khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,getItems:()=>items,rackId,levelNumber,onShowItem:showItem});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
 function animate(){
   requestAnimationFrame(animate);
