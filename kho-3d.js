@@ -1,5 +1,5 @@
 import { taoDieuKhienCamera } from './dieu-khien-camera.js';
-import {taoKeHang} from './ke-hang.js?v=ke-u-bo-thanh';
+import {taoKeHang} from './ke-hang.js?v=mai-ke-u';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
