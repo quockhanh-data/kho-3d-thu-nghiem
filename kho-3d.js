@@ -66,11 +66,12 @@ rack(-2.4,-24.10,7.0,1.05,'x',10,{style:'simpleBins',roof:true});
 const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,rail:false});
 rack(-5.35,-5.80,4.8,1.10,'z',8,{style:'frame',levels:6,baseY:0.22,levelStep:0.48,postH:3.15,roof:true,roofY:3.10,rail:false});
 const smallRack=rack(-5.35,-9.55,2.4,1.10,'z',4,{style:'frame',levels:4,baseY:0.20,levelStep:0.50,postH:2.05,roof:true,roofY:1.98,rail:false});
-// Bốn chồng hộp nhựa trên kệ nhỏ; mỗi chồng có bốn ngăn.
-const smallRackSteel=mat('#858b88'),smallRackDeck=mat('#777d79'),smallDrawerWhite=mat('#efefea'),smallDrawerYellow=mat('#e2c359');
+// Kệ nhỏ theo ảnh: khung thép xám, bốn chồng hộp trên mặt kệ.
+const smallRackSteel=mat('#979e9d'),smallRackDeck=mat('#8a9290'),smallDrawerWhite=mat('#f4f3eb'),smallDrawerYellow=mat('#e4cc69');
 smallRack.traverse(o=>{if(o.isMesh){if(o.material===steel||o.material===beam)o.material=smallRackSteel;else if(o.material===dark)o.material=smallRackDeck}});
-const smallColors=['#e6d5a0','#aab9df','#e8b4c3','#a9ceb6'].map(c=>mat(c));
-for(let column=0;column<4;column++){const x=-.87+column*.58;for(let row=0;row<4;row++){const y=2.09+row*.18;const front=new THREE.Mesh(new THREE.BoxGeometry(.52,.17,.68),row===3?smallColors[column]:smallDrawerWhite);front.position.set(x,y,0);front.castShadow=true;smallRack.add(front);const trim=new THREE.Mesh(new THREE.BoxGeometry(.52,.025,.70),smallColors[column]);trim.position.set(x,y-.075,0);smallRack.add(trim);const label=new THREE.Mesh(new THREE.BoxGeometry(.24,.025,.012),smallDrawerYellow);label.position.set(x,y+.035,.348);smallRack.add(label);if(row<3){const handle=new THREE.Mesh(new THREE.TorusGeometry(.042,.009,6,16,Math.PI),smallColors[column]);handle.position.set(x,y-.01,.356);handle.rotation.z=Math.PI;smallRack.add(handle)}}}
+const smallColors=['#e8d6a4','#a6b8e2','#e8b3c3','#aed2b8'].map(c=>mat(c));
+const smallLid=new THREE.MeshStandardMaterial({color:'#e3e8e5',transparent:true,opacity:.68,roughness:.3});
+for(let column=0;column<4;column++){const x=-.87+column*.58;for(let row=0;row<4;row++){const y=2.09+row*.18;const front=new THREE.Mesh(new THREE.BoxGeometry(.52,.17,.68),row===3?smallColors[column]:smallDrawerWhite);front.position.set(x,y,0);front.castShadow=true;smallRack.add(front);const trim=new THREE.Mesh(new THREE.BoxGeometry(.52,.025,.70),smallColors[column]);trim.position.set(x,y-.075,0);smallRack.add(trim);const label=new THREE.Mesh(new THREE.BoxGeometry(.26,.026,.012),smallDrawerYellow);label.position.set(x,y+.035,.348);smallRack.add(label);if(row<3){const handle=new THREE.Mesh(new THREE.TorusGeometry(.042,.009,6,16,Math.PI),smallColors[column]);handle.position.set(x,y-.01,.356);handle.rotation.z=Math.PI;smallRack.add(handle)}else{const lid=new THREE.Mesh(new THREE.BoxGeometry(.43,.055,.012),smallLid);lid.position.set(x,y+.052,.349);smallRack.add(lid)}}}
 
 // Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
 rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
