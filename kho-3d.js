@@ -48,7 +48,7 @@ function door(x,z,rot=0){const g=new THREE.Group();const panel=new THREE.Mesh(ne
 const {rackRegistry,rack}=taoKeHang({THREE,scene,steel,beam,binMat,dark,boxMat,mat});
 // Bố cục bám sơ đồ tay: ba đoạn nối tiếp dọc kho; các kệ ngang ngắn, không tạo các lối kệ dài song song.
 // KHÚC 1 · Một kệ dọc sát trái, một kệ ngang phía trên bên phải, một kệ ngang phía dưới bên trái. Lối trống ở cuối thông sang khúc 2.
-rack(-5.35,8.40,5.4,1.10,'z',10);rack(5.40,5.9,4.4,1.10,'x',8);rack(-3.85,14.3,4.1,1.10,'x',8);
+rack(-5.35,8.40,5.4,1.10,'z',10);rack(5.10,5.9,5.4,1.10,'x',10,{style:'frame',levels:5,roof:true,rail:false});rack(-3.10,14.3,5.4,1.10,'x',10,{style:'frame',levels:5,roof:true,rail:false});
 // Hộp nhựa minh họa theo ảnh: tầng 2, 3, 4, tính từ dưới lên.
 const demoDrawers=rackRegistry[0],drawerWhite=mat('#edece4'),drawerColors=['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'],drawerLabel=mat('#e4c568'),drawerHandle=mat('#a5aeb1');
 taoHopKeU({THREE,demoDrawers,mat,drawerWhite,drawerColors,drawerLabel,drawerHandle});
@@ -91,7 +91,7 @@ const rackK=rack(7.35,-30.80,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,r
 // Các chi tiết giống nhau được vẽ theo nhóm để phù hợp cả điện thoại.
 taoHopKeK({THREE,group:rackK,mat,drawerWhite,drawerLabel,binMat});
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
-demoDrawers.scale.y=1.45;rackDD.scale.y=1.45;rackV.scale.y=1.45;rackM.scale.y=1.45;rackL.scale.y=1.45;rackK.scale.y=1.45;rackE.scale.y=1.45;rackI.scale.y=1.45;for(const g of doubleBinsRacks)g.scale.y=1.45;scene.traverse(o=>{if(o.isMesh&&o.material===wallMat){o.position.y*=1.45;o.scale.y*=1.45}});
+demoDrawers.scale.y=1.45;rackRegistry[1].scale.y=1.45;rackRegistry[2].scale.y=1.45;rackDD.scale.y=1.45;rackV.scale.y=1.45;rackM.scale.y=1.45;rackL.scale.y=1.45;rackK.scale.y=1.45;rackE.scale.y=1.45;rackI.scale.y=1.45;for(const g of doubleBinsRacks)g.scale.y=1.45;scene.traverse(o=>{if(o.isMesh&&o.material===wallMat){o.position.y*=1.45;o.scale.y*=1.45}});
 // Nhãn tầng cho các kệ đặt sát tường hoặc vách ngăn; số bắt đầu từ tầng dưới cùng.
 function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1){
   for(let level=1;level<=levels;level++){
