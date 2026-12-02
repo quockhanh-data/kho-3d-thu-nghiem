@@ -13,7 +13,7 @@ export function taoHopKeK({THREE,group,mat,drawerWhite,drawerLabel,binMat}){
   }
   // K4: 10 cột phía cửa, 9 cột phía góc; đánh số từ cửa vào.
   const k4Gap=.14,k4Half=(7.24-k4Gap)/2,k4HitMat=new THREE.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:0,depthWrite:false});
-  const k4Palette=[3,0,4,3,4,4,3,4,2,0,2];
+  const k4Palette=[3,0,4,3,4,4,3,4,2,0,2,3,3,1,0,2,2,1,0];
   for(let column=0;column<19;column++){
     const nearDoor=column<10,n=nearDoor?10:9,index=nearDoor?column:column-10,pitchHalf=k4Half/n,widthHalf=pitchHalf-.018;
     const x=nearDoor?-3.62+(index+.5)*pitchHalf:k4Gap/2+(index+.5)*pitchHalf,color=colors[k4Palette[column]??column%colors.length];
