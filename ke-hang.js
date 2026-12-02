@@ -15,7 +15,7 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
   const colPitch=(L-.30-bayGap)/totalCols;
   const middleX=hasCustomSplit?(-L/2+.15+leftCols*colPitch+bayGap/2):0;
   for(const sx of [-L/2,L/2])for(const dz of [-D/2,D/2]){const p=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);p.position.set(sx,postH/2,dz);p.castShadow=true;g.add(p)}
-  if(style==='doubleBins'){for(const dz of [-D/2,D/2]){const middle=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);middle.position.set(middleX,postH/2,dz);middle.castShadow=true;g.add(middle)}}
+  if(style==='doubleBins'||opts.middlePost){for(const dz of [-D/2,D/2]){const middle=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);middle.position.set(middleX,postH/2,dz);middle.castShadow=true;g.add(middle)}}
   for(let level=0;level<levels;level++){
     const y=baseY+level*levelStep;
     const deck=new THREE.Mesh(new THREE.BoxGeometry(L,.10,D),dark);deck.position.set(0,y,0);deck.castShadow=true;deck.receiveShadow=true;g.add(deck);
@@ -34,7 +34,7 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
   if(hasRoof){const roof=new THREE.Mesh(new THREE.BoxGeometry(L,.10,D),dark);roof.position.set(0,opts.roofY??3.16,0);roof.castShadow=true;roof.receiveShadow=true;g.add(roof)}
   if(style==='doubleBins'){const topDeck=new THREE.Mesh(new THREE.BoxGeometry(L,.10,D),dark);topDeck.position.set(0,3.16,0);topDeck.castShadow=true;topDeck.receiveShadow=true;g.add(topDeck);for(const z of [-D/2,D/2]){const topRail=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.08),beam);topRail.position.set(0,3.16,z);g.add(topRail)}}
   if(style==='simpleBins'){for(let i=0;i<Math.floor(L/1.25);i++){if(i%2===0){const c=new THREE.Mesh(new THREE.BoxGeometry(.85,.55,.7),boxMat);c.position.set(-L/2+.6+i*1.2,3.45,0);c.castShadow=true;g.add(c)}}}
-  g.position.set(x,0,z);if(turn)g.rotation.y=Math.PI/2;g.userData={x,z,len,depth,axis};rackRegistry.push(g);scene.add(g);return g
+  g.position.set(x,0,z);if(turn)g.rotation.y=Math.PI/2;g.userData={x,z,len,depth,axis,style};rackRegistry.push(g);scene.add(g);return g
 }
 return {rackRegistry,rack};
 }
