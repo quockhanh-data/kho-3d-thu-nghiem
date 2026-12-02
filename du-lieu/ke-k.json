@@ -596,39 +596,607 @@
     "name": "Thẻ nhớ màn hình máy tráng lamiTEC MX (AIVV-01184) MEMORY STICK",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
     "level": "3",
-    "bin": "",
-    "binRow": ""
+    "bin": "7",
+    "binRow": "1"
   },
   {
     "code": "09TBD0585",
     "name": "Cảm biến nhận dấu hiệu in (sensor màu R58ECRGB1)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
     "level": "3",
-    "bin": "",
-    "binRow": ""
+    "bin": "6",
+    "binRow": "1"
   },
   {
     "code": "09TBD0535",
     "name": "Thẻ nhớ 2GB phần mềm ZPE-05091G (AIVV-01165)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
     "level": "3",
-    "bin": "",
-    "binRow": ""
+    "bin": "7",
+    "binRow": "3"
   },
   {
     "code": "09TBD0541",
     "name": "Sensor Wenglor I08H003 PNP150mA, UB 10-30V DC (2mm) M8x1",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
     "level": "3",
-    "bin": "",
-    "binRow": ""
+    "bin": "9",
+    "binRow": "1"
   },
   {
     "code": "09TBD0542",
     "name": "Sensor M8(SICK) IME08-01BPSZWDKS29 10-30VDC Ia=200mA Sn=1mm M8x1 AENI-01075",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
     "level": "3",
-    "bin": "",
-    "binRow": ""
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0506",
+    "name": "Bộ nút bấm (máy thâu chỉ TS4.1) - 1066235 keyboard (AZZI-01989) AZZG-00013",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0507",
+    "name": "Module điều khiển hộp quấn I/O Modul (-P20) 80654-0543 - AZZI-01974",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0508",
+    "name": "Module điều khiển lực căng máy thâu chỉ AZZG-00026 APPLICATION MODULE Lin-/twinTAPE 200LX /c no 19-00346-15120",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0509",
+    "name": "Module kết nối tín hiệu cụm thâu (máy thâu chỉ TS4.1) 80654-0545 - AZZI-01986  I / O Module (Gateway)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0510",
+    "name": "Bộ cảm ứng phanh MODULE cho STACOFIL 200X (MODUL BREMSSENSOR FUER STACOFIL 200X) ZME-01157 (IMW-1157), 1053796S",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0514",
+    "name": "Bộ nguồn BUS AIVS-01337 POWER SUPPLY MODULE X20, RJ45 24VDC",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0515",
+    "name": "Bộ nút nhấn (control panel) AIVS-01343 X2X KEYBOARD UNIT / E-RING 24V DC over ethernet provided",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0516",
+    "name": "BOARD công suất - corona máy FORDAH  - IGBT DRIVING BOARD",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0517",
+    "name": "Main Board ( PC board H-C09-24-T24R8-431 )",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0518",
+    "name": "PC Board H-C09-I8-8",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0519",
+    "name": "Transistor công suất SEMIKRON SKM100GB12V 18410 R 0617 / corona máy in FOR DAH xưởng 4",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0520",
+    "name": "Bộ điều khiển loadcell (Two Load Cell Amp Lifter): Module H-A36-2-V2-160M-5",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0521",
+    "name": "Card PLC module giao diện EPM-S110 bus CANopen",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0522",
+    "name": "Card PLC module nguồn Lenze PWR I/O",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0523",
+    "name": "Card PLC modul input lenze EPM-S202",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0524",
+    "name": "Card PLC, modul output Lenze EPM-S302",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0525",
+    "name": "Card PLC, modul ananlog input Lenze EPM-S401",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0526",
+    "name": "Card PLC, cảm biến nhiệt modul ananlog input Lenze EPM-S405",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0527",
+    "name": "Card PLC, modul ananlog output Lenze EPM-S501",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0528",
+    "name": "Bộ điều chỉnh áp suất FESTO VPPE-3-1-1/8-10-010-E1",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0530",
+    "name": "Đế kết nối biến tần B&R AIVS-01485 TERMINAL BLOCK 8TB2104 8TB2104.2210-00 4-pol. push.in 2.5mm²",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0531",
+    "name": "Card truyền thông biến tần B&R AIVF-01484 X2X INTERFECE MODULE 8I1IF109.400-2",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0532",
+    "name": "Thẻ card màn hình máy tráng lamiTEC MX (AIVV-01165) CFAST-CARD",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0534",
+    "name": "Thẻ nhớ màn hình máy tráng lamiTEC MX (AIVV-01176) MEMORY STICK",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0536",
+    "name": "Sensor đầu dò từ M5x0.5, PNP (AENI- 01014, ENI -1014)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0537",
+    "name": "Sensor từ PNP dao cắt hộp quấn chỉ 80438-0078 - AZZI-02054  INDUCTIVE SENSOR",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0538",
+    "name": "Sensor M8x1 BES054Z (BES M08EH1-PSC60F-S49G) 10-30VDC 200mA Sn=6mm PNP (AENI-01069)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0539",
+    "name": "Sensor M8x1 PNP SICK IME08-2N5PSZTOS 1040854 10-30VDC, Ia=200mA, Sn=2.5mm AENI-01007",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0540",
+    "name": "Sensor IMI08-02BPONCOS 1093886 10-30VDC Ia=200mA PNP, Sn=2mm, M8x1",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0543",
+    "name": "Sensor từ BES0068 BESM12MI-PSC40B-S04G 10-30VDC (AENI-01018, AENI-01054, AENI-01005/PROXIMITY SWITCH INDUCTIVE M12x1, PNP, plug)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0544",
+    "name": "Cảm biến (sensor từ M12x1 - AENI-01088)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0545",
+    "name": "Đầu dò từ phi 12 (sensor từ)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0546",
+    "name": "Sensor PR12-4DN",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0547",
+    "name": "Sensor UP2RD-4PA",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0548",
+    "name": "Sensor từ PR30-15AO",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0549",
+    "name": "IME08-02BPSZT0K1040869 (Sensor M8/2mmA) PNP",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0550",
+    "name": "Sensor cảm biến điện dung (AENK-01022)/PROXIMITY SWITCH, CAPACITIVE 10-60 VDC PNP M30x1.5/graviTEC",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0551",
+    "name": "Cảm biến (Sensor màu báo hết chỉ ngang AELT-01035) REFLECTION LIGHT SCANNER PNP red light M12 plug",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0552",
+    "name": "Sensor báo hết chỉ ngang máy RX6.1 pro AELT-01076 REFLEX PHOTOELECTRIC PROXIMITY SWITCH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0553",
+    "name": "I.R Sensor M -18(IPL) (báo hết chỉ-Sensor quang)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0554",
+    "name": "Magnetic sensor MG5001(ADITYA) (báo hết chỉ-Sensor từ)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0555",
+    "name": "Sensor từ IFM IE5295 (IFM Đức)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0556",
+    "name": "Sensor từ báo đứt chỉ ngang ZME-01086C",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0557",
+    "name": "Sensor phản quang 10-30VDC (giám sát chỉ dọc)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0558",
+    "name": "Phản quang của sensor giám sát chỉ dọc",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0559",
+    "name": "Sensor từ (AS-35)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0560",
+    "name": "Sensor từ M8x1 NPN",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0561",
+    "name": "Sensor MHRM 12G5501/S14 Baumer 139244 GEAR SEOR (FOR CAMERA) máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0562",
+    "name": "Đầu chỉnh biên khí EPC SENSOR A.JINS AIR EYE EL-1 máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0563",
+    "name": "Sensor chỉnh biên TOUGU DENKI NO.74901 máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0564",
+    "name": "Sensor WO-DNPW2 máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0565",
+    "name": "Sensor WO-DPPW2 máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0566",
+    "name": "Sensor từ (cảm biến tiệm cận) PM8-02N-K PROXIMITY SENSOR máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0567",
+    "name": "Sensor từ (cảm biến tiệm cận) PM-4NA  PROXIMITY SENSOR máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0568",
+    "name": "Cảm biến dịch chuyển vị trí sensor LWH-0130 Novotechnik",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0569",
+    "name": "Cảm biến chỉnh biên /Fife Guide Sensor A00021 E-SEN-023",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0570",
+    "name": "Cảm biến A00109/Z000623 Sensor M12x1x45 Sensor E-SEN-045",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0571",
+    "name": "Cảm biến vật FCM2-1204N-A3U2( sensor quang M18 10-30VDC CDR-30X )",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0572",
+    "name": "Cảm biến biên miếng dán (OPTOELECTRONIC EDGE SENSOR Base Width: 40 mm) AZHM-01902",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0573",
+    "name": "Sensor quang PNP AELT-01032 - Sick WTB4S-3P3260S02. P/N: 1 044 275 REFLECTION LIGHT SCANNER PNP red light plug",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0574",
+    "name": "Sensor màu nhận dấu hiệu in. AELT-01043 KONTRAST-U-FARBSENSOR",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0575",
+    "name": "Sensor quang báo lỗi khổ mành. AELR-01036 LIGHT BARRIER (MKSC-99137)10-36VDC, PNP",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0576",
+    "name": "Sensor quang báo hết cuộn mành.REFLECTION LIGHT SCANNER PNP infrared plug AELT-01038 cụm UNWINDER",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0577",
+    "name": "Cảm biến chỉnh biên OPTOELECTRONIC EDGE SENSOR (AZHM-01972)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0578",
+    "name": "Sensor màu nhận dấu hiệu in / AELT-01064 CONTRAST SENSOR Push/Pull IO-Link / Bế 4.2 (SICK DE-79183)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0579",
+    "name": "Sensor quang báo lỗi khổ mành (cụm mở miệng bao). AELR-01054 / REFLECTION LASER LIGHT BARRIER 10-30VDC PNP IO-Link (Bế 4.2)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0580",
+    "name": "Sensor áp suất (máy TEMPRO) AZFK-02255 PRESSURE SENSOR PC010V-201-2UPN8X-H1141",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0581",
+    "name": "Cảm biến (sensor) áp suất máy tempro APUW-01040 (Mã mới VYC-02005)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0582",
+    "name": "Cảm biến cánh cửa AEEK-01110 SAFETY SWITCH SET 37x26x18mm M8 Sa=10mm",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0583",
+    "name": "Cảm biến quang (sensor) 10-30VDC PNP IO-Link (REFLECTION LASER  LIGHT BARRIER) AELR-01054",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0584",
+    "name": "Sensor quang SICK WL12-3P2431 (DC 10-30V) AELR-01041 REFLECTIONS-LIGHT BARRIER relay polarisation guide plug",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "4"
   }
 ]
