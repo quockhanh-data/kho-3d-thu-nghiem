@@ -1,7 +1,7 @@
-import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=1';
+import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u3-2';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=3';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=ke-k-4-1';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=u3-2';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=ke-k5-1';
 import {taoKeHang} from './ke-hang.js?v=cay-giua-1';
 import {demoItems} from './du-lieu-mau.js';

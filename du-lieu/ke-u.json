@@ -414,5 +414,421 @@
     "level": "U4",
     "bin": "13",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0128",
+    "name": "Co nối hơi 21/10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH2437",
+    "name": "Khớp nối hơi nhanh dây 8MM (khí nén)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH2438",
+    "name": "Khớp nối hơi nhanh dây 10MM (khí nén)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0728",
+    "name": "Cổ dê inox phi 17",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0701",
+    "name": "Cổ dê phi 60 inox",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0895",
+    "name": "Cổ dê INOX 304 - 16",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0730",
+    "name": "Cổ dê inox 304 - 17",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH427",
+    "name": "Cổ dê inox 304 BL 60",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0731",
+    "name": "Cổ dê inox 27 - 34",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0732",
+    "name": "Cổ dê inox 27 - 35",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH3055",
+    "name": "Cổ dê treo ống 20 (đai treo ống D20)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1883",
+    "name": "Cổ dê treo ống 34",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0696",
+    "name": "Cổ dê phi 17",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0694",
+    "name": "Cổ dê phi 20",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0697",
+    "name": "Cổ dê phi 21",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1156",
+    "name": "Cổ dê phi 23",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH2498",
+    "name": "Cổ dê treo ống phi 49",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1458",
+    "name": "Cổ dê treo ống phi 114",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1457",
+    "name": "Cổ dê treo ống phi 200",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0695",
+    "name": "Cổ dê phi 13",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0726",
+    "name": "Cổ dê phi 25",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0698",
+    "name": "Cổ dê phi 27",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0700",
+    "name": "Cổ dê phi 34",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1157",
+    "name": "Cổ dê phi 38",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "6",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0699",
+    "name": "Cổ dê phi 42",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0723",
+    "name": "Cổ dê phi 45",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0727",
+    "name": "Cổ dê phi 49",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH2206",
+    "name": "Cổ dê phi 50",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1030",
+    "name": "Cổ dê 12-22",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1860",
+    "name": "Cổ dê Bulong Inox phi 20",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1461",
+    "name": "Cổ dê ôm phi 114",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1859",
+    "name": "Cổ dê 2 dây phi 19",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0972",
+    "name": "Cổ dê ôm 4 inch",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH2271",
+    "name": "Cổ dê treo ống 25 (đai treo ống D25)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1900",
+    "name": "Omega 27 (cổ dê ôm)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1899",
+    "name": "Omega 42 (cổ dê ôm)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0123",
+    "name": "Đầu nối hơi 17/10 (ren 17)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0122",
+    "name": "Đầu giảm ren 13/8, nối hơi",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1729.1",
+    "name": "Nối hơi ren ngoài 9.7/8 loại thường",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0231",
+    "name": "Co sắt ren phi 49",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1887",
+    "name": "Đuôi chuột thau 17/14",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1761",
+    "name": "Phao cơ ren ngoài 27 (phao bóng)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "11",
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ U VẬT TƯ PHỤ",
+        "level": "U3",
+        "bin": "12",
+        "binRow": "3"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-KH1517",
+    "name": "Đồng hồ báo áp suất PY500",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "11",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH2763.1",
+    "name": "Ống xả nước lavabo",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "11",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH2806",
+    "name": "Bộ van xả nước tự động MIC-A",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH2193",
+    "name": "Nối chữ Y ren 17/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1430",
+    "name": "Đầu giảm PVC 42/34",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "12",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0130",
+    "name": "Nối thẳng 17/13",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1707",
+    "name": "Tê hơi phi 10",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1874",
+    "name": "Vú mỡ (núm mỡ) ATSE-01028 CONE GREASE NIPPLE M6 X 1",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "13",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH2691",
+    "name": "Giấy phản quang đo tốc độ vòng quay",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U3",
+    "bin": "13",
+    "binRow": "4"
   }
 ]
