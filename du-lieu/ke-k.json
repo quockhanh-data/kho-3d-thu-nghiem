@@ -1,0 +1,594 @@
+[
+  {
+    "code": "09TBD0646",
+    "name": "Đầu lắp cảm biến 2 (Z4I-12569B)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "8",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0645",
+    "name": "Cảm biến chỉnh biên dao cắt, NON-RETURNABLE LIGHT BARRIER infrared 50m, 4-20mA/PNP AELE-01008",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "7",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0644",
+    "name": "Cáp tín hiệu cảm biến pít tông (AENZ-01089) M8 x 1 3-pol. l= 10,0m model: 7000-08201-2101000",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "6",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0643",
+    "name": "Dây tín hiệu sensor M8, COUPLING SOCKET ANGLE M8 x 1, 10m, 3-pole, yellow / AEEZ-01003",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "5",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0642",
+    "name": "Dây tín hiệu sensor M8 x 3 pole, AENZ-01018, COUPLING SOCKET STRAIGHT, 5m",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "4",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0641",
+    "name": "Dây tín hiệu sensor, COUPLING SOCKET STRAIGHT M8 x 1, 3-pole, 5m, AENZ-01018 (ENZ-1018)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "3",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0640",
+    "name": "Bộ sensor dao cắt biên VYC-00409G, EDGE-SENSOR WITH ONE-WAY-LIGHT BARRIER",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "2",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0639",
+    "name": "Sensor chỉnh biên ULTRASONIC EDGE SENSOR, base width 30mm / AENU-01013",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "1",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0638",
+    "name": "Đầu dò áp suất + nhiệt độ, MELT PRESSURE SENSOR + TEMP 0-500 bar, 4-20mA (AIRD-01081)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "8",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0637",
+    "name": "Đầu dò áp suất, MELT PRESSURE SENSOR 0-500 bar, 4-20mA (AIRD-01080)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "7",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0636",
+    "name": "Dây tín hiệu đầu dò áp suất AEKD-01015, DATA LINE AND SHIELD 4 x 0,5 mm² x 5m",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "6",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0635",
+    "name": "Cảm biến áp suất, nhiệt độ 0-500 bar, 0-10 V (MELT PRESSURE SENSOR + TEMP.) / AIRD-01047",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "5",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0634",
+    "name": "Cảm biến áp suất (MELT PRESSURE SENSOR 0-500 bar 0-10 V) / AIRD-01049",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "4",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0633",
+    "name": "Dây tín hiệu đầu dò áp suất M16 x 0,75, 8-pol., 15m, AENZ-01129 COUPLING SOCKET STRAIGHT SHIELD",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "3",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0632",
+    "name": "Đầu dò áp suất + nhiệt, MELT PRESSURE SENSOR + TEMP. 0-500 bar, 4-20mA M12 CAN-Open AIRD-01061",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "2",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0631",
+    "name": "Đầu dò áp suất AIRD-01060, MELT PRESSURE SENSOR 0-500 bar CAN-Open, 4-20mA M12",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "1",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0655",
+    "name": "Dây tín hiệu M8 x 1 3-pole l= 5,0m / COUPLING SOCKET ANGLE M8 x 1 3-pole l= 5,0m AENZ-01028 (ENZ-1028)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "9",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0656",
+    "name": "Dây tín hiệu  M12 x 1 4-pole l= 2,0m / COUPLING SOCKET ANGLE M12 x 1 4-pole l= 2,0m AENZ-01020 (ENZ-1020)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "10",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0657",
+    "name": "Dây tín hiệu solenoid 2POL+1 FORM A/24 V AC/DC, l = 5m/COUPLING SOCKET WITH APVZ-01340",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "11",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0658",
+    "name": "Dây tín hiệu solenoid 2POL+1 FORM A/24 V AC/DC, l = 10m APVZ-01340",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "12",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0659",
+    "name": "Dây tín hiệu OUPLING SOCKET STRAIGHT M8 x 1 l=5,0m 4-pole yellow - AEEZ-01013",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "13",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0660",
+    "name": "Dây tín hiệu nối sensor M12*1 (AENZ-01019 - ENZ-1019)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "14",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0661",
+    "name": "Dây tín hiệu M12 x 1 4-pol. l=10.0m",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "15",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0647",
+    "name": "Bộ xylanh dao cắt tráng (Xy Lanh MY1B40-1600Z, Cảm Biến D-M9BL,Gá Gắn BMY3-016)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "9",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0648",
+    "name": "Dây tín hiệu cảm biến cánh cửa AEEZ-01002 M8 x 1 l=10,0m 4-pole yellow",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "10",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0649",
+    "name": "Dây tín hiệu sensor  AENZ-01034 M8 x 1 l=10,0m 3-pole",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "11",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0650",
+    "name": "Dây tín hiệu sensor  AENZ-01035 M12 x 1 l=10,0m 4-pole",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "12",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0651",
+    "name": "Dây tín hiệu sensor  AENZ-01044; AENZ-01031, M8 x 1 l=10,0m 4-pole",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "13",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0652",
+    "name": "Dây tín hiệu sensor  AENZ-01045 M12 x 1 l=10,0m 5-pole",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "14",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0653",
+    "name": "Dây tín hiệu M12 x 1 4-pole l= 5,0m / COUPLING SOCKET STRAIGHT SHIELD AENZ-01009 (ENZ-1009)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "15",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0654",
+    "name": "Dây tín hiệu COUPLING SOCKET STRAIGHT SHIELD M12 x 1 l= 5,0m 5-pole AENZ-01038",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "16",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0586",
+    "name": "Sensor cảm biến từ thân xy lanh  BMF00C4 BMF 235K-PS-C-2A-SA2-S49-00,3",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0587",
+    "name": "Sensor ben Festo (Cảm biến từ pít tông  DS1-EP-020)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0588",
+    "name": "Cảm biến góc quay PM1360p-F130.1E8-V15. AEPW-01020 WINKELMESSSYSTEM induk tiv, analog I/U, 360 par",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0589",
+    "name": "Cảm biến xylanh (pít tông) D-Z73 SMC REED SWITCH máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0590",
+    "name": "Cảm biến RCB-2M REED SWITCH máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0591",
+    "name": "Cảm biến RCA-2M (HV3) REED SWITCH máy in FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0592",
+    "name": "Cảm biến RCE1-2M REED SWITCH máy FOR DAH",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0593",
+    "name": "Đầu dò nhiệt (cảm biến nhiệt lạnh) Carel IR33W7HR20 - Chiller xưởng 4",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0594",
+    "name": "Đầu dò áp suất G1/4 - 250 - 250 mbar - APUW-01020",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0595",
+    "name": "Đầu dò nhiệt nước AIRZ-01082  PLUG-IN THERMO ELEMENT \"K\" NiCr-Ni d6 x 175mm l=10",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0596",
+    "name": "Đầu dò nhiệt (tổ ong) AIRZ-01083 MANTLE THERMOCOUPLE \"K\" NiCr-Ni d1,5 x 150",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0597",
+    "name": "Đế gắn đầu dò nhiệt khí nóng Z3W-10492A SENSOR HOLDER",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0598",
+    "name": "Đầu dò áp suất PT124G-121-M22-152/460 (0-30MPa, 2mV/V, 10VDC)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0599",
+    "name": "Đầu dò nhiệt phi 4 (loại gài)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0600",
+    "name": "Đầu dò nhiệt 3M",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0601",
+    "name": "Đầu dò nhiệt phi 4 (loại ren vặn)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0602",
+    "name": "Đầu dò nhiệt AIRZ-01084 (lò ủ) PLUG-IN THERMOCOUPLE  \"L\" Fe-CuNi d6 x 220",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0603",
+    "name": "Đầu dò nhiệt nước AIRZ-01043 Thermo element with conneeeting head \"L\" Fe-CuNi D7 x 50",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0604",
+    "name": "Đầu dò nhiệt motor vít - Mantle thermocouple \"L\" Fe-CuNi d1,5 AIRZ-01137",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0605",
+    "name": "Đầu dò nhiệt D6*20, I=10m (AIRZ-01047, IRZ-1047) blug-in thermocouple \"L\" Fe-culi",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0606",
+    "name": "Đầu dò nhiệt D6*20, I=14m (AIRZ-01036, IRZ-1036)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0607",
+    "name": "Bộ chuyển đổi nhiệt MECY-04009 EXTENSION EXTRUDER DRIVE PT1000 TO KTY84",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0608",
+    "name": "Đầu dò nhiệt tráng AIRZ-01047 PLUG-IN THERMOCOUPLE  \"L\" Fe-CuNi d6 x 220",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0609",
+    "name": "Đầu dò nhiệt lạnh",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0610",
+    "name": "Đầu dò nhiệt FeCuNi Ø5x12x6mm (TEMPERTURE SENSOR) AZEX-01451",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0611",
+    "name": "Cảm biến pít tông dạng công tắc AEGS-01088 REED SWITCH + LED  5-30V AC/DC l= 5,0m (SME-8M-26-24V-K-5-OE 578249 K213 CE)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0612",
+    "name": "Cảm biến Pít tông - AEGS-01085/MAGNETIC SWITCH (PNP) 10-30V DC, M8-plug, 3pole",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0613",
+    "name": "Cảm biến pít tông  / MAGNETIC SWITCH (REED) AND LED 10-170V DC - l=5m AEGS-01056",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0614",
+    "name": "Cảm biến quang REFLECTION LIGHT CANNER / PNP, IO-Link, Laser, Plug connector / AELT-01047",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0615",
+    "name": "Cảm biến đường kính cuộn AENU-01015 ULTRASONIC SENSOR ANALO",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0616",
+    "name": "Cảm biến vị trí dây cáp cụm lô tráng Imax=1000mm (WIRE ROPE POSITION SENSOR) AEPW-01009",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0617",
+    "name": "Cảm biến pít tông 10-28 VCD, (REED SWITCH INDUCTIVE) AEGS-01050 model M/42/P",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0618",
+    "name": "Cảm biến quang 10-30V DC PNP (REFLECTION LASER  LIGHT BARRIER) AELR-01026",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0619",
+    "name": "Cảm biến ánh sáng an toàn (SAFETY LIGHT BERRIER) AELS-00005",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0620",
+    "name": "Cảm biến ánh sáng an toàn (SAFETY LIGHT BERRIER) AELS-00004 SICK - L41E-21KA1A",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0621",
+    "name": "Cảm biến pít tông REED SWITCH PNP + LED 10-30V DC l=0,3m M8-plug / AEGS-01099",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0622",
+    "name": "Sensor cảm biến mức nước AENU-01026 ULTRASONIC SENSOR M18 350mm 0-10V",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0623",
+    "name": "Cảm biến pít tông bộ dao tự động \nREED SWITCH PNP\n10-30VDC, M8-plug, 3pole - AEGS-01083 - SME-10M-DS-24V-E-2,5-LOE",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0624",
+    "name": "Cảm biến (Sensor) lực căng sợi chỉ Z3C-04750A KRAFTSENSOR FORCE GAUGE",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0625",
+    "name": "Giắc kết nối cảm biến lực căng AIKP-01130 FEDERLEISTE 4polig, RM3,5mm, f.Kraftsenso / máy cuốn chỉ stacoFIL 200XE",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0626",
+    "name": "Cảm biến thắng, máy thâu chỉ TS 3.1 - Z4C-04060C (GEBER), 1053274S",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0627",
+    "name": "Sensor quang BOSOOLM: BOS 18KW-PA-1LQH-S4-C AELR-01026",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0630",
+    "name": "Sensor cảm biến lực căng VYC-00652C (VYC-00652D)- FORCE GAUGE WITH THREAD-ROLLER - KRAFTSENSOR M. SCHUTZKAPPE",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "3"
+  }
+]

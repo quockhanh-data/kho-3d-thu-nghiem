@@ -1,0 +1,130 @@
+[
+  {
+    "code": "09TBP-BL065",
+    "name": "Bulong kẽm M14*60",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL067",
+    "name": "Bulong M16*50",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL068",
+    "name": "Bulong M16*70",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL069",
+    "name": "Bulong M16*80",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL070",
+    "name": "Bulong M16*120,(16*110)",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL071",
+    "name": "Bulong M18*70",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL074",
+    "name": "Bulong M20*80",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL075",
+    "name": "Bulong M20*120",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL080",
+    "name": "Lục giác M3*5",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL081",
+    "name": "Lục giác M3*10",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL082",
+    "name": "Lục giác M3*15",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL083",
+    "name": "Lục giác M3*20",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL084",
+    "name": "Lục giác M3*30",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL085",
+    "name": "Lục giác M30*110",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL086",
+    "name": "Lục giác M4*10",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL087",
+    "name": "Lục giác M4*15",
+    "rack": "KỆ NHỎ 4 TẦNG",
+    "level": "4",
+    "bin": "4",
+    "binRow": "4"
+  }
+]

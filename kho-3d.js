@@ -1,3 +1,6 @@
+import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=1';
+import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=1';
+import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=ke-k-4-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=ke-k5-1';
 import {taoKeHang} from './ke-hang.js?v=cay-giua-1';
@@ -48,12 +51,7 @@ const {rackRegistry,rack}=taoKeHang({THREE,scene,steel,beam,binMat,dark,boxMat,m
 rack(-5.35,8.40,5.4,1.10,'z',10);rack(5.40,5.9,4.4,1.10,'x',8);rack(-3.85,14.3,4.1,1.10,'x',8);
 // Hộp nhựa minh họa theo ảnh: tầng 2, 3, 4, tính từ dưới lên.
 const demoDrawers=rackRegistry[0],drawerWhite=mat('#edece4'),drawerColors=['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'],drawerLabel=mat('#e4c568'),drawerHandle=mat('#a5aeb1');
-const drawerGeo=new THREE.BoxGeometry(.38,.10,.70),drawerMats=drawerColors.map(color=>mat(color));
-const drawerLabels=new THREE.InstancedMesh(new THREE.BoxGeometry(.18,.022,.012),drawerLabel,156),drawerHandles=new THREE.InstancedMesh(new THREE.TorusGeometry(.035,.007,6,16,Math.PI),drawerHandle,156),drawerMatrix=new THREE.Matrix4();let drawerIndex=0;
-for(const level of [1,2,3]){const deckY=.28+level*.57;for(let column=0;column<13;column++){const x=-2.49+column*.415;for(let row=0;row<4;row++){const y=deckY+.115+row*.105;const drawer=new THREE.Mesh(drawerGeo,row===3?drawerMats[column%drawerMats.length]:drawerWhite);drawer.position.set(x,y,0);drawer.userData.location={level:level+1,column:column+1,row:row+1};drawer.castShadow=true;demoDrawers.add(drawer);drawerMatrix.makeTranslation(x,y+.03,.356);drawerLabels.setMatrixAt(drawerIndex,drawerMatrix);drawerMatrix.makeRotationZ(Math.PI);drawerMatrix.setPosition(x,y-.012,.365);drawerHandles.setMatrixAt(drawerIndex,drawerMatrix);drawerIndex++}}}
-drawerLabels.instanceMatrix.needsUpdate=true;drawerHandles.instanceMatrix.needsUpdate=true;drawerLabels.computeBoundingSphere();drawerHandles.computeBoundingSphere();demoDrawers.add(drawerLabels,drawerHandles);
-// Nhãn tầng trên cột đứng của KỆ U, tính từ dưới lên.
-for(let level=1;level<=5;level++){const c=document.createElement('canvas');c.width=160;c.height=96;const ctx=c.getContext('2d');ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,160,96);ctx.fillStyle='#24333c';ctx.font='bold 62px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('U'+level,80,51);const label=new THREE.Mesh(new THREE.PlaneGeometry(.23,.14),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(c),side:THREE.DoubleSide}));label.position.set(2.70,.28+(level-1)*.57,.612);demoDrawers.add(label)}
+taoHopKeU({THREE,demoDrawers,mat,drawerWhite,drawerColors,drawerLabel,drawerHandle});
 // KHÚC 2 · Kéo dài ra, chia làm 2 nửa với bàn máy tính làm trung tâm.
 // Nửa trên Khúc 2 (từ bàn hướng về kho lạnh): KỆ A, KỆ B, KỆ C, KỆ D lấy chuẩn 23 ô (8.05m: 12 trái + 11 phải) và KỆ Đ sát vách kho lạnh.
 const doubleBinsRacks=[
@@ -69,11 +67,7 @@ const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,ra
 rack(-5.35,-5.80,4.8,1.10,'z',8,{style:'frame',levels:6,baseY:0.22,levelStep:0.48,postH:3.15,roof:true,roofY:3.10,rail:false});
 const smallRack=rack(-5.35,-9.55,2.4,1.10,'z',4,{style:'frame',levels:4,baseY:0.20,levelStep:0.50,postH:2.05,roof:true,roofY:1.98,rail:false});
 // Kệ nhỏ theo ảnh: khung thép xám, bốn chồng hộp trên mặt kệ.
-const smallRackSteel=mat('#979e9d'),smallRackDeck=mat('#8a9290'),smallDrawerWhite=mat('#f4f3eb'),smallDrawerYellow=mat('#e4cc69');
-smallRack.traverse(o=>{if(o.isMesh){if(o.material===steel||o.material===beam)o.material=smallRackSteel;else if(o.material===dark)o.material=smallRackDeck}});
-const smallColors=['#e8d6a4','#a6b8e2','#e8b3c3','#aed2b8'].map(c=>mat(c));
-const smallLid=new THREE.MeshStandardMaterial({color:'#e3e8e5',transparent:true,opacity:.68,roughness:.3});
-for(let column=0;column<4;column++){const x=-.87+column*.58;for(let row=0;row<4;row++){const y=2.09+row*.18;const front=new THREE.Mesh(new THREE.BoxGeometry(.52,.17,.68),row===3?smallColors[column]:smallDrawerWhite);front.position.set(x,y,0);front.userData.location={level:4,column:column+1,row:row+1};front.castShadow=true;smallRack.add(front);const trim=new THREE.Mesh(new THREE.BoxGeometry(.52,.025,.70),smallColors[column]);trim.position.set(x,y-.075,0);smallRack.add(trim);const label=new THREE.Mesh(new THREE.BoxGeometry(.26,.026,.012),smallDrawerYellow);label.position.set(x,y+.035,.348);smallRack.add(label);if(row<3){const handle=new THREE.Mesh(new THREE.TorusGeometry(.042,.009,6,16,Math.PI),smallColors[column]);handle.position.set(x,y-.01,.356);handle.rotation.z=Math.PI;smallRack.add(handle)}else{const lid=new THREE.Mesh(new THREE.BoxGeometry(.43,.055,.012),smallLid);lid.position.set(x,y+.052,.349);smallRack.add(lid)}}}
+taoHopKeNho({THREE,smallRack,mat,steel,beam,dark});
 
 // Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
 rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
@@ -95,48 +89,7 @@ doubleBinsRacks.push(
 const rackK=rack(7.35,-30.80,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackE=rack(-1.60,-25.45,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackI=rack(-1.60,-35.675,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
 // Kệ K: ba tầng hộp ngăn kéo màu, tầng trên cùng có hai hàng khay xanh.
 // Các chi tiết giống nhau được vẽ theo nhóm để phù hợp cả điện thoại.
-function populateRackK(group){
-  const batches=new Map(),unitBox=new THREE.BoxGeometry(1,1,1),handleGeo=new THREE.TorusGeometry(.035,.007,6,16,Math.PI),dummy=new THREE.Object3D();
-  const colors=['#a9c7d0','#b8bcb6','#d4b2b4','#aed2b8','#e8d6a4'].map(c=>mat(c));
-  function part(geometry,material,x,y,z,sx=1,sy=1,sz=1,rz=0){let byMaterial=batches.get(geometry);if(!byMaterial){byMaterial=new Map();batches.set(geometry,byMaterial)}let matrices=byMaterial.get(material);if(!matrices){matrices=[];byMaterial.set(material,matrices)}dummy.position.set(x,y,z);dummy.rotation.set(0,0,rz);dummy.scale.set(sx,sy,sz);dummy.updateMatrix();matrices.push(dummy.matrix.clone())}
-  const columns=18,pitch=7.24/columns,width=pitch-.018;
-  for(let level=2;level<=3;level++)for(let column=0;column<columns;column++)for(let row=0;row<4;row++){
-    const x=-3.62+(column+.5)*pitch,y=.28+(level-1)*.57+.115+row*.105,color=colors[column%colors.length];
-    part(unitBox,row===3?color:drawerWhite,x,y,0,width,.10,.70);
-    part(unitBox,color,x,y-.045,-.354,width,.012,.012);
-    part(unitBox,drawerLabel,x,y+.030,-.357,width*.55,.020,.012);
-    if(row<3)part(handleGeo,color,x,y-.010,-.369,1,1,1,Math.PI);
-  }
-  // K4: 10 cột phía cửa, 9 cột phía góc; đánh số từ cửa vào.
-  const k4Gap=.14,k4Half=(7.24-k4Gap)/2,k4HitMat=new THREE.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:0,depthWrite:false});
-  const k4Palette=[3,0,4,3,4,4,3,4,2,0,2];
-  for(let column=0;column<19;column++){
-    const nearDoor=column<10,n=nearDoor?10:9,index=nearDoor?column:column-10,pitchHalf=k4Half/n,widthHalf=pitchHalf-.018;
-    const x=nearDoor?-3.62+(index+.5)*pitchHalf:k4Gap/2+(index+.5)*pitchHalf,color=colors[k4Palette[column]??column%colors.length];
-    const hitGeo=new THREE.BoxGeometry(widthHalf,.10,.70);
-    for(let row=0;row<4;row++){
-      const y=.28+3*.57+.115+row*.105;
-      part(unitBox,row===3?color:drawerWhite,x,y,0,widthHalf,.10,.70);
-      part(unitBox,color,x,y-.045,-.354,widthHalf,.012,.012);
-      part(unitBox,drawerLabel,x,y+.030,-.357,widthHalf*.55,.020,.012);
-      if(row<3)part(handleGeo,color,x,y-.010,-.369,1,1,1,Math.PI);
-      const hit=new THREE.Mesh(hitGeo,k4HitMat);hit.position.set(x,y,0);hit.userData.location={level:4,column:column+1,row:4-row};group.add(hit);
-    }
-  }
-  const kBinHitGeo=new THREE.BoxGeometry((7.24-.14)/16-.025,.18,.80),kBinHitMat=new THREE.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:0,depthWrite:false});
-  const binColumns=16,binGap=.14,binPitch=(7.24-binGap)/binColumns,binWidth=binPitch-.025,front=-.48,back=.32,mid=(front+back)/2,depth=back-front,deckY=.28+4*.57;
-  for(let row=0;row<2;row++)for(let column=0;column<binColumns;column++){
-    const x=-3.62+(column+.5)*binPitch+(column>=8?binGap:0),base=deckY+.10+row*.225;
-    part(unitBox,binMat,x,base,mid,binWidth,.035,depth);
-    part(unitBox,binMat,x,base+.09,back,binWidth,.18,.035);
-    for(const side of [-1,1])part(unitBox,binMat,x+side*(binWidth/2-.012),base+.09,mid,.025,.18,depth);
-    part(unitBox,binMat,x,base+.035,front,binWidth,.055,.035);
-    part(unitBox,drawerLabel,x,base+.052,front-.022,binWidth*.76,.023,.012);
-    const hit=new THREE.Mesh(kBinHitGeo,kBinHitMat);hit.position.set(x,base+.09,mid);hit.userData.location={level:5,column:column+1,row:row===1?'trên':'dưới'};group.add(hit);
-  }
-  for(const [geometry,materials] of batches)for(const [material,matrices] of materials){const mesh=new THREE.InstancedMesh(geometry,material,matrices.length);matrices.forEach((matrix,index)=>mesh.setMatrixAt(index,matrix));mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();group.add(mesh)}
-}
-populateRackK(rackK);
+taoHopKeK({THREE,group:rackK,mat,drawerWhite,drawerLabel,binMat});
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
 demoDrawers.scale.y=1.45;rackDD.scale.y=1.45;rackV.scale.y=1.45;rackM.scale.y=1.45;rackL.scale.y=1.45;rackK.scale.y=1.45;rackE.scale.y=1.45;rackI.scale.y=1.45;for(const g of doubleBinsRacks)g.scale.y=1.45;scene.traverse(o=>{if(o.isMesh&&o.material===wallMat){o.position.y*=1.45;o.scale.y*=1.45}});
 // Nhãn tầng cho các kệ đặt sát tường hoặc vách ngăn; số bắt đầu từ tầng dưới cùng.
@@ -223,7 +176,7 @@ function makeRackTag(code,x,z,tagY=3.8){
   scene.add(sp);
 }
 const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const tagX=id==='B10'?g.userData.x-g.userData.len/2:id==='KD1'?g.userData.x+g.userData.len/2:g.userData.x;makeRackTag(id,tagX,g.userData.z,g.scale.y>1.2?5.15:id==='X02'?3.55:3.8);return{id,section,group:g,...g.userData}});
-const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./vat-tu.json?v=ke-k4-43-1',{signal:controller.signal});if(!response.ok)throw new Error('Không tải được dữ liệu');const data=await response.json();if(!Array.isArray(data))throw new Error('Dữ liệu không hợp lệ');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;renderItems();$('addItem').disabled=false;}
+const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./du-lieu/danh-sach.json?v=chia-ke-1',{signal:controller.signal,cache:'no-cache'});if(!response.ok)throw new Error('Không tải được danh sách kệ');const files=await response.json();if(!Array.isArray(files)||files.some(f=>typeof f!=='string'||!/^ke-[a-z0-9-]+\.json$/.test(f))||new Set(files).size!==files.length)throw new Error('Danh sách kệ không hợp lệ');const groups=await Promise.all(files.map(async file=>{const r=await fetch('./du-lieu/'+file+'?v=chia-ke-1',{signal:controller.signal,cache:'no-cache'});if(!r.ok)throw new Error('Không tải được dữ liệu kệ');const data=await r.json();if(!Array.isArray(data))throw new Error('Dữ liệu kệ không hợp lệ');return data}));const data=groups.flat();if(new Set(data.map(i=>String(i.code||'').toLowerCase())).size!==data.length)throw new Error('Mã vật tư bị trùng');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;renderItems();$('addItem').disabled=false;}
 let selectedItem=null,currentEditCode=null;let routeGroup=new THREE.Group();scene.add(routeGroup);
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
