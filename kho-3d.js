@@ -107,9 +107,9 @@ function populateRackK(group){
     part(unitBox,drawerLabel,x,y+.030,-.357,width*.55,.020,.012);
     if(row<3)part(handleGeo,color,x,y-.010,-.369,1,1,1,Math.PI);
   }
-  const binWidth=pitch-.025,front=-.48,back=.32,mid=(front+back)/2,depth=back-front,deckY=.28+4*.57;
-  for(let row=0;row<2;row++)for(let column=0;column<columns;column++){
-    const x=-3.62+(column+.5)*pitch,base=deckY+.10+row*.225;
+  const binColumns=16,binGap=.14,binPitch=(7.24-binGap)/binColumns,binWidth=binPitch-.025,front=-.48,back=.32,mid=(front+back)/2,depth=back-front,deckY=.28+4*.57;
+  for(let row=0;row<2;row++)for(let column=0;column<binColumns;column++){
+    const x=-3.62+(column+.5)*binPitch+(column>=8?binGap:0),base=deckY+.10+row*.225;
     part(unitBox,binMat,x,base,mid,binWidth,.035,depth);
     part(unitBox,binMat,x,base+.09,back,binWidth,.18,.035);
     for(const side of [-1,1])part(unitBox,binMat,x+side*(binWidth/2-.012),base+.09,mid,.025,.18,depth);
