@@ -542,5 +542,133 @@
     "level": "4",
     "bin": "4",
     "binRow": "4"
+  },
+  {
+    "code": "09TBD0646",
+    "name": "Đầu lắp cảm biến 2 (Z4I-12569B)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "1",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0645",
+    "name": "Cảm biến chỉnh biên dao cắt, NON-RETURNABLE LIGHT BARRIER infrared 50m, 4-20mA/PNP AELE-01008",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "2",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0644",
+    "name": "Cáp tín hiệu cảm biến pittông M8, 3 chân, dài 10m",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "3",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0643",
+    "name": "Dây tín hiệu sensor M8, COUPLING SOCKET ANGLE M8 x 1, 10m, 3-pole, yellow / AEEZ-01003",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "4",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0642",
+    "name": "Dây tín hiệu sensor M8 x 3 pole, AENZ-01018, COUPLING SOCKET STRAIGHT, 5m",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "5",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0641",
+    "name": "Dây tín hiệu sensor, COUPLING SOCKET STRAIGHT M8 x 1, 3-pole, 5m, AENZ-01018 (ENZ-1018)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "6",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0640",
+    "name": "Bộ sensor dao cắt biên VYC-00409G, EDGE-SENSOR WITH ONE-WAY-LIGHT BARRIER",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "7",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0639",
+    "name": "Sensor chỉnh biên ULTRASONIC EDGE SENSOR, base width 30mm / AENU-01013",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "8",
+    "binRow": "trên"
+  },
+  {
+    "code": "09TBD0638",
+    "name": "Đầu dò áp suất + nhiệt độ, MELT PRESSURE SENSOR + TEMP 0-500 bar, 4-20mA (AIRD-01081)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "1",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0637",
+    "name": "Đầu dò áp suất, MELT PRESSURE SENSOR 0-500 bar, 4-20mA (AIRD-01080)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "2",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0636",
+    "name": "Dây tín hiệu đầu dò áp suất AEKD-01015, DATA LINE AND SHIELD 4 x 0,5 mm² x 5m",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "3",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0635",
+    "name": "Cảm biến áp suất, nhiệt độ 0-500 bar, 0-10 V (MELT PRESSURE SENSOR + TEMP.) / AIRD-01047",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "4",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0634",
+    "name": "Cảm biến áp suất (MELT PRESSURE SENSOR 0-500 bar 0-10 V) / AIRD-01049",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "5",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0633",
+    "name": "Dây tín hiệu đầu dò áp suất M16 x 0,75, 8-pol., 15m, AENZ-01129 COUPLING SOCKET STRAIGHT SHIELD",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "6",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0632",
+    "name": "Đầu dò áp suất + nhiệt, MELT PRESSURE SENSOR + TEMP. 0-500 bar, 4-20mA M12 CAN-Open AIRD-01061",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "7",
+    "binRow": "dưới"
+  },
+  {
+    "code": "09TBD0631",
+    "name": "Đầu dò áp suất AIRD-01060, MELT PRESSURE SENSOR 0-500 bar CAN-Open, 4-20mA M12",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "5",
+    "bin": "8",
+    "binRow": "dưới"
   }
 ]
