@@ -1,4 +1,4 @@
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=ke-k-5-1';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=ke-k-4-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=ke-k5-1';
 import {taoKeHang} from './ke-hang.js?v=cay-giua-1';
 import {demoItems} from './du-lieu-mau.js';
@@ -100,12 +100,28 @@ function populateRackK(group){
   const colors=['#a9c7d0','#b8bcb6','#d4b2b4','#aed2b8','#e8d6a4'].map(c=>mat(c));
   function part(geometry,material,x,y,z,sx=1,sy=1,sz=1,rz=0){let byMaterial=batches.get(geometry);if(!byMaterial){byMaterial=new Map();batches.set(geometry,byMaterial)}let matrices=byMaterial.get(material);if(!matrices){matrices=[];byMaterial.set(material,matrices)}dummy.position.set(x,y,z);dummy.rotation.set(0,0,rz);dummy.scale.set(sx,sy,sz);dummy.updateMatrix();matrices.push(dummy.matrix.clone())}
   const columns=18,pitch=7.24/columns,width=pitch-.018;
-  for(let level=2;level<=4;level++)for(let column=0;column<columns;column++)for(let row=0;row<4;row++){
+  for(let level=2;level<=3;level++)for(let column=0;column<columns;column++)for(let row=0;row<4;row++){
     const x=-3.62+(column+.5)*pitch,y=.28+(level-1)*.57+.115+row*.105,color=colors[column%colors.length];
     part(unitBox,row===3?color:drawerWhite,x,y,0,width,.10,.70);
     part(unitBox,color,x,y-.045,-.354,width,.012,.012);
     part(unitBox,drawerLabel,x,y+.030,-.357,width*.55,.020,.012);
     if(row<3)part(handleGeo,color,x,y-.010,-.369,1,1,1,Math.PI);
+  }
+  // K4: 10 cột phía cửa, 9 cột phía góc; đánh số từ cửa vào.
+  const k4Gap=.14,k4Half=(7.24-k4Gap)/2,k4HitMat=new THREE.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:0,depthWrite:false});
+  const k4Palette=[3,0,4,3,4,4,3,4,2,0,2];
+  for(let column=0;column<19;column++){
+    const nearDoor=column<10,n=nearDoor?10:9,index=nearDoor?column:column-10,pitchHalf=k4Half/n,widthHalf=pitchHalf-.018;
+    const x=nearDoor?-3.62+(index+.5)*pitchHalf:k4Gap/2+(index+.5)*pitchHalf,color=colors[k4Palette[column]??column%colors.length];
+    const hitGeo=new THREE.BoxGeometry(widthHalf,.10,.70);
+    for(let row=0;row<4;row++){
+      const y=.28+3*.57+.115+row*.105;
+      part(unitBox,row===3?color:drawerWhite,x,y,0,widthHalf,.10,.70);
+      part(unitBox,color,x,y-.045,-.354,widthHalf,.012,.012);
+      part(unitBox,drawerLabel,x,y+.030,-.357,widthHalf*.55,.020,.012);
+      if(row<3)part(handleGeo,color,x,y-.010,-.369,1,1,1,Math.PI);
+      const hit=new THREE.Mesh(hitGeo,k4HitMat);hit.position.set(x,y,0);hit.userData.location={level:4,column:column+1,row:4-row};group.add(hit);
+    }
   }
   const kBinHitGeo=new THREE.BoxGeometry((7.24-.14)/16-.025,.18,.80),kBinHitMat=new THREE.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:0,depthWrite:false});
   const binColumns=16,binGap=.14,binPitch=(7.24-binGap)/binColumns,binWidth=binPitch-.025,front=-.48,back=.32,mid=(front+back)/2,depth=back-front,deckY=.28+4*.57;
@@ -207,7 +223,7 @@ function makeRackTag(code,x,z,tagY=3.8){
   scene.add(sp);
 }
 const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const tagX=id==='B10'?g.userData.x-g.userData.len/2:id==='KD1'?g.userData.x+g.userData.len/2:g.userData.x;makeRackTag(id,tagX,g.userData.z,g.scale.y>1.2?5.15:id==='X02'?3.55:3.8);return{id,section,group:g,...g.userData}});
-const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./vat-tu.json?v=ke-k5-tu-cua-1',{signal:controller.signal});if(!response.ok)throw new Error('Không tải được dữ liệu');const data=await response.json();if(!Array.isArray(data))throw new Error('Dữ liệu không hợp lệ');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;renderItems();$('addItem').disabled=false;}
+const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./vat-tu.json?v=ke-k4-43-1',{signal:controller.signal});if(!response.ok)throw new Error('Không tải được dữ liệu');const data=await response.json();if(!Array.isArray(data))throw new Error('Dữ liệu không hợp lệ');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;renderItems();$('addItem').disabled=false;}
 let selectedItem=null,currentEditCode=null;let routeGroup=new THREE.Group();scene.add(routeGroup);
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -702,10 +718,10 @@ function showItem(item){
     }else{
       toast('Chưa đủ vị trí: hãy nhập tầng 2–4, cột 1–13 và hộp 1–4.');
     }
-  }else if(r.id==='C04'&&levelNumber(item.level)===5){
-    const col=Number(item.bin),row=item.binRow;
-    matchedBox=r.group.children.find(o=>o.userData.location?.level===5&&o.userData.location?.column===col&&o.userData.location?.row===row)||null;
-    if(matchedBox){matchedBox.userData.baseMaterial=matchedBox.material;matchedBox.material=matchedBox.material.clone();matchedBox.material.opacity=.3;matchedBox.material.emissive.set('#ffb300');matchedBox.material.emissiveIntensity=1.2;matchedBox.material.color.set('#ffdc63');highlightedBox=matchedBox;toast(`Đến ${locationText(item)}`)}else toast('Chưa đủ vị trí: chọn tầng 5, cột 1–16 và ô trên hoặc dưới.');
+  }else if(r.id==='C04'&&[4,5].includes(levelNumber(item.level))){
+    const col=Number(item.bin),level=levelNumber(item.level),row=level===4?Number(item.binRow):item.binRow;
+    matchedBox=r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===row)||null;
+    if(matchedBox){matchedBox.userData.baseMaterial=matchedBox.material;matchedBox.material=matchedBox.material.clone();matchedBox.material.opacity=.3;matchedBox.material.emissive.set('#ffb300');matchedBox.material.emissiveIntensity=1.2;matchedBox.material.color.set('#ffdc63');highlightedBox=matchedBox;toast(`Đến ${locationText(item)}`)}else toast('Chưa đủ thông tin tầng, cột hoặc hộp của kệ K.');
   }else{
     toast('Đã đến dãy kệ.');
   }
