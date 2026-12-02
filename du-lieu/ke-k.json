@@ -590,5 +590,45 @@
     "level": "4",
     "bin": "11",
     "binRow": "3"
+  },
+  {
+    "code": "09TBD0533",
+    "name": "Thẻ nhớ màn hình máy tráng lamiTEC MX (AIVV-01184) MEMORY STICK",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09TBD0585",
+    "name": "Cảm biến nhận dấu hiệu in (sensor màu R58ECRGB1)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09TBD0535",
+    "name": "Thẻ nhớ 2GB phần mềm ZPE-05091G (AIVV-01165)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09TBD0541",
+    "name": "Sensor Wenglor I08H003 PNP150mA, UB 10-30V DC (2mm) M8x1",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09TBD0542",
+    "name": "Sensor M8(SICK) IME08-01BPSZWDKS29 10-30VDC Ia=200mA Sn=1mm M8x1 AENI-01075",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "",
+    "binRow": ""
   }
 ]
