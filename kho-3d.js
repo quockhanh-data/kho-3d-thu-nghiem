@@ -93,6 +93,32 @@ doubleBinsRacks.push(
   rack(-1.695,-27.925,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11})
 );
 const rackK=rack(7.35,-30.80,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackE=rack(-1.60,-25.45,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackI=rack(-1.60,-35.675,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
+// Kệ K: ba tầng hộp ngăn kéo màu, tầng trên cùng có hai hàng khay xanh.
+// Các chi tiết giống nhau được vẽ theo nhóm để phù hợp cả điện thoại.
+function populateRackK(group){
+  const batches=new Map(),unitBox=new THREE.BoxGeometry(1,1,1),handleGeo=new THREE.TorusGeometry(.035,.007,6,16,Math.PI),dummy=new THREE.Object3D();
+  const colors=['#a9c7d0','#b8bcb6','#d4b2b4','#aed2b8','#e8d6a4'].map(c=>mat(c));
+  function part(geometry,material,x,y,z,sx=1,sy=1,sz=1,rz=0){let byMaterial=batches.get(geometry);if(!byMaterial){byMaterial=new Map();batches.set(geometry,byMaterial)}let matrices=byMaterial.get(material);if(!matrices){matrices=[];byMaterial.set(material,matrices)}dummy.position.set(x,y,z);dummy.rotation.set(0,0,rz);dummy.scale.set(sx,sy,sz);dummy.updateMatrix();matrices.push(dummy.matrix.clone())}
+  const columns=18,pitch=7.24/columns,width=pitch-.018;
+  for(let level=2;level<=4;level++)for(let column=0;column<columns;column++)for(let row=0;row<4;row++){
+    const x=-3.62+(column+.5)*pitch,y=.28+(level-1)*.57+.115+row*.105,color=colors[column%colors.length];
+    part(unitBox,row===3?color:drawerWhite,x,y,0,width,.10,.70);
+    part(unitBox,color,x,y-.045,-.354,width,.012,.012);
+    part(unitBox,drawerLabel,x,y+.030,-.357,width*.55,.020,.012);
+    if(row<3)part(handleGeo,color,x,y-.010,-.369,1,1,1,Math.PI);
+  }
+  const binWidth=pitch-.025,front=-.48,back=.32,mid=(front+back)/2,depth=back-front,deckY=.28+4*.57;
+  for(let row=0;row<2;row++)for(let column=0;column<columns;column++){
+    const x=-3.62+(column+.5)*pitch,base=deckY+.10+row*.225;
+    part(unitBox,binMat,x,base,mid,binWidth,.035,depth);
+    part(unitBox,binMat,x,base+.09,back,binWidth,.18,.035);
+    for(const side of [-1,1])part(unitBox,binMat,x+side*(binWidth/2-.012),base+.09,mid,.025,.18,depth);
+    part(unitBox,binMat,x,base+.035,front,binWidth,.055,.035);
+    part(unitBox,drawerLabel,x,base+.052,front-.022,binWidth*.76,.023,.012);
+  }
+  for(const [geometry,materials] of batches)for(const [material,matrices] of materials){const mesh=new THREE.InstancedMesh(geometry,material,matrices.length);matrices.forEach((matrix,index)=>mesh.setMatrixAt(index,matrix));mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();group.add(mesh)}
+}
+populateRackK(rackK);
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
 demoDrawers.scale.y=1.45;rackDD.scale.y=1.45;rackV.scale.y=1.45;rackM.scale.y=1.45;rackL.scale.y=1.45;rackK.scale.y=1.45;rackE.scale.y=1.45;rackI.scale.y=1.45;for(const g of doubleBinsRacks)g.scale.y=1.45;scene.traverse(o=>{if(o.isMesh&&o.material===wallMat){o.position.y*=1.45;o.scale.y*=1.45}});
 // Nhãn tầng cho các kệ đặt sát tường hoặc vách ngăn; số bắt đầu từ tầng dưới cùng.
