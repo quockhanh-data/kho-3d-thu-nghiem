@@ -1,5 +1,5 @@
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-1';
-import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=1';
+import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=2';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-2';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=i3-1';
@@ -65,8 +65,8 @@ const rackDD=rack(-1.875,-24.10,8.05,1.05,'x',14,{style:'frame',levels:5,roof:tr
 // Nửa dưới Khúc 2 (từ vách ngăn Khúc 1 tới bàn máy tính):
 // Trái: B07 -> KỆ V PHỐT, BU LÔNG (khung 5 tầng giống KỆ U) kéo từ KỆ R tới mí đầu KỆ O; kế bên là KỆ X BU LÔNG (6 tầng, thấp hơn KỆ V).
 const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
-rack(-5.35,-5.80,4.8,1.10,'z',8,{style:'frame',levels:6,baseY:0.22,levelStep:0.48,postH:3.15,roof:true,roofY:3.10,rail:false});
-const smallRack=rack(-5.35,-9.55,2.4,1.10,'z',4,{style:'frame',levels:4,baseY:0.20,levelStep:0.50,postH:2.05,roof:true,roofY:1.98,rail:false});
+rack(-5.35,-5.00,3.2,1.10,'z',8,{style:'frame',levels:6,baseY:0.18,levelStep:0.42,postH:2.40,roof:true,roofY:2.34,rail:false});
+const smallRack=rack(-5.35,-7.72,2.2,1.10,'z',4,{style:'frame',levels:4,baseY:0.15,levelStep:0.35,postH:1.27,roof:true,roofY:1.22,rail:false});
 // Kệ nhỏ theo ảnh: khung thép xám, bốn chồng hộp trên mặt kệ.
 taoHopKeNho({THREE,smallRack,mat,steel,beam,dark});
 
@@ -106,7 +106,7 @@ function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1){
     group.add(label);
   }
 }
-for(const [index,letter,levels,base,step,face] of [[1,'S',5,.28,.57,1],[2,'T',5,.28,.57,-1],[7,'Đ',5,.28,.57,-1],[8,'V',5,.28,.57,1],[9,'X',6,.22,.48,1],[11,'R',5,.28,.57,-1],[16,'M',5,.28,.57,-1],[17,'L',5,.28,.57,-1],[21,'K',5,.28,.57,-1],[22,'E',5,.28,.57,-1],[23,'I',5,.28,.57,1]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face);
+for(const [index,letter,levels,base,step,face] of [[1,'S',5,.28,.57,1],[2,'T',5,.28,.57,-1],[7,'Đ',5,.28,.57,-1],[8,'V',5,.28,.57,1],[9,'X',6,.18,.42,1],[11,'R',5,.28,.57,-1],[16,'M',5,.28,.57,-1],[17,'L',5,.28,.57,-1],[21,'K',5,.28,.57,-1],[22,'E',5,.28,.57,-1],[23,'I',5,.28,.57,1]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face);
 // Wall-mounted AC unit positioned on the back wall in the open space between KỆ I and KỆ K.
 const coldUnit=new THREE.Group();
 const acBodyMat=mat('#f4f7fb',.35),acTrimMat=mat('#cbd5e1',.48),acRecessMat=mat('#1e293b',.7),acFinMat=mat('#64748b',.5),acPipeMat=mat('#dbe4ee',.5);
@@ -177,7 +177,7 @@ function makeRackTag(code,x,z,tagY=3.8){
   sp.scale.set(t?(code==='Q01'?2.35:2.15):1.35,t?.82:.5,1);
   scene.add(sp);
 }
-const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const tagX=id==='B10'?g.userData.x-g.userData.len/2:id==='KD1'?g.userData.x+g.userData.len/2:g.userData.x;makeRackTag(id,tagX,g.userData.z,g.scale.y>1.2?5.15:id==='X02'?3.55:3.8);return{id,section,group:g,...g.userData}});
+const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const tagX=id==='B10'?g.userData.x-g.userData.len/2:id==='KD1'?g.userData.x+g.userData.len/2:g.userData.x;makeRackTag(id,tagX,g.userData.z,g.scale.y>1.2?5.15:id==='X02'?2.35:id==='X01'?2.8:3.8);return{id,section,group:g,...g.userData}});
 const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./du-lieu/danh-sach.json?v=chia-ke-1',{signal:controller.signal,cache:'no-cache'});if(!response.ok)throw new Error('Không tải được danh sách kệ');const files=await response.json();if(!Array.isArray(files)||files.some(f=>typeof f!=='string'||!/^ke-[a-z0-9-]+\.json$/.test(f))||new Set(files).size!==files.length)throw new Error('Danh sách kệ không hợp lệ');const groups=await Promise.all(files.map(async file=>{const r=await fetch('./du-lieu/'+file+'?v=chia-ke-1',{signal:controller.signal,cache:'no-cache'});if(!r.ok)throw new Error('Không tải được dữ liệu kệ');const data=await r.json();if(!Array.isArray(data))throw new Error('Dữ liệu kệ không hợp lệ');return data}));const data=groups.flat();if(new Set(data.map(i=>String(i.code||'').toLowerCase())).size!==data.length)throw new Error('Mã vật tư bị trùng');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;renderItems();$('addItem').disabled=false;}
 let selectedItem=null,currentEditCode=null;let routeGroup=new THREE.Group();scene.add(routeGroup);
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
