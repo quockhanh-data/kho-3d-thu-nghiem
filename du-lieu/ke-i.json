@@ -1,0 +1,90 @@
+[
+  {
+    "code": "09TBD0663",
+    "name": "Cáp motor servo dán đáy, MOTOR CABLE FOR ACOPOS MULTI, 12m, with Plug AIRS-01186",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0664",
+    "name": "Cáp motor servo kéo cắt thân, MOTOR CABLE ACOPOS MULTI, 15m, with Plug AIRS-01174",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0665",
+    "name": "Cáp encoder motor servo, RESOLVER-CABLE 12m, with Plug AIRS-01185",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0666",
+    "name": "Cáp motor servo 10m, with plug, MOTOR CABLE FOR ACOPOS MULTI AIRS-01172",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0667",
+    "name": "Cáp encoder motor servo dao cắt thân, RESOLVER-CABLE 15m, with Plug AIRS-01090",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0668",
+    "name": "Cáp encoder motor servo chân đáy bao, RESOLVER CABLE 10m, with Plug AIRS-01051",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0669",
+    "name": "Cáp motor chỉnh biên, CABLE FOR ACTUATOR EMS 17/18/21/22, L=3m",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0670",
+    "name": "Cáp motor servo dao cắt thân, MOTOR CABLE FOR ACOPOS MULTI AIRS-01166",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0671",
+    "name": "Cáp motor servo chính, MOTOR CABLE FOR ACOPOS MULTI AIRS-01173",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0672",
+    "name": "Dây cáp tín hiệu AEKD-01019 DATA CABLE 3 X 0,34 mm²",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0673",
+    "name": "Cáp tín hiệu CAT 6a S/FTP 2m (POWERLINK CABLE) AEDV-01382",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2"
+  }
+]
