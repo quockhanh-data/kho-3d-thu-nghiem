@@ -1198,5 +1198,613 @@
     "level": "3",
     "bin": "19",
     "binRow": "4"
+  },
+  {
+    "code": "09TBD0502",
+    "name": "Đĩa nhựa; ENCODER Z2U-02220A ROTARY ENCODER COVER (xả cuộn máy tráng 3.1)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0503",
+    "name": "ENCODER Mod.RE-21-1-A05-VSN (motor vít sợi 4.1)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0504",
+    "name": "Encoder MOTOR quấn cuộn giàn thâu (1055225S.1 MODUL DREHIMPULSGEBER MIT 1 SPUREN)  AZZI-02353, ZME-01165C  MODULE ENCODER",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0505",
+    "name": "Encoder (thâu chỉ TS4.1) circuit board cpl. - AZZG-00009 ROTARY ENCODER COMPLETE 1063550  WITH 500mm CABLE",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0498",
+    "name": "ENCODER FOR-HL-1-160 máy 81300A1H",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0499",
+    "name": "ENCODER 32 ppr 8-26VDC (ITD 27 A 4 Y37 0032 H BX10SK4 S 14) AEPI-01058",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0500",
+    "name": "Encoder melt pump ITD21H01 00120 H NI S21SG8 E 14 IP65 019 - 8-30 VDC / 120 ppr AEPI-01069",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0501",
+    "name": "ENCODER ITD2LH00 1024 H NI KT0.6 E 14 IP65 021 AEPI-01063 (8-30VDC 1024 ppr)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0493",
+    "name": "Đĩa nhận tín hiệu encoder (Z3U-02312A) COUNTER WHEEL",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0494",
+    "name": "Bo encoder máy dệt RX6 ZME-01165A",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0495",
+    "name": "Bo encoder máy dệt RX6.1 PRO",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0496",
+    "name": "Nắp bảo vệ encoder (motorkeos đầu) Z2U-02220B ROTARY ENCODER COVER",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0488",
+    "name": "Bộ điều khiển loadcell ANALOG 0-20mV/0-10V- AIGW-01001 or IGW-100 CONVERTER DMS BRIDGE",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0489",
+    "name": "Cảm biến lực căng 50kg ( AEJM-01191) DMS-WEIGHING CELL LOAD SENSOR nominal value = 50 kg",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0490",
+    "name": "Cảm biến lực AEJM-01034 / DMS-WEIGHGING SELL LOAD SENSOR nominal value = 30 kg",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0491",
+    "name": "Cảm biến lực (load sell) DMS-WEIGHGING SELL LOAD SENSOR nominal value =30kg AEJM-01134 Gravitech",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0481",
+    "name": "MODULE nhiệt TEMPERATURE MODULE AT2402 X20, 2AT, thermocouple element J,K,S  AIVS-01200",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0482",
+    "name": "Module dao diện - INTERFACE MODULE CS1030/AIVS-01220",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0483",
+    "name": "Cạc truyền thông, biến tần 8200 máy bế bao-type: E82ZAFCC001",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0484",
+    "name": "Màn hình biến tần LENZE AIRU-01167 KEYPAD for i500",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0477",
+    "name": "Modul đếm xung COUNTER MODULE DC2395 X20, SSI, ABR, AB, PWM AIVS-01239",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0478",
+    "name": "Modul an toàn ngõ vào kỹ thuật số AIVS-01295 SAFE DIGITAL INPUT MODULE SI4100 X20, 4SE, 24VDC",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0479",
+    "name": "Module an toàn - SAFE MIXED MODULE SC2432 X20, 2SE,2TA,2SRA,24VDC / AIVS-01299",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0480",
+    "name": "Module đầu ra tín hiệu số (AIVS-01353)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0473",
+    "name": "Module kỹ thuật số ngõ ra (AIVS-01243)  DIGITAL CS AUSGANGS MODUL DO2649",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0474",
+    "name": "Đế Module tiêu chuẩn  (AIVS-01184) BUSMODUL BM11 STANDARD X20, Versorgung",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0475",
+    "name": "Module tiêu chuẩn BM31 x 20 (AIVS-01288)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0476",
+    "name": "Module 24 VDC Led+Diode (None-Static Module) APVZ-01339",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0469",
+    "name": "Đế gắn Module tín hiệu truyền thông (Z3I-11693) UNTERLAGE FUER SPS X20",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0470",
+    "name": "Đế BB80 x 20 (AIVS-01246) BUS MODULE BB80 X20, for bus controller   AIVS-01246",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0471",
+    "name": "Card Module nguồn (AIVS-01245) FEED MODULE PS9400 X20, 24 VDC, for bus X2X",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0472",
+    "name": "Module giao diện bộ servo AIRS-01158 PLUG-IN MODULE RESOLVER AC0122",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0464",
+    "name": "Đế gắn bo mạch BM33 x 20 - AIVS-01297 -(XBD) BUSMODUL BM33 SAFETY X20, double-width",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0465",
+    "name": "Đế gắn card PLC (AIVS-01183) BUS MODULE BM01 FEED X20, supply",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0467",
+    "name": "Đế gắn Card PLC ngỏ vào analog AL A744 AIVS-01367 TERMINAL BLOCK TB1F",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0468",
+    "name": "Đế lắp card PLC BUS MODULE BB80 (AIVS-01246)bằng nhựa",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0460",
+    "name": "Card PLC ngỏ vào analog AIVS-01381 ANALOG INPUT MODULE AI A744",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0461",
+    "name": "PLC AIVS-01380 CENTRAL PROCESSING UNIT CP1381 X20 , ethernet, Powerlink",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0462",
+    "name": "Card DIGITAL OUTPUT MODEL DO4332 (AIVS-01212)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0463",
+    "name": "Bo CARD SCHRITTMOTOR MODUL SM1426 ( AIVS-01284 )",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0456",
+    "name": "Đế gắn Card CPU điều khiển máy dệt (AIVS-01435 BUS MODULE BB57 X20, für Compact CPU)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0457",
+    "name": "Card Module nguồn PLC (AIVS-01436 POWER SUPPLY MODULE PS9600)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0458",
+    "name": "Card Module PLC (AIVS-01188 DIGITAL INPUT MODULE DI2377)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0459",
+    "name": "Card PLC tín hiệu số AIVS-01405 DIGITAL SIGNAL IO-LINK DS438A",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0452",
+    "name": "Bo mạch điều khiển motor  (AIVS-01285) SCHRITTMOTORMODUL SM1436",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0453",
+    "name": "Bo điện card PLC ENERGY MEASUREMENT MODULE / AIVS-01345",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0454",
+    "name": "Bo điện DIGITAL INPUT MODULE DIF371 / AIVS-01366",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0455",
+    "name": "Card CPU điều khiển máy dệt AIVS-01445 COMPACT-S CPU CP0483 X20",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0448",
+    "name": "Bo mạch card UNIVERSAL MIXED MODULE CM8281 X20, 4DI, 2DO, 1AI, 1AO, 24VDC / AIVS-01327",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0449",
+    "name": "Bo mạch ANALOG INPUT MODUL AI2622  (AIVS-01196)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0450",
+    "name": "Bo mạch card BM15*20  (AIVS-01235) BUSMODUL BMI5 STANDAR",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0451",
+    "name": "Bo mạch card PLC DIGITALES ENGANSMODULE DI6371 AIVS-01190",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0444",
+    "name": "Bo mạch điều khiển nhiệt (AIVS-01201)  TEMPERATURE MODULE AT6402",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0445",
+    "name": "Bo mạch điều khiển Kỹ thuật số (AIVS-01361) DIGITES AUSGANGSMODUL D04529",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0446",
+    "name": "Bo điện DIGITAL OUTPUT MODULE DO9322 X20 12A 24VDC 0,5A 1-WIRE CONNECTION  AIVS-01195",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0447",
+    "name": "Bo mạch card (AIVS-01226) - ANALOGES EINGANGSMODUL AI1744 X20, DMS-Modul",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0439",
+    "name": "CARD màn hình (AIVV-01126 PC CARD COMPACTFLASH 512 MB PC CARD COMPACT FLASH (CF) 512 MB)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0440",
+    "name": "Card truyền thông biến tần LENZE AEXC-01041 EMC-SHIELD MOUNTING (for i500, up to 2,2kW inverter)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0441",
+    "name": "Card truyền thông biến tần LENZE8200 AIRU-01044 - FUNCTION MODULE CAN-MODULE for FU-serial E82EV",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0443",
+    "name": "Card PLC AIVS-01404 ZAEHLERMODUL X20DC1976",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0435",
+    "name": "Card PLC AIVS-01194 DIGITAL OUTPUT MODULE DO6322 X20, 3A, 24VDC, 0.5A, 2-WIRE CONNECTION",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0436",
+    "name": "Card PLC AIVS-01198 ANALOG OUTPUT MODULE AO2622 X20, 2AO, +/-10VDC or 0-20mA",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0437",
+    "name": "Card PLC (AIVS-01186) FEED MODULE PS3300 X20, 24 VDC, for I/O and bus",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0438",
+    "name": "Bo kết nối card PLC AIVS-01234 BUSMODUL BM05 EINSPEISUNG",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0430",
+    "name": "Card Bo mạch PLC DI4371 x 20, 24 VDC (AIVS-01189)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0431",
+    "name": "Bo mạch PLC (AIVS-01185) FEED MODULE PS2100 X20, 24 VDC, 10 A, for I/O",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0432",
+    "name": "Bo mạch card PLC ZF0000x 20 (AIVS-01205) BLIND MODULE",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0433",
+    "name": "Card (modul) PLC SAFE LOGIC SL8100 X20, EPL, max.100 Safety Nodes /AIVS-01411/Bế 4.1+4.2",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0426",
+    "name": "Bo mạch PLC MK 0201 x 20 (AIVS-01294) MEMORY KEY MK0201 X20, 2 Mbyte",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0427",
+    "name": "Bo mạch kết nối PLC BC0083 x 20 (BUS CONTROLLER X20, ethernetPowerLink (EPL))  AIVS-01204",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0428",
+    "name": "Bo mạch PLC CS1070 x 20 (AIVS-01219) INTERFACE MODULE CS1070 X20, CAN",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0429",
+    "name": "Bo mạch PLC SI9100 x 20SE, 24VDC (AIVS-01312)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBD0422",
+    "name": "Bo mạch Card PLC AIVS-01296 SAFE DIGITAL OUTPUT MODULE S04110 X20, 4SA, 24VDC",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0423",
+    "name": "Bo mạch card PLC - AIVS-01203 BUS TRANSMITTER BT9100 X20, X2X link expansion",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0424",
+    "name": "Bo mạch card PLC - AIVS-01202 BUS RECEIVER BR9300 X20, X2X link, incl. I/O vers.",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBD0425",
+    "name": "Bo mạch PLC SL8000*20 (AIVS-01293 ) SAFE LOGIC SL8000 X20, EPL, max. 20 safety nodes",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "4"
   }
 ]
