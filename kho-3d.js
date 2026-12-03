@@ -51,7 +51,7 @@ function door(x,z,rot=0){const g=new THREE.Group();const panel=new THREE.Mesh(ne
 const {rackRegistry,rack}=taoKeHang({THREE,scene,steel,beam,binMat,dark,boxMat,mat});
 // Bố cục bám sơ đồ tay: ba đoạn nối tiếp dọc kho; các kệ ngang ngắn, không tạo các lối kệ dài song song.
 // KHÚC 1 · Diện tích vừa phải (nới dài thêm 1.5m so với bản nén), 3 kệ U, S, T thoáng và cân đối.
-rack(-5.35,8.35,5.4,1.10,'z',10);rack(2.50,6.05,5.4,1.10,'x',10,{style:'frame',levels:5,roof:true,rail:false});rack(-2.60,12.70,5.4,1.10,'x',10,{style:'frame',levels:5,roof:true,rail:false});
+rack(-5.35,8.35,5.4,1.10,'z',10);rack(2.50,6.05,5.4,1.10,'x',10,{style:'frame',levels:5,roof:true,rail:false});rack(-1.85,12.10,5.4,1.10,'x',10,{style:'frame',levels:5,roof:true,rail:false});
 // Hộp nhựa minh họa theo ảnh: tầng 2, 3, 4, tính từ dưới lên.
 const demoDrawers=rackRegistry[0],drawerWhite=mat('#edece4'),drawerColors=['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'],drawerLabel=mat('#e4c568'),drawerHandle=mat('#a5aeb1');
 taoHopKeU({THREE,demoDrawers,mat,drawerWhite,drawerColors,drawerLabel,drawerHandle});
