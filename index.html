@@ -1,35 +1,180 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tra cứu kho hàng 3D</title>
-<link rel="stylesheet" href="./giao-dien.css?v=nhieu-vat-tu-1">
-<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.165.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.165.0/examples/jsm/"}}</script></head>
-<body><header><div><h1>Kho 3D · Tìm vị trí hàng</h1><small>Tra mã hàng, xem tồn kho và dẫn đường đến dãy kệ</small></div><div class="controls"><button id="orbit" class="on">Xoay tự do</button><button id="zone1" hidden>Khúc 1</button><button id="zone2" hidden>Khúc 2</button><button id="zone3">Kho lạnh</button><button id="a01">A01</button><button id="a03">Kệ T</button><button id="top">Nhìn từ trên</button><button id="home">Toàn kho</button><button id="walls">Ẩn tường</button></div></header>
-<div class="layout"><aside id="searchPanel" hidden><div class="panel-heading"><div class="panel-title">Quản lý kệ và vật tư</div><button id="closeSearch" type="button" aria-label="Đóng tìm kiếm">✕</button></div><div id="boxDetails" class="box-details" hidden></div><div class="rack-filters" aria-label="Lọc vị trí"><label for="rackFilter">Chọn kệ</label><select id="rackFilter"><option value="">Tất cả kệ</option><option value="__unassigned">Chưa gán kệ</option></select><label for="levelFilter">Chọn tầng</label><select id="levelFilter" disabled><option value="">Tất cả tầng</option></select><div id="rackSummary" class="rack-summary" aria-live="polite"></div></div><input id="search" class="searchbox" type="search" placeholder="Nhập mã hàng hoặc tên hàng…" autocomplete="off"><div class="actions"><button class="primary" id="addItem">＋ Thêm hàng</button></div><section id="pickList" class="pick-list" aria-label="Danh sách vật tư cần lấy"><div class="pick-heading"><strong>Danh sách cần lấy <span id="pickCount">(0)</span></strong><button id="clearPicks" type="button">Xóa danh sách</button></div><p>Tìm từng món rồi chọn “Thêm vào danh sách”. Đường đi theo thứ tự đã thêm; món có nhiều vị trí dùng vị trí đầu tiên.</p><ol id="pickItems"></ol><button class="primary" id="routePicks" type="button" disabled>Chỉ đường các món</button><div id="pickStatus" aria-live="polite"></div></section><div class="statline" id="statline"></div><div class="results" id="results"></div>
-<div class="editor" id="editor" hidden><h3 id="editorTitle">Thêm mặt hàng</h3><form id="itemForm"><div class="fields"><label>Mã hàng<input name="code" required placeholder="VD: SKF-6204"></label><label>Số lượng<input name="quantity" type="number" min="0" placeholder="0"></label><label>Tồn tối thiểu<input name="minStock" type="number" min="0" placeholder="Chưa nhập"></label><label>Tồn tối đa<input name="maxStock" type="number" min="0" placeholder="Chưa nhập"></label><label class="wide">Tên hàng<input name="name" required placeholder="Mô tả mặt hàng"></label><label>Dãy kệ<select name="rack" id="rackSelect"><option value="">Chưa gán kệ</option></select></label><label>Tầng<select name="level"><option value="">Chưa gán tầng</option><option value="1">1</option><option value="1.5">Tầng chưa có nhãn</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label><label>Mặt kệ<select name="face"><option value="">Chưa xác định</option><option value="trước">Mặt trước</option><option value="sau">Mặt sau</option></select></label><label>Vị trí trong chồng<select name="binRow"><option value="">Chưa xác định</option><option value="1">Hộp 1 (trên cùng)</option><option value="2">Hộp 2</option><option value="3">Hộp 3</option><option value="4">Hộp 4 (dưới cùng)</option><option value="dưới">Ô dưới (kệ 2 ô)</option><option value="trên">Ô trên (kệ 2 ô)</option></select></label><label class="wide">Cột hộp (từ trái sang phải khi nhìn trực diện)<input name="bin" placeholder="VD: 04"></label></div><div class="editor-actions"><button class="primary" type="submit">Lưu mặt hàng</button><button type="button" id="cancelEdit">Hủy</button></div></form></div>
-<div class="note">Chọn dãy kệ và tầng để xác định vị trí vật tư. Mỗi cặp có hai ô riêng: ô trên và ô dưới. Dữ liệu lưu trên trình duyệt của thiết bị này.</div></aside>
-<main><canvas id="view"></canvas><button id="searchToggle" class="search-toggle" type="button" aria-controls="searchPanel" aria-expanded="false">⌕ Tìm vật tư</button><div class="touch-tools"><button id="touchMove">✋ Di chuyển</button><button id="touchRotate" class="on">↻ Xoay</button><button id="touchPlus" aria-label="Phóng to">＋</button><button id="touchMinus" aria-label="Thu nhỏ">－</button></div><div id="hint">Kéo một ngón để xoay · kéo hai ngón để di chuyển · chụm hai ngón để zoom</div><div class="legend"><div><i class="sw" style="background:#1765a5"></i>Kệ · nhãn dãy màu xanh</div><div><i class="sw" style="background:#06b6d4"></i>Đường đi từ cửa chính</div><div><i class="sw" style="background:#d6a05f"></i>Bàn làm việc</div></div><div class="toast" id="toast"></div></main></div><script type="module" src="./kho-3d.js?v=nhieu-vat-tu-1"></script></body></html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Tra cứu kho hàng 3D</title>
+  <link rel="stylesheet" href="./giao-dien.css?v=trip-chat-2">
+  <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.165.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.165.0/examples/jsm/"}}</script>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <button id="searchToggle" class="menu-toggle" type="button" aria-controls="searchPanel" aria-expanded="false" aria-label="Mở tìm kiếm vật tư" title="Tìm kiếm vật tư">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="6" x2="20" y2="6"/>
+          <line x1="4" y1="12" x2="20" y2="12"/>
+          <line x1="4" y1="18" x2="20" y2="18"/>
+        </svg>
+        <span id="searchPickBadge" class="search-pick-badge" hidden>0</span>
+      </button>
+      <div class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M3.27 6.96 12 12.01l8.73-5.05"/><path d="M12 22.08V12"/></svg>
+      </div>
+      <div class="brand-text">
+        <h1>Kho 3D · Tìm vị trí</h1>
+        <small>Tra nhanh theo kệ · tầng · hộp · mã hàng</small>
+      </div>
+    </div>
+    <div class="controls" role="toolbar" aria-label="Góc nhìn kho">
+      <button id="orbit" class="on" hidden type="button">Xoay tự do</button>
+      <button id="zone1" hidden type="button">Khúc 1</button>
+      <button id="zone2" hidden type="button">Khúc 2</button>
+      <button id="zone3" hidden type="button">Kho lạnh</button>
+      <button id="a01" hidden type="button">A01</button>
+      <button id="a03" hidden type="button">Kệ T</button>
+      <button id="top" type="button" title="Nhìn thẳng từ trên xuống">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+        <span>Nhìn từ trên</span>
+      </button>
+      <button id="home" type="button" title="Thu gọn toàn bộ kho">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+        <span>Toàn kho</span>
+      </button>
+      <button id="walls" hidden type="button">Ẩn tường</button>
+    </div>
+  </header>
 
+  <div class="layout">
+    <aside id="searchPanel" hidden>
+      <div class="panel-heading">
+        <div class="panel-title-wrap">
+          <div class="panel-title">Tra cứu & Tiện ích</div>
+          <span class="panel-sub">Tìm vật tư hoặc nạp danh sách từ file</span>
+        </div>
+        <div class="panel-head-btns">
+          <button class="secondary-add" id="addItem" type="button" hidden title="Thêm mặt hàng mới">＋ Thêm</button>
+          <button id="closeSearch" type="button" aria-label="Đóng bảng">✕</button>
+        </div>
+      </div>
 
+      <div class="panel-tabs" role="tablist" aria-label="Chức năng">
+        <button id="tabSearch" class="panel-tab on" type="button" role="tab" aria-selected="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Tìm kiếm</span>
+        </button>
+        <button id="tabUpload" class="panel-tab" type="button" role="tab" aria-selected="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          <span>Up file</span>
+        </button>
+      </div>
 
+      <div id="tabSearchBody">
+        <div id="boxDetails" class="box-details" hidden></div>
 
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input id="search" class="searchbox" type="search" placeholder="Gõ mã hàng, tên hàng (VD: bulong, 6204)…" autocomplete="off">
+        </div>
 
+        <div class="statrow" id="statRow">
+          <div class="statline" id="statline"></div>
+          <div class="stat-actions">
+            <button id="multiPickToggle" class="multi-toggle-btn" type="button">Chọn nhiều</button>
+            <button id="cancelMultiPick" class="multi-cancel-btn" type="button" hidden>Hủy</button>
+            <button id="routeMultiPick" class="primary multi-route-btn" type="button" hidden disabled>Tìm đường (0)</button>
+          </div>
+        </div>
+        <div class="results" id="results"></div>
 
+        <div class="editor" id="editor" hidden>
+          <h3 id="editorTitle">Thêm mặt hàng</h3>
+          <form id="itemForm">
+            <div class="fields">
+              <label>Mã hàng<input name="code" required placeholder="VD: SKF-6204"></label>
+              <label>Số lượng<input name="quantity" type="number" min="0" placeholder="0"></label>
+              <label>Tồn tối thiểu<input name="minStock" type="number" min="0" placeholder="Chưa nhập"></label>
+              <label>Tồn tối đa<input name="maxStock" type="number" min="0" placeholder="Chưa nhập"></label>
+              <label class="wide">Tên hàng<input name="name" required placeholder="Mô tả mặt hàng"></label>
+              <label>Dãy kệ<select name="rack" id="rackSelect"><option value="">Chưa gán kệ</option></select></label>
+              <label>Tầng<select name="level"><option value="">Chưa gán tầng</option><option value="1">1</option><option value="1.5">Tầng chưa có nhãn</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option></select></label>
+              <label>Mặt kệ<select name="face"><option value="">Chưa xác định</option><option value="trước">Mặt trước</option><option value="sau">Mặt sau</option></select></label>
+              <label>Vị trí trong chồng<select name="binRow"><option value="">Chưa xác định</option><option value="1">Hộp 1 (trên cùng)</option><option value="2">Hộp 2</option><option value="3">Hộp 3</option><option value="4">Hộp 4 (dưới cùng)</option><option value="dưới">Ô dưới (kệ 2 ô)</option><option value="trên">Ô trên (kệ 2 ô)</option></select></label>
+              <label class="wide">Cột hộp (từ trái sang phải khi nhìn trực diện)<input name="bin" placeholder="VD: 04"></label>
+            </div>
+            <div class="editor-actions">
+              <button class="primary" type="submit">Lưu mặt hàng</button>
+              <button type="button" id="cancelEdit">Hủy</button>
+            </div>
+          </form>
+        </div>
+        <div class="note" id="adminNote" hidden>Dữ liệu chỉnh sửa được lưu trên thiết bị này.</div>
+      </div>
 
+      <section id="tabUploadBody" class="upload-section" hidden aria-label="Tải lên file danh sách vật tư">
+        <label class="upload-dropzone" id="uploadDropzone">
+          <input id="uploadFileInput" type="file" accept=".pdf,.xlsx,.xls,.csv,.txt,.json" hidden>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+          <strong>Chọn hoặc kéo thả phiếu vào đây</strong>
+          <span>Hỗ trợ PDF phiếu xuất kho, Excel (.xlsx, .xls), CSV, TXT, JSON</span>
+        </label>
 
+        <div class="upload-mode-row" id="uploadModeRow" hidden role="group" aria-label="Cách xử lý file">
+          <button id="uploadModePick" class="upload-mode-btn on" type="button">Tìm & lấy nhiều món</button>
+          <button id="uploadModeSync" class="upload-mode-btn" type="button">Cập nhật dữ liệu kho</button>
+        </div>
 
+        <p id="uploadDesc" class="upload-desc">Đưa phiếu Yêu cầu xuất kho (PDF) hoặc file danh sách vật tư lên để tìm nhanh vị trí trong kho 3D.</p>
 
+        <div id="uploadPreview" class="upload-preview" hidden></div>
 
+        <div class="upload-foot">
+          <button id="downloadSampleCsv" type="button" class="link-btn">↓ Tải file mẫu (.csv)</button>
+          <button id="resetLocalData" type="button" class="link-btn danger-link" hidden>Khôi phục dữ liệu gốc</button>
+        </div>
+      </section>
+    </aside>
 
+    <main>
+      <canvas id="view"></canvas>
 
+      <section id="tripBar" class="trip-bar" hidden aria-label="Lộ trình đang chỉ đường">
+        <button id="tripBubble" class="trip-bubble" type="button" hidden aria-label="Mở danh sách đang xem" title="Mở danh sách">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          <span id="tripBubbleCount" class="trip-bubble-count">1</span>
+        </button>
+        <div id="tripCard" class="trip-card">
+          <div class="trip-head">
+            <button id="tripEdit" class="trip-edit-btn" type="button" title="Chỉnh sửa danh sách đã chọn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+              <span>Chỉnh sửa</span>
+            </button>
+            <div class="trip-actions">
+              <button id="tripMinimize" class="trip-icon-btn" type="button" aria-label="Thu gọn thành biểu tượng" title="Thu gọn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              </button>
+              <button id="tripClear" class="trip-icon-btn" type="button" aria-label="Đóng chỉ đường" title="Đóng">✕</button>
+            </div>
+          </div>
+          <div id="tripSteps" class="trip-steps"></div>
+          <div id="tripNav" class="trip-nav" hidden>
+            <button id="tripPrev" type="button">‹ Trước</button>
+            <span id="tripProgress">1 / 1</span>
+            <button id="tripNext" class="primary" type="button">Tiếp ›</button>
+          </div>
+        </div>
+      </section>
 
+      <div class="touch-tools">
+        <button id="touchMove" type="button">✋ Di chuyển</button>
+        <button id="touchRotate" class="on" type="button">↻ Xoay</button>
+        <button id="touchPlus" type="button" aria-label="Phóng to">＋</button>
+        <button id="touchMinus" type="button" aria-label="Thu nhỏ">－</button>
+      </div>
 
-
-
-
-
-
-
-
-
-
-
-
+      <div class="toast" id="toast"></div>
+    </main>
+  </div>
+  <script type="module" src="./kho-3d.js?v=trip-chat-2"></script>
+</body>
+</html>

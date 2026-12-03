@@ -1,15 +1,215 @@
 // Tương tác xem hộp; không can thiệp điều khiển camera.
-export function khoiTaoTuongTacHop({THREE,canvas,camera,drawers,smallRack,rackK,rackI,rackX,getItems,rackId,levelNumber,onShowItem}) {
-  const panel=document.getElementById('searchPanel'), toggle=document.getElementById('searchToggle'), close=document.getElementById('closeSearch');
-  const details=document.getElementById('boxDetails'), search=document.getElementById('search');
-  function setOpen(open){panel.hidden=!open;toggle.setAttribute('aria-expanded',String(open));if(!open)details.hidden=true}
-  toggle.addEventListener('click',()=>{setOpen(panel.hidden);if(!panel.hidden)search.focus()});
-  close.addEventListener('click',()=>{setOpen(false);toggle.focus()});
-  const ray=new THREE.Raycaster(),pointer=new THREE.Vector2();let down=null,active=new Set();
-  canvas.addEventListener('pointerdown',e=>{active.add(e.pointerId);if(active.size===1&&e.isPrimary&&(e.button===0||e.pointerType==='touch'))down={id:e.pointerId,x:e.clientX,y:e.clientY,moved:false};else down=null});
-  canvas.addEventListener('pointermove',e=>{if(down&&e.pointerId===down.id&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>8)down.moved=true});
-  canvas.addEventListener('pointercancel',e=>{active.delete(e.pointerId);down=null});
-  canvas.addEventListener('pointerup',e=>{active.delete(e.pointerId);if(!down||down.id!==e.pointerId||down.moved){down=null;return}down=null;const rect=canvas.getBoundingClientRect();pointer.set((e.clientX-rect.left)/rect.width*2-1,-(e.clientY-rect.top)/rect.height*2+1);ray.setFromCamera(pointer,camera);const boxes=[...drawers.children,...smallRack.children,...rackK.children,...rackI.children,...rackX.children].filter(o=>o.userData.location);const hit=ray.intersectObjects(boxes,false)[0];if(!hit)return;const pos=hit.object.userData.location,isK=hit.object.parent===rackK,isI=hit.object.parent===rackI,isX=hit.object.parent===rackX,row=(isK||isI||isX)?pos.row:5-pos.row,isSmall=hit.object.parent===smallRack,targetRack=isK?'C04':isI?'I01':isX?'X01':isSmall?'X02':'A01';const matches=getItems().filter(i=>((rackId(i.rack)===targetRack&&levelNumber(i.level)===pos.level&&Number(i.bin)===pos.column&&(isK&&pos.level===5?i.binRow===row:Number(i.binRow)===row))||(!isSmall&&Array.isArray(i.extraLocations)&&i.extraLocations.some(l=>rackId(l.rack)===targetRack&&levelNumber(l.level)===pos.level&&Number(l.bin)===pos.column&&Number(l.binRow)===row))));details.replaceChildren();const heading=document.createElement('strong');heading.textContent=`${isK?'KỆ K THIẾT BỊ ĐIỆN · K'+pos.level:isI?'KỆ I THIẾT BỊ ĐIỆN · I'+pos.level:isX?'KỆ X BU LÔNG · X'+pos.level:isSmall?'KỆ NHỎ 4 TẦNG · Tầng 4':'KỆ U VẬT TƯ PHỤ · U'+pos.level} · Cột ${pos.column} · ${(isI||isK&&pos.level===1)?'Khay':isK&&pos.level===5?'Ô':'Hộp'} ${row}`;details.append(heading);if(!matches.length){const note=document.createElement('p');note.textContent=isK&&pos.level===4&&(pos.column>=12||(pos.column===11&&row===4))?'Hộp trống, chưa đựng vật tư.':'Chưa có thông tin vật tư cho hộp này.';details.append(note)}else for(const item of matches){const name=document.createElement('p');name.textContent=`${item.code} · ${item.name}`;details.append(name);const action=document.createElement('button');action.type='button';action.className='primary';action.textContent='Chỉ đường';action.addEventListener('click',()=>{setOpen(false);onShowItem({...item,rack:targetRack,level:pos.level,bin:String(pos.column),binRow:String(row)})});details.append(action)}details.hidden=false;setOpen(true);search.value='';document.getElementById('results').hidden=true;document.getElementById('statline').hidden=true;details.scrollIntoView({block:'nearest'});});
-  search.addEventListener('input',()=>{details.hidden=true;document.getElementById('results').hidden=false;document.getElementById('statline').hidden=false});
-  toggle.addEventListener('click',()=>{details.hidden=true;document.getElementById('results').hidden=false;document.getElementById('statline').hidden=false});
+export function khoiTaoTuongTacHop({
+  THREE,
+  canvas,
+  camera,
+  drawers,
+  smallRack,
+  rackK,
+  rackI,
+  rackX,
+  getItems,
+  rackId,
+  levelNumber,
+  onShowItem,
+  isPicked,
+  onTogglePick,
+  onBoxOpened,
+}) {
+  const panel = document.getElementById('searchPanel');
+  const toggle = document.getElementById('searchToggle');
+  const close = document.getElementById('closeSearch');
+  const details = document.getElementById('boxDetails');
+  const search = document.getElementById('search');
+  const results = document.getElementById('results');
+  const statRow = document.getElementById('statRow') || document.getElementById('statline');
+
+  function showResultsList() {
+    details.hidden = true;
+    results.hidden = false;
+    statRow.hidden = false;
+  }
+
+  function setOpen(open) {
+    panel.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    if (!open) details.hidden = true;
+  }
+
+  toggle.addEventListener('click', () => {
+    showResultsList();
+    setOpen(panel.hidden);
+    if (!panel.hidden && !document.getElementById('tabSearchBody')?.hidden) search.focus();
+  });
+  close.addEventListener('click', () => {
+    setOpen(false);
+    toggle.focus();
+  });
+
+  const ray = new THREE.Raycaster();
+  const pointer = new THREE.Vector2();
+  let down = null;
+  const active = new Set();
+
+  canvas.addEventListener('pointerdown', e => {
+    active.add(e.pointerId);
+    if (active.size === 1 && e.isPrimary && (e.button === 0 || e.pointerType === 'touch')) {
+      down = { id: e.pointerId, x: e.clientX, y: e.clientY, moved: false };
+    } else {
+      down = null;
+    }
+  });
+  canvas.addEventListener('pointermove', e => {
+    if (down && e.pointerId === down.id && Math.hypot(e.clientX - down.x, e.clientY - down.y) > 8) {
+      down.moved = true;
+    }
+  });
+  canvas.addEventListener('pointercancel', e => {
+    active.delete(e.pointerId);
+    down = null;
+  });
+  canvas.addEventListener('pointerup', e => {
+    active.delete(e.pointerId);
+    if (!down || down.id !== e.pointerId || down.moved) {
+      down = null;
+      return;
+    }
+    down = null;
+
+    const rect = canvas.getBoundingClientRect();
+    pointer.set(
+      ((e.clientX - rect.left) / rect.width) * 2 - 1,
+      -((e.clientY - rect.top) / rect.height) * 2 + 1
+    );
+    ray.setFromCamera(pointer, camera);
+
+    const boxes = [
+      ...drawers.children,
+      ...smallRack.children,
+      ...rackK.children,
+      ...rackI.children,
+      ...rackX.children,
+    ].filter(o => o.userData.location);
+
+    const hit = ray.intersectObjects(boxes, false)[0];
+    if (!hit) return;
+
+    const pos = hit.object.userData.location;
+    const isK = hit.object.parent === rackK;
+    const isI = hit.object.parent === rackI;
+    const isX = hit.object.parent === rackX;
+    const isSmall = hit.object.parent === smallRack;
+    const row = (isK || isI || isX) ? pos.row : 5 - pos.row;
+    const targetRack = isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isSmall ? 'X02' : 'A01';
+
+    const matches = getItems().filter(i => (
+      (rackId(i.rack) === targetRack
+        && levelNumber(i.level) === pos.level
+        && Number(i.bin) === pos.column
+        && (isK && pos.level === 5 ? i.binRow === row : Number(i.binRow) === row))
+      || (!isSmall && Array.isArray(i.extraLocations) && i.extraLocations.some(l => (
+        rackId(l.rack) === targetRack
+        && levelNumber(l.level) === pos.level
+        && Number(l.bin) === pos.column
+        && Number(l.binRow) === row
+      )))
+    ));
+
+    details.replaceChildren();
+
+    const head = document.createElement('div');
+    head.className = 'box-details-head';
+
+    const heading = document.createElement('strong');
+    const unitLabel = (isI || (isK && pos.level === 1)) ? 'Khay' : (isK && pos.level === 5) ? 'Ô' : 'Hộp';
+    const rackLabel = isK
+      ? `KỆ K THIẾT BỊ ĐIỆN · K${pos.level}`
+      : isI
+        ? `KỆ I THIẾT BỊ ĐIỆN · I${pos.level}`
+        : isX
+          ? `KỆ X BU LÔNG · X${pos.level}`
+          : isSmall
+            ? 'KỆ NHỎ 4 TẦNG · Tầng 4'
+            : `KỆ U VẬT TƯ PHỤ · U${pos.level}`;
+    heading.textContent = `${rackLabel} · Cột ${pos.column} · ${unitLabel} ${row} (${matches.length} mã)`;
+
+    const backBtn = document.createElement('button');
+    backBtn.type = 'button';
+    backBtn.className = 'box-back-btn';
+    backBtn.textContent = 'Quay lại';
+    backBtn.addEventListener('click', showResultsList);
+
+    head.append(heading, backBtn);
+    details.append(head);
+
+    if (!matches.length) {
+      const note = document.createElement('p');
+      note.textContent = isK && pos.level === 4 && (pos.column >= 12 || (pos.column === 11 && row === 4))
+        ? 'Hộp trống, chưa đựng vật tư.'
+        : 'Chưa có thông tin vật tư cho hộp này.';
+      details.append(note);
+    } else {
+      const list = document.createElement('div');
+      list.className = 'box-item-list';
+      for (const item of matches) {
+        const card = document.createElement('div');
+        card.className = 'box-item-card';
+
+        const top = document.createElement('div');
+        top.className = 'box-item-top';
+
+        const codeEl = document.createElement('span');
+        codeEl.className = 'code';
+        codeEl.textContent = item.code;
+        top.append(codeEl);
+
+        const nameEl = document.createElement('div');
+        nameEl.className = 'box-item-name';
+        nameEl.textContent = item.name;
+
+        const actions = document.createElement('div');
+        actions.className = 'box-item-actions';
+
+        const routeBtn = document.createElement('button');
+        routeBtn.type = 'button';
+        routeBtn.className = 'primary';
+        routeBtn.textContent = 'Chỉ đường';
+        routeBtn.addEventListener('click', () => {
+          setOpen(false);
+          onShowItem({ ...item, rack: targetRack, level: pos.level, bin: String(pos.column), binRow: String(row) });
+        });
+        actions.append(routeBtn);
+
+        if (onTogglePick) {
+          const pickBtn = document.createElement('button');
+          pickBtn.type = 'button';
+          const refreshPick = () => {
+            const picked = isPicked ? isPicked(item.code) : false;
+            pickBtn.className = picked ? 'on' : '';
+            pickBtn.textContent = picked ? '✓ Đã chọn' : '＋ Chọn cùng';
+          };
+          refreshPick();
+          pickBtn.addEventListener('click', () => {
+            onTogglePick(item.code);
+            refreshPick();
+          });
+          actions.append(pickBtn);
+        }
+
+        card.append(top, nameEl, actions);
+        list.append(card);
+      }
+      details.append(list);
+    }
+
+    details.hidden = false;
+    onBoxOpened?.();
+    setOpen(true);
+    search.value = '';
+    results.hidden = true;
+    statRow.hidden = true;
+    details.scrollIntoView({ block: 'nearest' });
+  });
+
+  search.addEventListener('input', showResultsList);
 }
