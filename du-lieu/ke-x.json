@@ -910,5 +910,133 @@
     "level": "1.5",
     "bin": "10",
     "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL150",
+    "name": "Lục giác M10*60",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL151",
+    "name": "Lục giác M10*70",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL152",
+    "name": "Lục giác M10*80",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL153",
+    "name": "Lục giác M10 (kích thước bị che)",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL154",
+    "name": "Chưa rõ tên vật tư (mã viết tay BL154)",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL155",
+    "name": "Lục giác M10*120",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL156",
+    "name": "Lục giác M10*150",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL158",
+    "name": "Lục giác M12*10",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL159",
+    "name": "Lục giác M12*15",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL160",
+    "name": "Lục giác M12*20",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL161",
+    "name": "Lục giác M12*25",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL162",
+    "name": "Lục giác M12*30",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL163",
+    "name": "Lục giác M12*35",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL164",
+    "name": "Lục giác M12*40",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL165",
+    "name": "Lục giác M12*45",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL166",
+    "name": "Lục giác M12*50",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "3"
   }
 ]
