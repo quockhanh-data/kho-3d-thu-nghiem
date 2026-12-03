@@ -1854,5 +1854,69 @@
     "level": "1",
     "bin": "4",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0318",
+    "name": "Phe lỗ bánh xe đôi ngả tâm + lưng thoi RX6 (LOCKING) AVSR-02002",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0317",
+    "name": "Phe lỗ bánh xe đôi dài RX6 (LOCKING RING J 26) AVSR-02001",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0247",
+    "name": "Long đền căn, bạc đạn đầu dù máy dệt RX6, ANCP-01151 ADJUSTING WASHER PS 9 X 15 X 0,2",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0323",
+    "name": "Lục giác lắp bánh xe lệch tâm RX6 (ALLEN SCREW M5 X 16) ANSI-02079",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0018",
+    "name": "Lò xo trục đầu dù RX6 - PRESSURE SPRING OU D17,6 X 64,5 WIRE D1,6 ATFD-01190",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ K THIẾT BỊ ĐIỆN",
+        "level": "1",
+        "bin": "8",
+        "binRow": "1"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-DE0378",
+    "name": "Vỏ đầu dù ngắn Z4R-13099A PICK-UP REAR (Đầu dù B - XBD)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0377",
+    "name": "Vỏ đầu dù dài - PICK-UP FRONT Z4R-13098A",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1"
   }
 ]
