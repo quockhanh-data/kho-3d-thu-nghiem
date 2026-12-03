@@ -397,7 +397,15 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U4",
     "bin": "10",
-    "binRow": "4"
+    "binRow": "4",
+    "extraLocations": [
+      {
+        "rack": "KỆ U VẬT TƯ PHỤ",
+        "level": "U2",
+        "bin": "2",
+        "binRow": "2"
+      }
+    ]
   },
   {
     "code": "09TBP-KH1654",
@@ -437,7 +445,15 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U3",
     "bin": "1",
-    "binRow": "3"
+    "binRow": "3",
+    "extraLocations": [
+      {
+        "rack": "KỆ U VẬT TƯ PHỤ",
+        "level": "U2",
+        "bin": "2",
+        "binRow": "3"
+      }
+    ]
   },
   {
     "code": "09TBP-KH0728",
@@ -733,7 +749,15 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U3",
     "bin": "10",
-    "binRow": "4"
+    "binRow": "4",
+    "extraLocations": [
+      {
+        "rack": "KỆ U VẬT TƯ PHỤ",
+        "level": "U2",
+        "bin": "5",
+        "binRow": "2"
+      }
+    ]
   },
   {
     "code": "09TBP-KH1887",
@@ -829,6 +853,366 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U3",
     "bin": "13",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH2255",
+    "name": "Van bơm trục air shaft (ren 14mm)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH2782",
+    "name": "Van solenoi 1 đầu (Norgren V61B313A-A3) 220VAC",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1674",
+    "name": "Van nước lavabo",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH2780",
+    "name": "Van solenoi 2 đầu (Norgren V60AA11A-A3) 220VAC",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH2932",
+    "name": "Van gạt tay thủy lực KHB-G1/4; PN 500bar, DN 06",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1862",
+    "name": "Đuôi chuột thau 21/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1810",
+    "name": "Van on/off festo HET-1/8-D-MITI",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH2781",
+    "name": "Giảm chấn 8 cánh phi ngoài 65 (đệm giảm chấn GS28)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH2180",
+    "name": "Núm vặn",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0182",
+    "name": "Tê hơi phi 6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH2783",
+    "name": "Giảm chấn 8 cánh phi ngoài 55 (đệm giảm chấn GS24)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH308",
+    "name": "Tê hơi 10/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH2491",
+    "name": "Giảm thanh ren ngoài 13 (đồng thau)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1085",
+    "name": "Đi ốt SPA",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1728",
+    "name": "Van đồng 1 chiều phi 60",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1913",
+    "name": "Van đồng 1 chiều phi 42",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "5",
+    "binRow": "3",
+    "extraLocations": [
+      {
+        "rack": "KỆ U VẬT TƯ PHỤ",
+        "level": "U2",
+        "bin": "6",
+        "binRow": "4"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-KH1590",
+    "name": "Giảm chấn 8 cánh phi ngoài 106 (đệm giảm chấn ly hợp vấu)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0745",
+    "name": "Van cầu đồng phi 49 (van đồng phi 49)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0793",
+    "name": "Van cầu đồng phi 60",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0189",
+    "name": "Van đồng phi 60",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0734",
+    "name": "Van cầu đồng phi 21",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0735",
+    "name": "Van cầu đồng phi 27",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0791",
+    "name": "Van cầu đồng phi 34",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0792",
+    "name": "Van cầu đồng phi 42",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1119",
+    "name": "Van nhựa PVC phi 114",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1120",
+    "name": "Van nhựa PVC phi 140",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0733",
+    "name": "Van cầu đồng phi 13",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH2773",
+    "name": "Van cầu đồng phi 17",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0744",
+    "name": "Van tiết lưu 21/12",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0737",
+    "name": "Van nhựa PVC phi 21",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0738",
+    "name": "Van nhựa PVC phi 27",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0739",
+    "name": "Van nhựa PVC phi 34",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0742",
+    "name": "Van tiết lưu 13/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1796",
+    "name": "Van tiết lưu FESTO 13.1/8 (GRLA-1/4-QS-8-D)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH2328",
+    "name": "Van tiết lưu 17/6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0743",
+    "name": "Van tiết lưu 17/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH0741",
+    "name": "Van tiết lưu 9.6/8",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1746",
+    "name": "Van tiết lưu ANVITER RN 9,6/8 MÃ: R412010570",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH2586",
+    "name": "Van tiết lưu 10*13",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "11",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH2577",
+    "name": "Van tiết lưu 13/6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "11",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1110",
+    "name": "Van tiết lưu 5/4",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1128",
+    "name": "Van tiết lưu 5/6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1567",
+    "name": "Van tiết lưu 9.6/4 (ren 10)",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "12",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH0748",
+    "name": "Van tiết lưu 9.6/6",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U2",
+    "bin": "12",
     "binRow": "4"
   }
 ]
