@@ -1,11 +1,11 @@
-// Năm cột ngăn kéo đầu tiên của tầng X4, đánh số từ phải sang trái.
+// Mười cột ngăn kéo tầng X4, đánh số từ phải sang trái.
 export function taoHopKeX({THREE,group,mat}){
-  const colors=[mat('#bbc4c8'),mat('#bbc4c8'),mat('#bbc4c8'),mat('#e2a06c'),mat('#e2a06c')],body=mat('#c6cac6'),label=mat('#e6cb67');
+  const colors=[mat('#bbc4c8'),mat('#bbc4c8'),mat('#bbc4c8'),mat('#e2a06c'),mat('#e2a06c'),mat('#e2a06c'),mat('#bbc4c8'),mat('#bbc4c8'),mat('#e2a06c'),mat('#4a6b78')],body=mat('#c6cac6'),label=mat('#e6cb67');
   const hitMat=new THREE.MeshStandardMaterial({transparent:true,opacity:0,depthWrite:false}),geo=new THREE.BoxGeometry(1,1,1),batches=new Map(),dummy=new THREE.Object3D();
   function part(material,x,y,z,w,h,d){let a=batches.get(material);if(!a){a=[];batches.set(material,a)}dummy.position.set(x,y,z);dummy.scale.set(w,h,d);dummy.updateMatrix();a.push(dummy.matrix.clone())}
   const pitch=(1.6-.13)/5,width=pitch-.012,base=.18+3*.42+.08;
-  for(let col=0;col<5;col++)for(let row=1;row<=3;row++){
-    const x=1.6-.07-(col+.5)*pitch,y=base+(3-row)*.108;
+  for(let col=0;col<10;col++)for(let row=1;row<=3;row++){
+    const x=col<5?1.6-.07-(col+.5)*pitch:-.06-(col-5+.5)*pitch,y=base+(3-row)*.108;
     part(body,x,y,0,width,.102,.72);part(colors[col],x,y-.046,.367,width,.012,.02);part(colors[col],x,y+.042,.367,width,.012,.02);part(label,x,y+.017,.381,width*.68,.022,.009);
     const hit=new THREE.Mesh(new THREE.BoxGeometry(width,.102,.74),hitMat);hit.position.set(x,y,0);hit.userData.location={level:4,column:col+1,row};group.add(hit);
   }

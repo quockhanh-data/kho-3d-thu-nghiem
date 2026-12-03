@@ -118,5 +118,125 @@
     "level": "4",
     "bin": "5",
     "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL016",
+    "name": "Bulong M8*16",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL017",
+    "name": "Bulong M8*16 (loại chịu nhiệt)",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL018",
+    "name": "Bulong M8*20",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL019",
+    "name": "Bulong M8*25",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL020",
+    "name": "Bulong M8*25 độ cứng 10.9",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL021",
+    "name": "Bulong M8*22.5 độ cứng 10.9",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL022",
+    "name": "Bulong M8*30",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL023",
+    "name": "Bulong M8*30 độ cứng 10.9",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL024",
+    "name": "Bulong M8*35 độ cứng 10.9",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL025",
+    "name": "Bulong M8*40 độ cứng 10.9",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL026",
+    "name": "Bulong M8*40",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL027",
+    "name": "Bulong M8*50",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL028",
+    "name": "Bulong M8*60",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL029",
+    "name": "Bulong M8*70",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL030",
+    "name": "Bulong kẽm M8*50",
+    "rack": "KỆ X BU LÔNG",
+    "level": "4",
+    "bin": "10",
+    "binRow": "3"
   }
 ]
