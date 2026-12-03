@@ -21,6 +21,17 @@ export function taoHopKeK({THREE,group,mat,drawerWhite,drawerLabel,binMat}){
       const hit=new THREE.Mesh(hitGeo,k4HitMat);hit.position.set(x,y,0);hit.userData.location={level,column:column+1,row:4-row};group.add(hit);
     }
   }
+  // K1: bốn khay phía trong, theo thứ tự từ cuối kệ về cột giữa.
+  const lowerBin=mat('#686fc0'),lowerLabel=mat('#e6b0a7'),lowerY=.28+.05,lowerWidth=(k4Half/4)-.025,lowerHitGeo=new THREE.BoxGeometry(lowerWidth,.36,.80);
+  for(let column=0;column<4;column++){
+    const x=3.62-(column+.5)*(k4Half/4),front=-.46,back=.34,mid=(front+back)/2,depth=back-front;
+    part(unitBox,lowerBin,x,lowerY+.02,mid,lowerWidth,.04,depth);
+    part(unitBox,lowerBin,x,lowerY+.18,back,lowerWidth,.34,.035);
+    for(const side of [-1,1])part(unitBox,lowerBin,x+side*(lowerWidth/2-.018),lowerY+.18,mid,.035,.34,depth);
+    part(unitBox,lowerBin,x,lowerY+.065,front,lowerWidth,.13,.035);
+    part(unitBox,lowerLabel,x,lowerY+.075,front-.022,lowerWidth*.86,.06,.012);
+    const hit=new THREE.Mesh(lowerHitGeo,k4HitMat);hit.position.set(x,lowerY+.18,mid);hit.userData.location={level:1,column:column+1,row:1};group.add(hit);
+  }
   const kBinHitGeo=new THREE.BoxGeometry((7.24-.14)/16-.025,.18,.80),kBinHitMat=new THREE.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:0,depthWrite:false});
   const binColumns=16,binGap=.14,binPitch=(7.24-binGap)/binColumns,binWidth=binPitch-.025,front=-.48,back=.32,mid=(front+back)/2,depth=back-front,deckY=.28+4*.57;
   for(let row=0;row<2;row++)for(let column=0;column<binColumns;column++){

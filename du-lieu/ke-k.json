@@ -1806,5 +1806,53 @@
     "level": "2",
     "bin": "19",
     "binRow": "4"
+  },
+  {
+    "code": "09TBP-DE0262",
+    "name": "Khung thoi Z2O-02880A - GUIDE BRACKET",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0263",
+    "name": "Khung đế thoi Z2O-02879A - BRACKET ARM",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0225",
+    "name": "Bộ bánh vít, trục vít (XBD)",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0273",
+    "name": "Bánh vít hộp số kéo đầu dệt XBD",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0321",
+    "name": "Cốt bánh xe đôi ngắn RX6 (BR UPTAK) Z4A-03408A",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0322",
+    "name": "Vít lắp đầu dù dài RX6 (COUNTERSUNK SCREW M5 X 12) ANSE-01056",
+    "rack": "KỆ K THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1"
   }
 ]

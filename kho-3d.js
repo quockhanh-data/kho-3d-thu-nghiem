@@ -1,7 +1,7 @@
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-1';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=1';
-import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k2-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=u2-1';
+import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-1';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=k1-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=ke-k5-1';
 import {taoKeHang} from './ke-hang.js?v=cay-giua-1';
 import {demoItems} from './du-lieu-mau.js';
@@ -671,7 +671,7 @@ function showItem(item){
     }else{
       toast('Chưa đủ vị trí: hãy nhập tầng 2–4, cột 1–13 và hộp 1–4.');
     }
-  }else if(r.id==='C04'&&[2,3,4,5].includes(levelNumber(item.level))){
+  }else if(r.id==='C04'&&[1,2,3,4,5].includes(levelNumber(item.level))){
     const col=Number(item.bin),level=levelNumber(item.level),row=level===5?item.binRow:Number(item.binRow);
     matchedBox=r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===row)||null;
     if(matchedBox){matchedBox.userData.baseMaterial=matchedBox.material;matchedBox.material=matchedBox.material.clone();matchedBox.material.opacity=.3;matchedBox.material.emissive.set('#ffb300');matchedBox.material.emissiveIntensity=1.2;matchedBox.material.color.set('#ffdc63');highlightedBox=matchedBox;toast(`Đến ${locationText(item)}`)}else toast('Chưa đủ thông tin tầng, cột hoặc hộp của kệ K.');
