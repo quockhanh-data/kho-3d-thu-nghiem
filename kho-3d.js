@@ -1,8 +1,9 @@
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-1';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
+import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=1';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=2';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-2';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=i3-1';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=x4-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=ke-k5-1';
 import {taoKeHang} from './ke-hang.js?v=cay-giua-1';
 import {demoItems} from './du-lieu-mau.js';
@@ -65,7 +66,8 @@ const rackDD=rack(-1.875,-24.10,8.05,1.05,'x',14,{style:'frame',levels:5,roof:tr
 // Nửa dưới Khúc 2 (từ vách ngăn Khúc 1 tới bàn máy tính):
 // Trái: B07 -> KỆ V PHỐT, BU LÔNG (khung 5 tầng giống KỆ U) kéo từ KỆ R tới mí đầu KỆ O; kế bên là KỆ X BU LÔNG (6 tầng, thấp hơn KỆ V).
 const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
-rack(-5.35,-5.00,3.2,1.10,'z',8,{style:'frame',levels:6,baseY:0.18,levelStep:0.42,postH:2.40,roof:true,roofY:2.34,rail:false});
+const rackX=rack(-5.35,-5.00,3.2,1.10,'z',8,{style:'frame',levels:6,baseY:0.18,levelStep:0.42,postH:2.40,roof:true,roofY:2.34,rail:false,middlePost:true});
+taoHopKeX({THREE,group:rackX,mat});
 const smallRack=rack(-5.35,-7.72,2.2,1.10,'z',4,{style:'frame',levels:4,baseY:0.15,levelStep:0.35,postH:1.27,roof:true,roofY:1.22,rail:false});
 // Kệ nhỏ theo ảnh: khung thép xám, bốn chồng hộp trên mặt kệ.
 taoHopKeNho({THREE,smallRack,mat,steel,beam,dark});
@@ -675,7 +677,7 @@ function showItem(item){
     }else{
       toast('Chưa đủ vị trí: hãy nhập tầng 2–4, cột 1–13 và hộp 1–4.');
     }
-  }else if(['C04','I01'].includes(r.id)&&[1,2,3,4,5].includes(levelNumber(item.level))){
+  }else if(['C04','I01','X01'].includes(r.id)&&[1,2,3,4,5].includes(levelNumber(item.level))){
     const col=Number(item.bin),level=levelNumber(item.level),row=level===5?item.binRow:Number(item.binRow);
     matchedBox=r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===row)||null;
     if(matchedBox){matchedBox.userData.baseMaterial=matchedBox.material;matchedBox.material=matchedBox.material.clone();matchedBox.material.opacity=.3;matchedBox.material.emissive.set('#ffb300');matchedBox.material.emissiveIntensity=1.2;matchedBox.material.color.set('#ffdc63');highlightedBox=matchedBox;toast(`Đến ${locationText(item)}`)}else toast('Chưa đủ thông tin tầng, cột hoặc hộp của kệ K.');
@@ -694,7 +696,7 @@ form.elements.rack.addEventListener('change',()=>{updateLevelLabels();if(rackId(
 results.addEventListener('click',e=>{const b=e.target.closest('button[data-action]');if(!b)return;const i=items.find(x=>x.code===b.dataset.code);if(!i)return;if(b.dataset.action==='route'){const index=Number(b.dataset.location||0),loc=index>0?i.extraLocations?.[index-1]:null;if(index>0&&!loc)return;showItem(loc?{...i,...loc,extraLocations:[]}:i)}if(b.dataset.action==='edit')openEditor(i);if(b.dataset.action==='delete'){if(sharedItems.some(x=>x.code===i.code)){let deleted;try{deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]');if(!Array.isArray(deleted))deleted=[]}catch{deleted=[]}if(!deleted.includes(i.code))deleted.push(i.code);localStorage.setItem(deletedKey,JSON.stringify(deleted))}items=items.filter(x=>x.code!==i.code);if(selectedItem?.code===i.code){selectedItem=null;clearRoute();restoreRackColors()}saveItems()}});
 $('addItem').disabled=true;renderItems();
 const {focusRack, updateCameraFlight} = taoDieuKhienCamera({THREE, camera, controls, canvas, racks, rackRegistry, toast, walls});
-khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,smallRack,rackK,rackI,getItems:()=>items,rackId,levelNumber,onShowItem:showItem});
+khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,smallRack,rackK,rackI,rackX,getItems:()=>items,rackId,levelNumber,onShowItem:showItem});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
 function animate(){
   requestAnimationFrame(animate);
