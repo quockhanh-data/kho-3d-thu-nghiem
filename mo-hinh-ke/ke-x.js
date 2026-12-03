@@ -33,7 +33,7 @@ export function taoHopKeX({THREE,group,mat}){
   // X1: các hộp đã chụp, đánh số cột từ phải sang trái.
   const x1slots=[[1,3],[2,1],[2,2],[2,3],[3,1],[3,2],[3,3],[4,1],[4,2],[4,3],[5,1],[5,2],[5,3],[6,1],[6,2],[6,3]];
   for(const [column,row] of x1slots){
-    const col=column-1,x=col<5?1.6-.07-(col+.5)*pitch:-.06-(col-5+.5)*pitch,y=.18+.42+.08+(3-row)*.108;
+    const col=column-1,x=col===0?.06+.5*pitch:-.06-(col-.5)*pitch,y=.18+.42+.08+(3-row)*.108;
     part(body,x,y,0,width,.102,.72);part(colors[col],x,y-.046,.367,width,.012,.02);part(colors[col],x,y+.042,.367,width,.012,.02);part(label,x,y+.017,.381,width*.68,.022,.009);
     const hit=new THREE.Mesh(new THREE.BoxGeometry(width,.102,.74),hitMat);hit.position.set(x,y,0);hit.userData.location={level:1,column,row};group.add(hit);
   }
