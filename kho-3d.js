@@ -1,4 +1,4 @@
-import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=1';
+import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=2';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-2';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
