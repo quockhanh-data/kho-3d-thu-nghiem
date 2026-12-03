@@ -1,0 +1,594 @@
+[
+  {
+    "code": "09TBP-BL340",
+    "name": "Long đền vênh phi 20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL342",
+    "name": "Long đền que 24",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL344",
+    "name": "Ống nối ty ren M10 (ren trong 2 đầu)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL345",
+    "name": "Móc treo ty ren 10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL336",
+    "name": "Long đền que 12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL337",
+    "name": "Long đền que 14",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL338",
+    "name": "Long đền que vênh 16",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL339",
+    "name": "Long đền que 18",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL332",
+    "name": "Long đền que 5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL333",
+    "name": "Long đền vênh 6 ly",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL334",
+    "name": "Long đền que 8 (vênh)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL335",
+    "name": "Long đền que 10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL325",
+    "name": "Long đền 24",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL326",
+    "name": "Long đền 30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL330",
+    "name": "Long đền vênh 3 ly",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL331",
+    "name": "Long đền que 4",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL321",
+    "name": "Long đền phi 16",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL322",
+    "name": "Long đền 18",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL323",
+    "name": "Long đền 20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL324",
+    "name": "Long đền 22",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL317",
+    "name": "Long đền 8 x 30 x 1.5mm",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL318",
+    "name": "Long đền 10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL319",
+    "name": "Long đền 12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL320",
+    "name": "Long đền 14",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "6",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL313",
+    "name": "Long đền 6",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL314",
+    "name": "Long đền phi 6 x phi 11 x 1.5mm",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL315",
+    "name": "Long đền phi 6 x phi 14 x 1mm",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL316",
+    "name": "Long đền phi 8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL308",
+    "name": "Tán M24",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL310",
+    "name": "Long đền 3",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL311",
+    "name": "Long đền 4",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL312",
+    "name": "Long đền 5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL304",
+    "name": "Tán inox M18",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL305",
+    "name": "Tán M20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL306",
+    "name": "Tán inox M20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL307",
+    "name": "Tán M22",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL300",
+    "name": "Tán M14",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL301",
+    "name": "Tán inox M14",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL302",
+    "name": "Tán M16",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL303",
+    "name": "Tán inox M16",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL296",
+    "name": "Tán M10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL297",
+    "name": "Tán ren mịn 10 ly (M10x1.0)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL298",
+    "name": "Tán M12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "11",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL299",
+    "name": "Tán M12 ren mịn",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "11",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL292",
+    "name": "Tán M5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL293",
+    "name": "Tán M6",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL294",
+    "name": "Tán M8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "12",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL295",
+    "name": "Tán M8 (ANUK-04006-01001)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "12",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL286",
+    "name": "Screwed cable gland M20*1.5 (127.871)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL287",
+    "name": "Lục giác chìm / HEADLESS SCREW / ANSG-07015 / M20 x 100",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL290",
+    "name": "Tán M3",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "13",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL291",
+    "name": "Tán M4",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "13",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL282",
+    "name": "Lục giác chìm M12*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL283",
+    "name": "Lục giác chìm M12*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL284",
+    "name": "Lục giác chìm M16*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL285",
+    "name": "Lục giác chìm M16*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL278",
+    "name": "Lục giác chìm (âm) M10*25",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL279",
+    "name": "Lục giác chìm M12*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL280",
+    "name": "Lục giác chìm M12*15",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL281",
+    "name": "Lục giác chìm M12*5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL274",
+    "name": "Lục giác chìm (âm) đuôi trụ M8*65",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL275",
+    "name": "Lục giác chìm (âm) M10*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL276",
+    "name": "Lục giác chìm (âm) M10*15",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL277",
+    "name": "Lục giác chìm (âm) M10*20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL270",
+    "name": "Lục giác chìm M8*5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL271",
+    "name": "Lục giác chìm (âm) M8*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL273",
+    "name": "Lục giác chìm (âm) M8*25",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "17",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL267",
+    "name": "Lục giác chìm (âm) M6*25",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL268",
+    "name": "Lục giác chìm (âm) M8*15",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL269",
+    "name": "Lục giác chìm M8*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "18",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL263",
+    "name": "Lục giác chìm (âm) M6*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL264",
+    "name": "Lục giác chìm M6*5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL265",
+    "name": "Lục giác chìm (âm) M6*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL266",
+    "name": "Lục giác chìm (âm) M6*20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "4"
+  }
+]

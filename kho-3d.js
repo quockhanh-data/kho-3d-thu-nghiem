@@ -1,3 +1,4 @@
+import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=1';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-2';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
@@ -66,6 +67,7 @@ const rackDD=rack(-1.875,-28.90,8.05,1.05,'x',14,{style:'frame',levels:5,roof:tr
 // Nửa dưới Khúc 2 (từ vách ngăn Khúc 1 tới bàn máy tính):
 // Trái: B07 -> KỆ V PHỐT, BU LÔNG (khung 5 tầng giống KỆ U) kéo từ KỆ R tới mí đầu KỆ O; kế bên là KỆ X BU LÔNG (6 tầng, thấp hơn KỆ V).
 const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
+taoHopKeV({THREE,group:rackV,mat});
 const rackX=rack(-5.35,-5.35,3.2,1.10,'z',8,{style:'frame',levels:7,baseY:0.18,levelStep:0.42,postH:2.82,roof:true,roofY:2.76,rail:false,middlePost:true});
 taoHopKeX({THREE,group:rackX,mat});
 const smallRack=rack(-5.35,-8.90,2.2,1.10,'z',4,{style:'frame',levels:4,baseY:0.15,levelStep:0.35,postH:1.27,roof:true,roofY:1.22,rail:false});
@@ -671,7 +673,7 @@ function showItem(item){
     }else{
       toast('Chưa đủ vị trí: hãy nhập tầng 2–4, cột 1–13 và hộp 1–4.');
     }
-  }else if(['C04','I01','X01'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[1,2,3,4,5]).includes(levelNumber(item.level))){
+  }else if(['C04','I01','X01','B07'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[1,2,3,4,5]).includes(levelNumber(item.level))){
     const col=Number(item.bin),level=levelNumber(item.level),row=level===5?item.binRow:Number(item.binRow);
     matchedBox=r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===row)||null;
     if(matchedBox){matchedBox.userData.baseMaterial=matchedBox.material;matchedBox.material=matchedBox.material.clone();matchedBox.material.opacity=.3;matchedBox.material.emissive.set('#ffb300');matchedBox.material.emissiveIntensity=1.2;matchedBox.material.color.set('#ffdc63');highlightedBox=matchedBox;toast(`Đến ${locationText(item)}`)}else toast(`Chưa đủ thông tin tầng, cột hoặc hộp của kệ ${rackDisplay(r.id)}.`);
