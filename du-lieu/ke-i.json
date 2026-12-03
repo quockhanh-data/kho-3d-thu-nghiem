@@ -86,5 +86,93 @@
     "level": "3",
     "bin": "11",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0674",
+    "name": "Cáp tín hiệu CAT 6a S/FTP 3m (POWERLINK CABLE) AEDV-01383",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0675",
+    "name": "Cáp tín hiệu CAT 6a S/FTP 30m (POWERLINK CABLE) AEDV-01390",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0676",
+    "name": "Cáp tín hiệu CAT 6a S/FTP 0,25m (POWERLINK CABLE) AEDV-01378",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0677",
+    "name": "Cáp tín hiệu CAT 6a S/FTP 0,5m (POWERLINK CABLE) AEDV-01379",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0678",
+    "name": "Cáp tín hiệu CAT 6a S/FTP 5m (POWERLINK CABLE) AEDV-01384",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0679",
+    "name": "Cáp tín hiệu đầu nối M12 AENZ-01051 (COUPLING SOCKET ANGLE M12 x 1, 20,0m, 3-pole)",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0680",
+    "name": "Cáp tín hiệu đầu nối M12 AENZ-01079 (COUPLING SOCKET STRAIGHT, SHIELD)",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0681",
+    "name": "Cáp tín hiệu có đầu nối đất M12x1, 15m, AENZ-01107 (COUPLING SOCKET STRAIGHT, 4-pole)",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0683",
+    "name": "Màn hình giàn thâu chỉ tạo sợi xưởng 3, stacoFIL 200 XE - ZME-01169A BUS-MASTER FOR STACOFIL TOUCH 80654-0579",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0684",
+    "name": "Than máy cắt bàn 6 x 16 x 25",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0354",
+    "name": "Rơle 14 chân dẹp trung gian 24V AC",
+    "rack": "KỆ I THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1"
   }
 ]

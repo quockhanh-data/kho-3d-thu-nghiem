@@ -1,6 +1,6 @@
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-1';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=1';
-import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=1';
+import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=2';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-2';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=i3-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=ke-k5-1';
