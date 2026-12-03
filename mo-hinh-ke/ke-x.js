@@ -23,5 +23,12 @@ export function taoHopKeX({THREE,group,mat}){
     part(body,x,y,0,width,.102,.72);part(x2colors[col],x,y-.046,.367,width,.012,.02);part(x2colors[col],x,y+.042,.367,width,.012,.02);part(label,x,y+.017,.381,width*.68,.022,.009);
     const hit=new THREE.Mesh(new THREE.BoxGeometry(width,.102,.74),hitMat);hit.position.set(x,y,0);hit.userData.location={level:2,column:col+1,row};group.add(hit);
   }
+  // X1: mười cột, đánh số từ phải sang trái.
+  const x1colors=[colors[0],colors[0],colors[3],colors[0],colors[0],colors[3],colors[9],colors[3],colors[0],colors[3]];
+  for(let col=0;col<10;col++)for(let row=1;row<=3;row++){
+    const x=col<5?1.6-.07-(col+.5)*pitch:-.06-(col-5+.5)*pitch,y=.18+.42+.08+(3-row)*.108;
+    part(body,x,y,0,width,.102,.72);part(x1colors[col],x,y-.046,.367,width,.012,.02);part(x1colors[col],x,y+.042,.367,width,.012,.02);part(label,x,y+.017,.381,width*.68,.022,.009);
+    const hit=new THREE.Mesh(new THREE.BoxGeometry(width,.102,.74),hitMat);hit.position.set(x,y,0);hit.userData.location={level:1,column:col+1,row};group.add(hit);
+  }
   for(const [material,matrices] of batches){const mesh=new THREE.InstancedMesh(geo,material,matrices.length);matrices.forEach((m,i)=>mesh.setMatrixAt(i,m));mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();group.add(mesh)}
 }

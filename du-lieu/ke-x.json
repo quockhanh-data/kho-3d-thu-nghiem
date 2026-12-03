@@ -670,5 +670,245 @@
     "level": "2",
     "bin": "9",
     "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL147",
+    "name": "Lục giác M10*45",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL148",
+    "name": "Lục giác M10*50",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL149",
+    "name": "Lục giác M10*55",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL144",
+    "name": "Lục giác M10*30",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL145",
+    "name": "Lục giác M10*35",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL146",
+    "name": "Lục giác M10*40",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL141",
+    "name": "Lục giác M10*15",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL142",
+    "name": "Lục giác M10*20",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL143",
+    "name": "Lục giác M10*25",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL137",
+    "name": "Lục giác M8*70",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL138",
+    "name": "Lục giác M8*80",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL139",
+    "name": "Lục giác M8*100",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL134",
+    "name": "Lục giác M8*50",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL135",
+    "name": "Lục giác M8*55",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL136",
+    "name": "Lục giác M8*60",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL131",
+    "name": "Lục giác M8*35",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL132",
+    "name": "Lục giác M8*40",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL133",
+    "name": "Lục giác M8*45",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL128",
+    "name": "Lục giác M8*25",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL129",
+    "name": "Lục giác M8*30",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL130",
+    "name": "Lục giác M8*30 ren ngược",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL125",
+    "name": "Lục giác M8*10",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL126",
+    "name": "Lục giác M8*16",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL127",
+    "name": "Lục giác M8*20",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL120",
+    "name": "Lục giác M6*50",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL121",
+    "name": "Lục giác M6*60",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL122",
+    "name": "Lục giác M6*70",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL117",
+    "name": "Lục giác M6*35",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL118",
+    "name": "Lục giác M6*40",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL119",
+    "name": "Lục giác M6*45",
+    "rack": "KỆ X BU LÔNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "3"
   }
 ]
