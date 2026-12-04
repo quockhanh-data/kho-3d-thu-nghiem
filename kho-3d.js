@@ -212,11 +212,20 @@ function makeRackTag(code,x,z,tagY=3.8){
   sp.position.set(x,tagY,z);
   sp.scale.set(t?2.15:1.35,t?.76:.5,1);
   scene.add(sp);
+  return sp;
 }
-const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const maxY=new THREE.Box3().setFromObject(g).max.y;makeRackTag(id,g.userData.x,g.userData.z,maxY+0.52);return{id,section,group:g,...g.userData}});
+const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const maxY=new THREE.Box3().setFromObject(g).max.y;const tag=makeRackTag(id,g.userData.x,g.userData.z,maxY+0.52);return{id,section,group:g,tag,...g.userData}});
 const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./du-lieu/danh-sach.json?v=chia-ke-1',{signal:controller.signal,cache:'no-cache'});if(!response.ok)throw new Error('Không tải được danh sách kệ');const files=await response.json();if(!Array.isArray(files)||files.some(f=>typeof f!=='string'||!/^ke-[a-z0-9-]+\.json$/.test(f))||new Set(files).size!==files.length)throw new Error('Danh sách kệ không hợp lệ');const groups=await Promise.all(files.map(async file=>{const r=await fetch('./du-lieu/'+file+'?v=chia-ke-1',{signal:controller.signal,cache:'no-cache'});if(!r.ok)throw new Error('Không tải được dữ liệu kệ');const data=await r.json();if(!Array.isArray(data))throw new Error('Dữ liệu kệ không hợp lệ');return data}));const data=groups.flat();if(new Set(data.map(i=>String(i.code||'').toLowerCase())).size!==data.length)throw new Error('Mã vật tư bị trùng');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;renderItems();$('addItem').disabled=false;}
 let selectedItem=null,currentEditCode=null,activeTrip=null,multiSelectMode=false;const pickCodes=[];let routeGroup=new THREE.Group();scene.add(routeGroup);
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
+let filterTargetRacks=false, routeRackIds=new Set();
+function applyRackFilter(){
+  for(const rack of racks){const visible=!filterTargetRacks||routeRackIds.has(rack.id);rack.group.visible=visible;rack.tag.visible=visible}
+  const button=$('tripFilter');button.classList.toggle('on',filterTargetRacks);button.setAttribute('aria-pressed',String(filterTargetRacks));
+  const label=filterTargetRacks?'Hiện tất cả kệ':'Chỉ hiện kệ đang tìm';button.setAttribute('aria-label',label);button.title=label;
+}
+function resetRackFilter(){filterTargetRacks=false;routeRackIds.clear();applyRackFilter()}
+$('tripFilter').onclick=()=>{filterTargetRacks=!filterTargetRacks;applyRackFilter()};
 const isAdmin=new URLSearchParams(location.search).get('admin')==='1';
 $('addItem').hidden=!isAdmin;if($('adminNote'))$('adminNote').hidden=!isAdmin;if($('uploadModeRow'))$('uploadModeRow').hidden=!isAdmin;
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
@@ -697,10 +706,11 @@ function showItem(item){
   const r=rackFor(item);
   if(!r){toast('Mặt hàng chưa được gán vào dãy kệ.');return}
   selectedItem=item;
+  routeRackIds=new Set([r.id]);applyRackFilter();
   restoreRackColors();
   renderItems();
   $('statline').textContent=`${item.code} · ${locationText(item)}`;
-  focusRack(r);
+  $('top').click();
   let matchedBox=null;
   if(r.id==='A01'||r.id==='X02'){
     const col=Number(item.bin),row=Number(item.binRow),level=levelNumber(item.level);
@@ -744,7 +754,7 @@ $('multiPickToggle').onclick=()=>{
 $('cancelMultiPick').onclick=()=>{
   multiSelectMode=false;
   pickCodes.length=0;
-  activeTrip=null;$('tripBar').hidden=true;clearRoute();restoreRackColors();
+  activeTrip=null;selectedItem=null;resetRackFilter();$('tripBar').hidden=true;clearRoute();restoreRackColors();
   renderPickList();
   renderItems();
 };
@@ -859,9 +869,11 @@ function routeSelectedPicks(){
   if(!stops.length){toast(problems.join('; ')||'Chưa tìm được lộ trình phù hợp.');return}
   if(stops.length===1&&!problems.length){closeSearchPanel();showItem(stops[0].item);return}
   activeTrip={stops,activeIndex:0,totalLen};
+  routeRackIds=new Set(stops.map(stop=>stop.r.id));applyRackFilter();
   if(problems.length)toast(problems.join('; '));
   closeSearchPanel();
-  renderTrip(true);
+  renderTrip(false);
+  $('top').click();
 }
 $('routeMultiPick').onclick=routeSelectedPicks;
 $('tripSteps').addEventListener('click',e=>{
@@ -886,7 +898,7 @@ $('tripEdit').onclick=()=>{
   renderPickList();
   renderItems();
 };
-$('tripClear').onclick=()=>{activeTrip=null;selectedItem=null;clearRoute();restoreRackColors();renderItems();$('tripBar').hidden=true};
+$('tripClear').onclick=()=>{activeTrip=null;selectedItem=null;resetRackFilter();clearRoute();restoreRackColors();renderItems();$('tripBar').hidden=true};
 function updateLevelLabels(){const isU=rackId(form.elements.rack.value)==='A01',isX=rackId(form.elements.rack.value)==='X01';for(const o of form.elements.level.options){if(!o.value)continue;o.textContent=o.value==='1.5'?'Tầng chưa có nhãn (giữa X1 và X2)':isU?'U'+o.value:'Tầng '+o.value;o.hidden=(isU&&o.value==='6')||(o.value==='1.5'&&!isX)}}
 function openEditor(item){editor.hidden=false;currentEditCode=item?.code||null;$('editorTitle').textContent=item?'Sửa mặt hàng':'Thêm mặt hàng';form.elements.code.value=item?.code||'';form.elements.code.readOnly=!!item;form.elements.name.value=item?.name||'';form.elements.quantity.value=item?.quantity??'';form.elements.minStock.value=item?.minStock??'';form.elements.maxStock.value=item?.maxStock??'';form.elements.rack.value=rackId(item?.rack)==='A01'?'KỆ U VẬT TƯ PHỤ':(rackId(item?.rack)||'');updateLevelLabels();form.elements.level.value=item?.level?String(levelNumber(item.level)):'';form.elements.bin.value=item?.bin||'';form.elements.face.value=item?.face||'';form.elements.binRow.value=item?.binRow||'';editor.scrollIntoView({behavior:'smooth',block:'nearest'})}
 for(const r of racks){const o=document.createElement('option');o.value=r.id==='A01'?'KỆ U VẬT TƯ PHỤ':r.id;o.textContent=`${rackDisplay(r.id)}`;$('rackSelect').append(o)}
