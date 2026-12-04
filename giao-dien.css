@@ -227,3 +227,11 @@ aside[hidden],.box-details[hidden],.results[hidden],.statline[hidden],#tabSearch
   .touch-tools button{min-height:44px}
   .toast{bottom:calc(12px + env(safe-area-inset-bottom));max-width:calc(100% - 24px);text-align:center}
 }
+
+/* Con mắt đóng khi đang ẩn các kệ ngoài lộ trình. */
+#tripFilter svg{grid-area:1/1;transition:opacity .18s ease,transform .18s ease}
+#tripFilter .eye-open{opacity:1;transform:scaleY(1)}
+#tripFilter .eye-closed{opacity:0;transform:scaleY(.45)}
+#tripFilter[aria-pressed="true"] .eye-open{opacity:0;transform:scaleY(.45)}
+#tripFilter[aria-pressed="true"] .eye-closed{opacity:1;transform:scaleY(1)}
+@media(prefers-reduced-motion:reduce){#tripFilter svg{transition:none}}
