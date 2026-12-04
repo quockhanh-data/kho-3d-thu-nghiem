@@ -5,7 +5,7 @@ import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=2';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-2';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=trip-chat-2';
-import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=ke-k5-1';
+import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=mobile-1';
 import {taoKeHang} from './ke-hang.js?v=cay-giua-1';
 import {demoItems} from './du-lieu-mau.js';
 

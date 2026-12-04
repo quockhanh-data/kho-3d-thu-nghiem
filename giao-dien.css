@@ -200,3 +200,30 @@ aside[hidden],.box-details[hidden],.results[hidden],.statline[hidden],#tabSearch
   .trip-card{width:calc(100vw - 16px);padding:8px 10px}
   .trip-steps{max-height:145px}
 }
+
+/* Bố cục thao tác một tay trên điện thoại. */
+@media(max-width:760px){
+  header{gap:4px;padding:6px 8px}
+  .menu-toggle{width:44px;height:44px}
+  .controls button{min-height:42px}
+  aside{padding:12px;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  #closeSearch,.panel-tab,.stat-actions button,.inline-route-btn,.itemactions button,.box-item-actions button,.upload-actions button{min-height:44px}
+  #closeSearch{min-width:44px}
+  .searchbox,.fields input,.fields select{font-size:16px;min-height:46px}
+  .statrow{top:-12px;margin-left:-12px;margin-right:-12px;padding-left:12px;padding-right:12px}
+  .item{padding:10px 11px}
+  .loc-chip{font-size:12px}
+  .trip-bar{top:auto;bottom:max(8px,env(safe-area-inset-bottom));left:8px;right:8px}
+  .trip-card{width:100%;max-height:min(45vh,320px);display:flex;flex-direction:column;padding:8px 10px;background:rgba(255,255,255,.97)}
+  .trip-steps{min-height:0;max-height:min(22vh,150px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
+  .trip-step{min-height:44px}
+  .trip-info{font-size:12px}
+  .trip-info b,.trip-info span{white-space:normal;overflow-wrap:anywhere}
+  .trip-edit-btn,.trip-icon-btn,.trip-nav button{min-height:44px}
+  .trip-icon-btn{width:44px}
+  .trip-nav{flex:none}
+  .trip-bubble{margin-left:auto}
+  .touch-tools{top:8px;left:8px;right:8px;max-width:none}
+  .touch-tools button{min-height:44px}
+  .toast{bottom:calc(12px + env(safe-area-inset-bottom));max-width:calc(100% - 24px);text-align:center}
+}
