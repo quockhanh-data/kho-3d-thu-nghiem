@@ -585,11 +585,13 @@ function addFloatingBeacon(x,y,z,dir='y'){
   const axis=(dir==='x'||dir==='-x'||dir==='+x')?'x':(dir==='z'||dir==='-z'||dir==='+z')?'z':'y';
   return{pin,baseX:x,baseY:y,baseZ:z,axis};
 }
-function addRouteMarkers(startPt,endPt){
+function addRouteStart(startPt){
   const startDot=new THREE.Mesh(new THREE.CircleGeometry(0.18,24),new THREE.MeshBasicMaterial({color:'#06b6d4',side:THREE.DoubleSide,depthWrite:false}));
   startDot.rotation.x=-Math.PI/2;startDot.position.set(startPt.x,0.028,startPt.z);routeGroup.add(startDot);
   const startEdge=new THREE.Mesh(new THREE.RingGeometry(0.18,0.25,28),new THREE.MeshBasicMaterial({color:'#ffffff',side:THREE.DoubleSide,depthWrite:false}));
   startEdge.rotation.x=-Math.PI/2;startEdge.position.set(startPt.x,0.029,startPt.z);routeGroup.add(startEdge);
+}
+function addRouteStop(endPt){
   if(endPt){
     const targetDot=new THREE.Mesh(new THREE.CircleGeometry(0.20,24),new THREE.MeshBasicMaterial({color:'#facc15',side:THREE.DoubleSide,depthWrite:false}));
     targetDot.rotation.x=-Math.PI/2;targetDot.position.set(endPt.x,0.028,endPt.z);routeGroup.add(targetDot);
@@ -659,7 +661,7 @@ function drawRoute(r,item,box){
   clearRoute();
   let boxPos=null;
   if(box){boxPos=new THREE.Vector3();box.getWorldPosition(boxPos)}
-  const route=routePoints(r,item,null);
+  const route=routePoints(r,item,boxPos);
   if(!route||route.points.length<2){toast('Chưa tìm được lối đi phù hợp đến kệ này.');return 0}
   const curvePath=buildSmoothCurvePath(route.points);
   if(!curvePath)return 0;
@@ -668,7 +670,8 @@ function drawRoute(r,item,box){
   const chevronTex=createSleekChevronTexture();
   routeGroup.add(new THREE.Mesh(buildRibbonGeometry(pts,0.30,0.025,0.85),new THREE.MeshBasicMaterial({map:chevronTex,transparent:true,depthWrite:false,side:THREE.DoubleSide})));
   const startPt=pts[0],endPt=pts[pts.length-1];
-  addRouteMarkers(startPt,endPt);
+  addRouteStart(startPt);
+  addRouteStop(endPt);
   const{beacon,cageMat}=addTargetHighlightVisuals(r,item,box,boxPos,endPt,route.goal,true);
   const levelTagHighlights=highlightTargetLevelTags(r,item);
   routeAnimState={chevronTex,beacon,cageMat,levelTagHighlights};
@@ -780,7 +783,7 @@ function buildTripFromCodes(codes){
     const item=items.find(i=>i.code===code),r=item&&rackFor(item);
     if(!r){problems.push(`${code}: chưa có kệ`);continue}
     const box=findPickBox(r,item),boxPos=box?box.getWorldPosition(new THREE.Vector3()):null;
-    const route=routePoints(r,item,null,start,nav);
+    const route=routePoints(r,item,boxPos,start,nav);
     if(!route){problems.push(`${item.code}: chưa tìm được đường`);continue}
     const curve=buildSmoothCurvePath(route.points);
     if(curve)totalLen+=curve.getLength();
@@ -795,12 +798,12 @@ function renderTrip(flyToActive=true){
   clearRoute();restoreRackColors();
   const {stops,activeIndex,totalLen}=activeTrip;
   const chevronTex=createSleekChevronTexture(),placedPins=[],stopBoxes=new Set(stops.map(s=>s.box).filter(Boolean)),litRacks=new Set(),seenTags=new Set(),allTagHighlights=[];
-  addRouteMarkers({x:3.75,z:12.75},stops[activeIndex].endPt);
+  addRouteStart({x:3.75,z:12.75});
   let activeBeacon=null,activeCageMat=null;
   for(let i=0;i<stops.length;i++){
     const s=stops[i],isActive=i===activeIndex;
-    const sameCluster=i>0&&(stops[i-1].r.id===s.r.id||Math.hypot(s.endPt.x-stops[i-1].endPt.x,s.endPt.z-stops[i-1].endPt.z)<1.1);
-    if(s.curve&&!sameCluster){
+    addRouteStop(s.endPt);
+    if(s.curve){
       const pts=s.curve.getSpacedPoints(Math.max(2,Math.round(s.curve.getLength()*6)));
       routeGroup.add(new THREE.Mesh(buildRibbonGeometry(pts,.28,.025+i*.0015,.85),new THREE.MeshBasicMaterial({map:chevronTex,transparent:true,opacity:1,depthWrite:false,side:THREE.DoubleSide})));
     }
@@ -853,7 +856,7 @@ function sortPickCodesNearest(){
       const item=items.find(x=>x.code===remaining[i]),r=item&&rackFor(item);
       if(!r)continue;
       const box=findPickBox(r,item),boxPos=box?box.getWorldPosition(new THREE.Vector3()):null;
-      const route=routePoints(r,item,null,start,nav);
+      const route=routePoints(r,item,boxPos,start,nav);
       if(route&&route.points.length<bestSteps){bestSteps=route.points.length;bestIdx=i;bestEnd=route.points[route.points.length-1]}
     }
     ordered.push(remaining.splice(bestIdx,1)[0]);
