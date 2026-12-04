@@ -39,12 +39,12 @@ function createFloorPixelTexture(){
   return tex;
 }
 const mat=(c,r=.82)=>new THREE.MeshStandardMaterial({color:c,roughness:r});const floorMat=new THREE.MeshStandardMaterial({map:createFloorPixelTexture(),roughness:.85}),wallMat=mat('#e8dfcf'),steel=mat('#174f7a'),beam=mat('#2472a6'),binMat=mat('#315bcb'),dark=mat('#172d48'),boxMat=mat('#b99669'),deskMat=mat('#c99350');
-const floor=new THREE.Mesh(new THREE.BoxGeometry(14,.18,58.90),floorMat);floor.position.set(1,-.1,-15.95);floor.receiveShadow=true;scene.add(floor);
+const floor=new THREE.Mesh(new THREE.BoxGeometry(14.6,.18,58.90),floorMat);floor.position.set(1,-.1,-15.95);floor.receiveShadow=true;scene.add(floor);
 // Ba khúc theo chiều dài kho, tách rõ bằng hai vạch ngang trên sàn như sơ đồ tay.
 const sectionLineMat=new THREE.MeshStandardMaterial({color:'#d5c3a4',roughness:.9});for(const z of [-29.80,5.35]){const parts=z<0?[[-1.425,9.15],[6.225,3.55]]:[[-5.4,1.2],[2.6,10.8]];for(const [x,w] of parts){const wallSeg=new THREE.Mesh(new THREE.BoxGeometry(w,4.0,.22),wallMat);wallSeg.position.set(x,2.0,z);wallSeg.castShadow=true;wallSeg.receiveShadow=true;scene.add(wallSeg)}}
 const walls=new THREE.Group();scene.add(walls);function wall(x,y,z,w,h,d){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),wallMat);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;walls.add(m)}
 // End walls and side wall sections with realistic door gaps
-wall(-5.9,2.1,-29.25,.22,4.2,32.30);wall(-5.9,2.1,0.90,.22,4.2,25.20);wall(7.9,2.1,-15.95,.22,4.2,58.90);wall(1,2.1,-45.30,14,4.2,.22);wall(-1.9,2.1,13.40,8.2,4.2,.22);wall(6.5,2.1,13.40,3.0,4.2,.22);
+wall(-6.2,2.1,-29.25,.22,4.2,32.30);wall(-6.2,2.1,0.90,.22,4.2,25.20);wall(8.2,2.1,-15.95,.22,4.2,58.90);wall(1,2.1,-45.30,14.6,4.2,.22);wall(-2.05,2.1,13.40,8.5,4.2,.22);wall(6.65,2.1,13.40,3.3,4.2,.22);
 // doorway openings are shown by outlined gray door panels in their marked approximate places
 function door(x,z,rot=0){const g=new THREE.Group();const panel=new THREE.Mesh(new THREE.BoxGeometry(1.3,2.3,.08),mat('#9ca9b7'));panel.position.set(.65,1.15,0);panel.castShadow=true;g.add(panel);const frame=new THREE.Mesh(new THREE.BoxGeometry(1.42,2.42,.12),dark);frame.position.set(.65,1.21,0);frame.material=mat('#647488');g.add(frame);g.position.set(x,0,z);g.rotation.y=rot;scene.add(g)}
 // rack builder: five shelves, twin rows of blue open-front parts bins each level
