@@ -1271,14 +1271,6 @@ const dropzone=$('uploadDropzone');
 dropzone.addEventListener('dragover',e=>{e.preventDefault();dropzone.classList.add('dragover')});
 dropzone.addEventListener('dragleave',()=>dropzone.classList.remove('dragover'));
 dropzone.addEventListener('drop',e=>{e.preventDefault();dropzone.classList.remove('dragover');handleUploadedFile(e.dataTransfer?.files?.[0])});
-$('downloadSampleCsv').onclick=()=>{
-  const sample='\uFEFFMã hàng,Tên hàng,Số lượng,Kệ,Tầng,Cột,Hộp\r\n09TBP-KH1605,Nối hơi giảm 8/6,10,KỆ U VẬT TƯ PHỤ,U4,10,2\r\n09TBP-BL001,Bulong M4*20,25,KỆ X BU LÔNG,4,1,1\r\n09TBD0646,Đầu lắp cảm biến 2 (Z4I-12569),4,KỆ K THIẾT BỊ ĐIỆN,5,8,trên\r\n';
-  const a=document.createElement('a');
-  a.href=URL.createObjectURL(new Blob([sample],{type:'text/csv;charset=utf-8;'}));
-  a.download='mau-vat-tu-kho-3d.csv';
-  a.click();
-  URL.revokeObjectURL(a.href);
-};
 $('resetLocalData').onclick=()=>{
   localStorage.removeItem(storageKey);
   localStorage.removeItem(deletedKey);
