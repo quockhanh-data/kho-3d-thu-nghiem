@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Tra cứu kho hàng 3D</title>
-  <link rel="stylesheet" href="./giao-dien.css?v=mat-dong-mo-1">
+  <link rel="stylesheet" href="./giao-dien.css?v=nut-mat-cua-1">
   <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.165.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.165.0/examples/jsm/"}}</script>
 </head>
 <body>
@@ -40,6 +40,11 @@
       <button id="home" type="button" title="Thu gọn toàn bộ kho">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
         <span>Toàn kho</span>
+      </button>
+      <button id="tripFilter" class="rack-filter-btn" hidden type="button" aria-label="Chỉ hiện kệ đang tìm" aria-pressed="false" title="Chỉ hiện kệ đang tìm">
+                <svg class="eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+                <svg class="eye-closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c2.2 3.3 5.3 5 9 5s6.8-1.7 9-5"/><path d="m5 14-1 2m5-1-.5 2.5M15 15l.5 2.5M19 14l1 2"/></svg>
+        <span id="tripFilterLabel">Ẩn kệ khác</span>
       </button>
       <button id="walls" hidden type="button">Ẩn tường</button>
     </div>
@@ -150,10 +155,7 @@
               <span>Chỉnh sửa</span>
             </button>
             <div class="trip-actions">
-              <button id="tripFilter" class="trip-icon-btn" type="button" aria-label="Chỉ hiện kệ đang tìm" aria-pressed="false" title="Chỉ hiện kệ đang tìm">
-                <svg class="eye-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
-                <svg class="eye-closed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10c2.2 3.3 5.3 5 9 5s6.8-1.7 9-5"/><path d="m5 14-1 2m5-1-.5 2.5M15 15l.5 2.5M19 14l1 2"/></svg>
-              </button>
+
               <button id="tripMinimize" class="trip-icon-btn" type="button" aria-label="Thu gọn thành biểu tượng" title="Thu gọn">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
               </button>
@@ -179,6 +181,6 @@
       <div class="toast" id="toast"></div>
     </main>
   </div>
-  <script type="module" src="./kho-3d.js?v=diem-lay-1"></script>
+  <script type="module" src="./kho-3d.js?v=nut-mat-cua-1"></script>
 </body>
 </html>

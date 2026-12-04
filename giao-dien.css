@@ -235,3 +235,9 @@ aside[hidden],.box-details[hidden],.results[hidden],.statline[hidden],#tabSearch
 #tripFilter[aria-pressed="true"] .eye-open{opacity:0;transform:scaleY(.45)}
 #tripFilter[aria-pressed="true"] .eye-closed{opacity:1;transform:scaleY(1)}
 @media(prefers-reduced-motion:reduce){#tripFilter svg{transition:none}}
+
+/* Nút lọc kệ nằm cùng nhóm góc nhìn. */
+#tripFilter .eye-icon{display:grid;place-items:center}
+#tripFilter svg{grid-area:1/1}
+#tripFilter{position:relative}
+#tripFilter svg.eye-closed{position:absolute;left:10px}
