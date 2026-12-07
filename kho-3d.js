@@ -726,7 +726,7 @@ function showItem(item){
     }else{
       toast('Chưa đủ vị trí: hãy nhập tầng 2–4, cột 1–13 và hộp 1–4.');
     }
-  }else if(['C04','I01','X01','B07'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[1,2,3,4,5]).includes(levelNumber(item.level))){
+  }else if(['C04','I01','X01','B07','L01'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[1,2,3,4,5]).includes(levelNumber(item.level))){
     matchedBox=findPickBox(r,item);
     if(matchedBox){highlightMatchedBox(matchedBox);toast(`Đến ${locationText(item)}`)}
     else toast(`Chưa đủ thông tin tầng, cột hoặc hộp của kệ ${rackDisplay(r.id)}.`);
