@@ -1,0 +1,14 @@
+// L2: năm hộp trước cột giữa, năm hộp phía sau; hộp 9 chưa có nhãn.
+export function taoHopKeL({THREE,group,mat}){
+ const blue=mat('#536ac2'),label=mat('#e5bf62'),hit= new THREE.MeshStandardMaterial({transparent:true,opacity:0,depthWrite:false});
+ const pitch=3.62/5,w=pitch-.025,front=-.49,back=.40,depth=back-front,mid=(front+back)/2,base=.28+.57+.06;
+ for(let col=1;col<=10;col++){
+  const x=col<=5?3.71-(col-.5)*pitch:-.09-(col-5-.5)*pitch;
+  function part(m,px,py,pz,sx,sy,sz){const o=new THREE.Mesh(new THREE.BoxGeometry(sx,sy,sz),m);o.position.set(px,py,pz);group.add(o)}
+  part(blue,x,base,mid,w,.035,depth);part(blue,x,base+.14,back,w,.28,.03);
+  for(const side of [-1,1])part(blue,x+side*(w/2-.014),base+.14,mid,.028,.28,depth);
+  part(blue,x,base+.06,front,w,.12,.03);
+  if(col!==9)part(label,x,base+.07,front-.02,w*.72,.035,.01);
+  const box=new THREE.Mesh(new THREE.BoxGeometry(w,.28,depth),hit);box.position.set(x,base+.14,mid);box.userData.location={level:2,column:col,row:1};group.add(box);
+ }
+}

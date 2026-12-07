@@ -1,0 +1,82 @@
+[
+  {
+    "code": "09TBP-DE0145",
+    "name": "Bộ bánh xe lệch tâm (VYC-00478A, VYC-00478B, VYC-01839)",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ L DỆT",
+        "level": "2",
+        "bin": "3",
+        "binRow": "1"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-DE0027",
+    "name": "Bạc bánh xe lệch tâm (4RC-6945) Cốt",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0147",
+    "name": "Bộ bánh xe đôi dài (VYC-00479F) BD",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0320",
+    "name": "Cốt bánh xe lệch tâm RX6 (BOLT) Z4R-06945B",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0391",
+    "name": "Bánh xe đôi dài Z3C-04982B",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0134",
+    "name": "Bánh xe cam VYC 00701C",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0274",
+    "name": "Bánh xe cam XBD Z4C-05101",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0025",
+    "name": "Bánh xe đẩy RX6 (Z4C-05205)",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0106",
+    "name": "Bánh xe đôi ngắn VYC-00480B, Z3C-04983B (XBD)",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1"
+  }
+]
