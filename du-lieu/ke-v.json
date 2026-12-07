@@ -590,5 +590,589 @@
     "level": "2",
     "bin": "19",
     "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL167",
+    "name": "Lục giác M12*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL168",
+    "name": "Lục giác M12*70",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL169",
+    "name": "Lục giác M12*100",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL170",
+    "name": "Lục giác M12*120",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "1",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL171",
+    "name": "Lục giác M12*130",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL172",
+    "name": "Lục giác M12*180",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL182",
+    "name": "Lục giác M14*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL183",
+    "name": "Lục giác M14*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "2",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL184",
+    "name": "Lục giác M14*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL185",
+    "name": "Lục giác M14*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL186",
+    "name": "Lục giác M14*80",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL187",
+    "name": "Lục giác M14*100",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "3",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL189",
+    "name": "Lục giác M16*35",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL190",
+    "name": "Lục giác M16*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL191",
+    "name": "Lục giác M16*45 chịu nhiệt",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL192",
+    "name": "Lục giác M16*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "4",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL193",
+    "name": "Lục giác M16*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL194",
+    "name": "Lục giác M16*60 chịu nhiệt",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL195",
+    "name": "Lục giác M16*65 ALLEN SCREW ANSI-02241",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL196",
+    "name": "Lục giác M16*75 ANSI-02298",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL197",
+    "name": "Lục giác M16*80 ANSI-02454",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL198",
+    "name": "Lục giác M16*120 Z4T-00997A",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL201",
+    "name": "Lục giác M20*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL202",
+    "name": "Lục giác M20*220",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL203",
+    "name": "Lục giác M20*100",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL210",
+    "name": "Lục giác đầu côn inox M4*6 + tán",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL211",
+    "name": "Lục giác inox M4*20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL212",
+    "name": "Lục giác inox M5*20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL213",
+    "name": "Lục giác inox M5*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL214",
+    "name": "Lục giác inox M5*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL215",
+    "name": "Lục giác inox M5*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL216",
+    "name": "Lục giác inox M6*20",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL216.1",
+    "name": "Lục giác inox M6*25",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL217",
+    "name": "Lục giác inox M6*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL218",
+    "name": "Lục giác inox M6*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL219",
+    "name": "Lục giác inox M6*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL220",
+    "name": "Lục giác inox M6*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL221",
+    "name": "Bulong inox M8*25",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL222",
+    "name": "Bulong inox M8*35",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL223",
+    "name": "Bulong inox M8*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL224",
+    "name": "Bulong inox M8*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL225",
+    "name": "Lục giác inox M8*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL225.1",
+    "name": "Lục giác inox M8*15",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "11",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL226",
+    "name": "Lục giác inox M8*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "11",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL227",
+    "name": "Lục giác inox M8*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL228",
+    "name": "Lục giác inox M8*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL229",
+    "name": "Lục giác inox M10*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "12",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL230",
+    "name": "Lục giác inox M10*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "12",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL231",
+    "name": "Lục giác inox M10*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL232",
+    "name": "Lục giác inox M10*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL233",
+    "name": "Lục giác inox M10*80",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "13",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL234",
+    "name": "Bulong inox M10*40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "13",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL235",
+    "name": "Bulong inox M10*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL236",
+    "name": "Bulong inox M10*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL237",
+    "name": "Bulong inox M10*80",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "14",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL239",
+    "name": "Bu long inox M12*25",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "14",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL240",
+    "name": "Bu long inox M12*35",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL241",
+    "name": "Bulong inox M12*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL242",
+    "name": "Bulong inox M12*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "15",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL243",
+    "name": "Bulong inox M12*100",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "15",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL245",
+    "name": "Bulong inox M14*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL246",
+    "name": "Bulong inox M14*60",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL247",
+    "name": "Bulong inox M14*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "16",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL248",
+    "name": "Bulong inox M14*120",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "16",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL249",
+    "name": "Bulong inox M16*50",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL250",
+    "name": "Bulong inox M16*70",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL251",
+    "name": "Bulong inox M16*100",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "17",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL253",
+    "name": "Bulong inox M20*50mm",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "17",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL255",
+    "name": "Lục giác chìm M4*3",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BL256",
+    "name": "Lục giác chìm M4*5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL257",
+    "name": "Lục giác chìm M4*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "18",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL258",
+    "name": "Lục giác chìm M5*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "18",
+    "binRow": "4"
+  },
+  {
+    "code": "09TBP-BL259",
+    "name": "Lục giác chìm M5*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1"
   }
 ]

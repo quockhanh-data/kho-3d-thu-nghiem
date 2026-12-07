@@ -1,10 +1,10 @@
-import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=3';
+import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=v1-1';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-2';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=2';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-2';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=trip-chat-2';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=v1-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
 import {taoKeHang} from './ke-hang.js?v=cay-giua-1';
 import {demoItems} from './du-lieu-mau.js';
@@ -1281,7 +1281,7 @@ $('resetLocalData').onclick=()=>{
   toast('Đã khôi phục dữ liệu kho mặc định.');
 };
 
-khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,smallRack,rackK,rackI,rackX,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
+khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,smallRack,rackK,rackI,rackX,rackV,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
 function animate(){
   requestAnimationFrame(animate);
