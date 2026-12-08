@@ -115,7 +115,7 @@ export function khoiTaoTuongTacHop({
       (rackId(i.rack) === targetRack
         && levelNumber(i.level) === pos.level
         && Number(i.bin) === pos.column
-        && (isK && pos.level === 5 ? i.binRow === row : Number(i.binRow) === row))
+        && (isK && pos.level === 4 ? i.binRow === row : Number(i.binRow) === row))
       || (!isSmall && Array.isArray(i.extraLocations) && i.extraLocations.some(l => (
         rackId(l.rack) === targetRack
         && levelNumber(l.level) === pos.level
@@ -130,7 +130,7 @@ export function khoiTaoTuongTacHop({
     head.className = 'box-details-head';
 
     const heading = document.createElement('strong');
-    const unitLabel = (isI || (isK && pos.level === 1)) ? 'Khay' : (isK && pos.level === 5) ? 'Ô' : 'Hộp';
+    const unitLabel = (isI || (isK && pos.level === 0)) ? 'Khay' : (isK && pos.level === 4) ? 'Ô' : 'Hộp';
     const rackLabel = isK
       ? `KỆ K THIẾT BỊ ĐIỆN · K${pos.level}`
       : isI
@@ -159,7 +159,7 @@ export function khoiTaoTuongTacHop({
 
     if (!matches.length) {
       const note = document.createElement('p');
-      note.textContent = isK && pos.level === 4 && (pos.column >= 12 || (pos.column === 11 && row === 4))
+      note.textContent = isK && pos.level === 3 && (pos.column >= 12 || (pos.column === 11 && row === 4))
         ? 'Hộp trống, chưa đựng vật tư.'
         : 'Chưa có thông tin vật tư cho hộp này.';
       details.append(note);

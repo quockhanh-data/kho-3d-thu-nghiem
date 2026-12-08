@@ -3,13 +3,13 @@
     "code": "09TBP-DE0145",
     "name": "Bộ bánh xe lệch tâm (VYC-00478A, VYC-00478B, VYC-01839)",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "1",
     "extraLocations": [
       {
         "rack": "KỆ L DỆT",
-        "level": "2",
+        "level": "1",
         "bin": "3",
         "binRow": "1"
       }
@@ -19,7 +19,7 @@
     "code": "09TBP-DE0027",
     "name": "Bạc bánh xe lệch tâm (4RC-6945) Cốt",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "1"
   },
@@ -27,7 +27,7 @@
     "code": "09TBP-DE0147",
     "name": "Bộ bánh xe đôi dài (VYC-00479F) BD",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "1"
   },
@@ -35,7 +35,7 @@
     "code": "09TBP-DE0320",
     "name": "Cốt bánh xe lệch tâm RX6 (BOLT) Z4R-06945B",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "1"
   },
@@ -43,7 +43,7 @@
     "code": "09TBP-DE0391",
     "name": "Bánh xe đôi dài Z3C-04982B",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "1"
   },
@@ -51,7 +51,7 @@
     "code": "09TBP-DE0134",
     "name": "Bánh xe cam VYC 00701C",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "1"
   },
@@ -59,7 +59,7 @@
     "code": "09TBP-DE0274",
     "name": "Bánh xe cam XBD Z4C-05101",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "1"
   },
@@ -67,7 +67,7 @@
     "code": "09TBP-DE0025",
     "name": "Bánh xe đẩy RX6 (Z4C-05205)",
     "rack": "KỆ L DỆT",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "1"
   },
@@ -75,8 +75,192 @@
     "code": "09TBP-DE0106",
     "name": "Bánh xe đôi ngắn VYC-00480B, Z3C-04983B (XBD)",
     "rack": "KỆ L DỆT",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0345",
+    "name": "Vỏ che nam châm báo đứt chỉ ngang Z3U-02596",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0346",
+    "name": "Nam châm báo đứt chỉ ngang RX6 Z4C-05347B WEFT GUIDE WITH MAGNET",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0311",
+    "name": "Bộ đầu dù ngắn máy RX6 VYC-01110B",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0279",
+    "name": "Past nhựa tay thoi gắn nam châm 3CC-3794",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0223",
+    "name": "Bát kẹp đai go dưới Z2U-01398",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0118",
+    "name": "Bánh xe hãm thoi Z3U-00042A",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0137",
+    "name": "Mặt bít trên bánh xe cam Z4U-01491A",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ L DỆT",
+        "level": "2",
+        "bin": "4",
+        "binRow": "1"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-DE0138",
+    "name": "Mặt bít dưới bánh xe cam Z4I-08856A",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0195",
+    "name": "Nắp chụp bánh xe đẩy thoi RX6",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0248",
+    "name": "Miếng đệm xốp đầu chặn cuộn chỉ ngang Z4T-05224",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0104",
+    "name": "Bánh xe lưng thoi máy dệt Z3C-04893A SHUTTLE WHEEL",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ L DỆT",
+        "level": "2",
+        "bin": "5",
+        "binRow": "2"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-DE0040",
+    "name": "Thắng thoi",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ L DỆT",
+        "level": "2",
+        "bin": "6",
+        "binRow": "2"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-DE0564",
+    "name": "Đế cắm bo điện TERMINAL BLOCK TB1110 10-pol.",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0261",
+    "name": "Past thắng Z2C-05173 BRAKE SHOE",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0287",
+    "name": "Lò xo past thắng dệt RX6",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0340",
+    "name": "Lò xo cần bù sức căng chỉ ngang trên thoi Z4F-00549",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0175",
+    "name": "Lò xo thắng phụ phi 12 dệt",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0079",
+    "name": "Cốt bánh xe đôi dài máy dệt (Bạc 4RB-7083)",
+    "rack": "KỆ L DỆT",
     "level": "2",
     "bin": "10",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0080",
+    "name": "Cốt bánh xe đôi ngắn máy dệt",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0380",
+    "name": "Trục bánh xe lưng thoi máy dệt RX6 Z4B-13010",
+    "rack": "KỆ L DỆT",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2"
   }
 ]

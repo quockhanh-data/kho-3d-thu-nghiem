@@ -3,7 +3,7 @@
     "code": "09TBD0663",
     "name": "Cáp motor servo dán đáy, MOTOR CABLE FOR ACOPOS MULTI, 12m, with Plug AIRS-01186",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "1",
     "binRow": "2"
   },
@@ -11,7 +11,7 @@
     "code": "09TBD0664",
     "name": "Cáp motor servo kéo cắt thân, MOTOR CABLE ACOPOS MULTI, 15m, with Plug AIRS-01174",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "2",
     "binRow": "2"
   },
@@ -19,7 +19,7 @@
     "code": "09TBD0665",
     "name": "Cáp encoder motor servo, RESOLVER-CABLE 12m, with Plug AIRS-01185",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "3",
     "binRow": "2"
   },
@@ -27,7 +27,7 @@
     "code": "09TBD0666",
     "name": "Cáp motor servo 10m, with plug, MOTOR CABLE FOR ACOPOS MULTI AIRS-01172",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "4",
     "binRow": "2"
   },
@@ -35,7 +35,7 @@
     "code": "09TBD0667",
     "name": "Cáp encoder motor servo dao cắt thân, RESOLVER-CABLE 15m, with Plug AIRS-01090",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "5",
     "binRow": "2"
   },
@@ -43,7 +43,7 @@
     "code": "09TBD0668",
     "name": "Cáp encoder motor servo chân đáy bao, RESOLVER CABLE 10m, with Plug AIRS-01051",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "6",
     "binRow": "2"
   },
@@ -51,7 +51,7 @@
     "code": "09TBD0669",
     "name": "Cáp motor chỉnh biên, CABLE FOR ACTUATOR EMS 17/18/21/22, L=3m",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "7",
     "binRow": "2"
   },
@@ -59,7 +59,7 @@
     "code": "09TBD0670",
     "name": "Cáp motor servo dao cắt thân, MOTOR CABLE FOR ACOPOS MULTI AIRS-01166",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "8",
     "binRow": "2"
   },
@@ -67,7 +67,7 @@
     "code": "09TBD0671",
     "name": "Cáp motor servo chính, MOTOR CABLE FOR ACOPOS MULTI AIRS-01173",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "9",
     "binRow": "2"
   },
@@ -75,7 +75,7 @@
     "code": "09TBD0672",
     "name": "Dây cáp tín hiệu AEKD-01019 DATA CABLE 3 X 0,34 mm²",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "10",
     "binRow": "2"
   },
@@ -83,7 +83,7 @@
     "code": "09TBD0673",
     "name": "Cáp tín hiệu CAT 6a S/FTP 2m (POWERLINK CABLE) AEDV-01382",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "11",
     "binRow": "2"
   },
@@ -91,7 +91,7 @@
     "code": "09TBD0674",
     "name": "Cáp tín hiệu CAT 6a S/FTP 3m (POWERLINK CABLE) AEDV-01383",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "12",
     "binRow": "2"
   },
@@ -99,7 +99,7 @@
     "code": "09TBD0675",
     "name": "Cáp tín hiệu CAT 6a S/FTP 30m (POWERLINK CABLE) AEDV-01390",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "13",
     "binRow": "2"
   },
@@ -107,7 +107,7 @@
     "code": "09TBD0676",
     "name": "Cáp tín hiệu CAT 6a S/FTP 0,25m (POWERLINK CABLE) AEDV-01378",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "14",
     "binRow": "2"
   },
@@ -115,7 +115,7 @@
     "code": "09TBD0677",
     "name": "Cáp tín hiệu CAT 6a S/FTP 0,5m (POWERLINK CABLE) AEDV-01379",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "15",
     "binRow": "2"
   },
@@ -123,7 +123,7 @@
     "code": "09TBD0678",
     "name": "Cáp tín hiệu CAT 6a S/FTP 5m (POWERLINK CABLE) AEDV-01384",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "2"
   },
@@ -131,7 +131,7 @@
     "code": "09TBD0679",
     "name": "Cáp tín hiệu đầu nối M12 AENZ-01051 (COUPLING SOCKET ANGLE M12 x 1, 20,0m, 3-pole)",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "2"
   },
@@ -139,7 +139,7 @@
     "code": "09TBD0680",
     "name": "Cáp tín hiệu đầu nối M12 AENZ-01079 (COUPLING SOCKET STRAIGHT, SHIELD)",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "2"
   },
@@ -147,7 +147,7 @@
     "code": "09TBD0681",
     "name": "Cáp tín hiệu có đầu nối đất M12x1, 15m, AENZ-01107 (COUPLING SOCKET STRAIGHT, 4-pole)",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "2"
   },
@@ -155,7 +155,7 @@
     "code": "09TBD0683",
     "name": "Màn hình giàn thâu chỉ tạo sợi xưởng 3, stacoFIL 200 XE - ZME-01169A BUS-MASTER FOR STACOFIL TOUCH 80654-0579",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "20",
     "binRow": "2"
   },
@@ -163,7 +163,7 @@
     "code": "09TBD0684",
     "name": "Than máy cắt bàn 6 x 16 x 25",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "21",
     "binRow": "2"
   },
@@ -171,7 +171,7 @@
     "code": "09TBD0354",
     "name": "Rơle 14 chân dẹp trung gian 24V AC",
     "rack": "KỆ I THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "15",
     "binRow": "1"
   }

@@ -3,7 +3,7 @@
     "code": "09TBP-BL340",
     "name": "Long đền vênh phi 20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "1"
   },
@@ -11,7 +11,7 @@
     "code": "09TBP-BL342",
     "name": "Long đền que 24",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "2"
   },
@@ -19,7 +19,7 @@
     "code": "09TBP-BL344",
     "name": "Ống nối ty ren M10 (ren trong 2 đầu)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "3"
   },
@@ -27,7 +27,7 @@
     "code": "09TBP-BL345",
     "name": "Móc treo ty ren 10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "4"
   },
@@ -35,7 +35,7 @@
     "code": "09TBP-BL336",
     "name": "Long đền que 12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "1"
   },
@@ -43,7 +43,7 @@
     "code": "09TBP-BL337",
     "name": "Long đền que 14",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "2"
   },
@@ -51,7 +51,7 @@
     "code": "09TBP-BL338",
     "name": "Long đền que vênh 16",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "3"
   },
@@ -59,7 +59,7 @@
     "code": "09TBP-BL339",
     "name": "Long đền que 18",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "4"
   },
@@ -67,7 +67,7 @@
     "code": "09TBP-BL332",
     "name": "Long đền que 5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "1"
   },
@@ -75,7 +75,7 @@
     "code": "09TBP-BL333",
     "name": "Long đền vênh 6 ly",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "2"
   },
@@ -83,7 +83,7 @@
     "code": "09TBP-BL334",
     "name": "Long đền que 8 (vênh)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "3"
   },
@@ -91,7 +91,7 @@
     "code": "09TBP-BL335",
     "name": "Long đền que 10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "4"
   },
@@ -99,7 +99,7 @@
     "code": "09TBP-BL325",
     "name": "Long đền 24",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "1"
   },
@@ -107,7 +107,7 @@
     "code": "09TBP-BL326",
     "name": "Long đền 30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "2"
   },
@@ -115,7 +115,7 @@
     "code": "09TBP-BL330",
     "name": "Long đền vênh 3 ly",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "3"
   },
@@ -123,7 +123,7 @@
     "code": "09TBP-BL331",
     "name": "Long đền que 4",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "4"
   },
@@ -131,7 +131,7 @@
     "code": "09TBP-BL321",
     "name": "Long đền phi 16",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "1"
   },
@@ -139,7 +139,7 @@
     "code": "09TBP-BL322",
     "name": "Long đền 18",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "2"
   },
@@ -147,7 +147,7 @@
     "code": "09TBP-BL323",
     "name": "Long đền 20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "3"
   },
@@ -155,7 +155,7 @@
     "code": "09TBP-BL324",
     "name": "Long đền 22",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "4"
   },
@@ -163,7 +163,7 @@
     "code": "09TBP-BL317",
     "name": "Long đền 8 x 30 x 1.5mm",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "1"
   },
@@ -171,7 +171,7 @@
     "code": "09TBP-BL318",
     "name": "Long đền 10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "2"
   },
@@ -179,7 +179,7 @@
     "code": "09TBP-BL319",
     "name": "Long đền 12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "3"
   },
@@ -187,7 +187,7 @@
     "code": "09TBP-BL320",
     "name": "Long đền 14",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "4"
   },
@@ -195,7 +195,7 @@
     "code": "09TBP-BL313",
     "name": "Long đền 6",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "1"
   },
@@ -203,7 +203,7 @@
     "code": "09TBP-BL314",
     "name": "Long đền phi 6 x phi 11 x 1.5mm",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "2"
   },
@@ -211,7 +211,7 @@
     "code": "09TBP-BL315",
     "name": "Long đền phi 6 x phi 14 x 1mm",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "3"
   },
@@ -219,7 +219,7 @@
     "code": "09TBP-BL316",
     "name": "Long đền phi 8",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "4"
   },
@@ -227,7 +227,7 @@
     "code": "09TBP-BL308",
     "name": "Tán M24",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "1"
   },
@@ -235,7 +235,7 @@
     "code": "09TBP-BL310",
     "name": "Long đền 3",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "2"
   },
@@ -243,7 +243,7 @@
     "code": "09TBP-BL311",
     "name": "Long đền 4",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "3"
   },
@@ -251,7 +251,7 @@
     "code": "09TBP-BL312",
     "name": "Long đền 5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "4"
   },
@@ -259,7 +259,7 @@
     "code": "09TBP-BL304",
     "name": "Tán inox M18",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "1"
   },
@@ -267,7 +267,7 @@
     "code": "09TBP-BL305",
     "name": "Tán M20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "2"
   },
@@ -275,7 +275,7 @@
     "code": "09TBP-BL306",
     "name": "Tán inox M20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "3"
   },
@@ -283,7 +283,7 @@
     "code": "09TBP-BL307",
     "name": "Tán M22",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "4"
   },
@@ -291,7 +291,7 @@
     "code": "09TBP-BL300",
     "name": "Tán M14",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "1"
   },
@@ -299,7 +299,7 @@
     "code": "09TBP-BL301",
     "name": "Tán inox M14",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "2"
   },
@@ -307,7 +307,7 @@
     "code": "09TBP-BL302",
     "name": "Tán M16",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "3"
   },
@@ -315,7 +315,7 @@
     "code": "09TBP-BL303",
     "name": "Tán inox M16",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "4"
   },
@@ -323,7 +323,7 @@
     "code": "09TBP-BL296",
     "name": "Tán M10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "1"
   },
@@ -331,7 +331,7 @@
     "code": "09TBP-BL297",
     "name": "Tán ren mịn 10 ly (M10x1.0)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "2"
   },
@@ -339,7 +339,7 @@
     "code": "09TBP-BL298",
     "name": "Tán M12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "3"
   },
@@ -347,7 +347,7 @@
     "code": "09TBP-BL299",
     "name": "Tán M12 ren mịn",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "4"
   },
@@ -355,7 +355,7 @@
     "code": "09TBP-BL292",
     "name": "Tán M5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "1"
   },
@@ -363,7 +363,7 @@
     "code": "09TBP-BL293",
     "name": "Tán M6",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "2"
   },
@@ -371,7 +371,7 @@
     "code": "09TBP-BL294",
     "name": "Tán M8",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "3"
   },
@@ -379,7 +379,7 @@
     "code": "09TBP-BL295",
     "name": "Tán M8 (ANUK-04006-01001)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "4"
   },
@@ -387,7 +387,7 @@
     "code": "09TBP-BL286",
     "name": "Screwed cable gland M20*1.5 (127.871)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "1"
   },
@@ -395,7 +395,7 @@
     "code": "09TBP-BL287",
     "name": "Lục giác chìm / HEADLESS SCREW / ANSG-07015 / M20 x 100",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "2"
   },
@@ -403,7 +403,7 @@
     "code": "09TBP-BL290",
     "name": "Tán M3",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "3"
   },
@@ -411,7 +411,7 @@
     "code": "09TBP-BL291",
     "name": "Tán M4",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "4"
   },
@@ -419,7 +419,7 @@
     "code": "09TBP-BL282",
     "name": "Lục giác chìm M12*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "1"
   },
@@ -427,7 +427,7 @@
     "code": "09TBP-BL283",
     "name": "Lục giác chìm M12*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "2"
   },
@@ -435,7 +435,7 @@
     "code": "09TBP-BL284",
     "name": "Lục giác chìm M16*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "3"
   },
@@ -443,7 +443,7 @@
     "code": "09TBP-BL285",
     "name": "Lục giác chìm M16*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "4"
   },
@@ -451,7 +451,7 @@
     "code": "09TBP-BL278",
     "name": "Lục giác chìm (âm) M10*25",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "1"
   },
@@ -459,7 +459,7 @@
     "code": "09TBP-BL279",
     "name": "Lục giác chìm M12*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "2"
   },
@@ -467,7 +467,7 @@
     "code": "09TBP-BL280",
     "name": "Lục giác chìm M12*15",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "3"
   },
@@ -475,7 +475,7 @@
     "code": "09TBP-BL281",
     "name": "Lục giác chìm M12*5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "4"
   },
@@ -483,7 +483,7 @@
     "code": "09TBP-BL274",
     "name": "Lục giác chìm (âm) đuôi trụ M8*65",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "1"
   },
@@ -491,7 +491,7 @@
     "code": "09TBP-BL275",
     "name": "Lục giác chìm (âm) M10*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "2"
   },
@@ -499,7 +499,7 @@
     "code": "09TBP-BL276",
     "name": "Lục giác chìm (âm) M10*15",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "3"
   },
@@ -507,7 +507,7 @@
     "code": "09TBP-BL277",
     "name": "Lục giác chìm (âm) M10*20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "4"
   },
@@ -515,7 +515,7 @@
     "code": "09TBP-BL270",
     "name": "Lục giác chìm M8*5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "17",
     "binRow": "1"
   },
@@ -523,7 +523,7 @@
     "code": "09TBP-BL271",
     "name": "Lục giác chìm (âm) M8*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "17",
     "binRow": "3"
   },
@@ -531,7 +531,7 @@
     "code": "09TBP-BL273",
     "name": "Lục giác chìm (âm) M8*25",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "17",
     "binRow": "4"
   },
@@ -539,7 +539,7 @@
     "code": "09TBP-BL267",
     "name": "Lục giác chìm (âm) M6*25",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "18",
     "binRow": "1"
   },
@@ -547,7 +547,7 @@
     "code": "09TBP-BL268",
     "name": "Lục giác chìm (âm) M8*15",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "18",
     "binRow": "3"
   },
@@ -555,7 +555,7 @@
     "code": "09TBP-BL269",
     "name": "Lục giác chìm M8*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "18",
     "binRow": "4"
   },
@@ -563,7 +563,7 @@
     "code": "09TBP-BL263",
     "name": "Lục giác chìm (âm) M6*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "1"
   },
@@ -571,7 +571,7 @@
     "code": "09TBP-BL264",
     "name": "Lục giác chìm M6*5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "2"
   },
@@ -579,7 +579,7 @@
     "code": "09TBP-BL265",
     "name": "Lục giác chìm (âm) M6*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "3"
   },
@@ -587,7 +587,7 @@
     "code": "09TBP-BL266",
     "name": "Lục giác chìm (âm) M6*20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "4"
   },
@@ -595,7 +595,7 @@
     "code": "09TBP-BL167",
     "name": "Lục giác M12*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "1",
     "binRow": "1"
   },
@@ -603,7 +603,7 @@
     "code": "09TBP-BL168",
     "name": "Lục giác M12*70",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "1",
     "binRow": "2"
   },
@@ -611,7 +611,7 @@
     "code": "09TBP-BL169",
     "name": "Lục giác M12*100",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "1",
     "binRow": "3"
   },
@@ -619,7 +619,7 @@
     "code": "09TBP-BL170",
     "name": "Lục giác M12*120",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "1",
     "binRow": "4"
   },
@@ -627,7 +627,7 @@
     "code": "09TBP-BL171",
     "name": "Lục giác M12*130",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "2",
     "binRow": "1"
   },
@@ -635,7 +635,7 @@
     "code": "09TBP-BL172",
     "name": "Lục giác M12*180",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "2",
     "binRow": "2"
   },
@@ -643,7 +643,7 @@
     "code": "09TBP-BL182",
     "name": "Lục giác M14*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "2",
     "binRow": "3"
   },
@@ -651,7 +651,7 @@
     "code": "09TBP-BL183",
     "name": "Lục giác M14*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "2",
     "binRow": "4"
   },
@@ -659,7 +659,7 @@
     "code": "09TBP-BL184",
     "name": "Lục giác M14*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "3",
     "binRow": "1"
   },
@@ -667,7 +667,7 @@
     "code": "09TBP-BL185",
     "name": "Lục giác M14*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "3",
     "binRow": "2"
   },
@@ -675,7 +675,7 @@
     "code": "09TBP-BL186",
     "name": "Lục giác M14*80",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "3",
     "binRow": "3"
   },
@@ -683,7 +683,7 @@
     "code": "09TBP-BL187",
     "name": "Lục giác M14*100",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "3",
     "binRow": "4"
   },
@@ -691,7 +691,7 @@
     "code": "09TBP-BL189",
     "name": "Lục giác M16*35",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "4",
     "binRow": "1"
   },
@@ -699,7 +699,7 @@
     "code": "09TBP-BL190",
     "name": "Lục giác M16*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "4",
     "binRow": "2"
   },
@@ -707,7 +707,7 @@
     "code": "09TBP-BL191",
     "name": "Lục giác M16*45 chịu nhiệt",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "4",
     "binRow": "3"
   },
@@ -715,7 +715,7 @@
     "code": "09TBP-BL192",
     "name": "Lục giác M16*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "4",
     "binRow": "4"
   },
@@ -723,7 +723,7 @@
     "code": "09TBP-BL193",
     "name": "Lục giác M16*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "5",
     "binRow": "1"
   },
@@ -731,7 +731,7 @@
     "code": "09TBP-BL194",
     "name": "Lục giác M16*60 chịu nhiệt",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "5",
     "binRow": "2"
   },
@@ -739,7 +739,7 @@
     "code": "09TBP-BL195",
     "name": "Lục giác M16*65 ALLEN SCREW ANSI-02241",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "5",
     "binRow": "3"
   },
@@ -747,7 +747,7 @@
     "code": "09TBP-BL196",
     "name": "Lục giác M16*75 ANSI-02298",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "5",
     "binRow": "4"
   },
@@ -755,7 +755,7 @@
     "code": "09TBP-BL197",
     "name": "Lục giác M16*80 ANSI-02454",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "6",
     "binRow": "1"
   },
@@ -763,7 +763,7 @@
     "code": "09TBP-BL198",
     "name": "Lục giác M16*120 Z4T-00997A",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "6",
     "binRow": "2"
   },
@@ -771,7 +771,7 @@
     "code": "09TBP-BL201",
     "name": "Lục giác M20*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "6",
     "binRow": "3"
   },
@@ -779,7 +779,7 @@
     "code": "09TBP-BL202",
     "name": "Lục giác M20*220",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "6",
     "binRow": "4"
   },
@@ -787,7 +787,7 @@
     "code": "09TBP-BL203",
     "name": "Lục giác M20*100",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "7",
     "binRow": "1"
   },
@@ -795,7 +795,7 @@
     "code": "09TBP-BL210",
     "name": "Lục giác đầu côn inox M4*6 + tán",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "7",
     "binRow": "2"
   },
@@ -803,7 +803,7 @@
     "code": "09TBP-BL211",
     "name": "Lục giác inox M4*20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "7",
     "binRow": "3"
   },
@@ -811,7 +811,7 @@
     "code": "09TBP-BL212",
     "name": "Lục giác inox M5*20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "7",
     "binRow": "4"
   },
@@ -819,7 +819,7 @@
     "code": "09TBP-BL213",
     "name": "Lục giác inox M5*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "8",
     "binRow": "1"
   },
@@ -827,7 +827,7 @@
     "code": "09TBP-BL214",
     "name": "Lục giác inox M5*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "8",
     "binRow": "2"
   },
@@ -835,7 +835,7 @@
     "code": "09TBP-BL215",
     "name": "Lục giác inox M5*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "8",
     "binRow": "3"
   },
@@ -843,7 +843,7 @@
     "code": "09TBP-BL216",
     "name": "Lục giác inox M6*20",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "8",
     "binRow": "4"
   },
@@ -851,7 +851,7 @@
     "code": "09TBP-BL216.1",
     "name": "Lục giác inox M6*25",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "9",
     "binRow": "1"
   },
@@ -859,7 +859,7 @@
     "code": "09TBP-BL217",
     "name": "Lục giác inox M6*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "9",
     "binRow": "2"
   },
@@ -867,7 +867,7 @@
     "code": "09TBP-BL218",
     "name": "Lục giác inox M6*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "9",
     "binRow": "3"
   },
@@ -875,7 +875,7 @@
     "code": "09TBP-BL219",
     "name": "Lục giác inox M6*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "9",
     "binRow": "4"
   },
@@ -883,7 +883,7 @@
     "code": "09TBP-BL220",
     "name": "Lục giác inox M6*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "10",
     "binRow": "1"
   },
@@ -891,7 +891,7 @@
     "code": "09TBP-BL221",
     "name": "Bulong inox M8*25",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "10",
     "binRow": "2"
   },
@@ -899,7 +899,7 @@
     "code": "09TBP-BL222",
     "name": "Bulong inox M8*35",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "10",
     "binRow": "3"
   },
@@ -907,7 +907,7 @@
     "code": "09TBP-BL223",
     "name": "Bulong inox M8*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "10",
     "binRow": "4"
   },
@@ -915,7 +915,7 @@
     "code": "09TBP-BL224",
     "name": "Bulong inox M8*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "11",
     "binRow": "1"
   },
@@ -923,7 +923,7 @@
     "code": "09TBP-BL225",
     "name": "Lục giác inox M8*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "11",
     "binRow": "2"
   },
@@ -931,7 +931,7 @@
     "code": "09TBP-BL225.1",
     "name": "Lục giác inox M8*15",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "11",
     "binRow": "3"
   },
@@ -939,7 +939,7 @@
     "code": "09TBP-BL226",
     "name": "Lục giác inox M8*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "11",
     "binRow": "4"
   },
@@ -947,7 +947,7 @@
     "code": "09TBP-BL227",
     "name": "Lục giác inox M8*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "12",
     "binRow": "1"
   },
@@ -955,7 +955,7 @@
     "code": "09TBP-BL228",
     "name": "Lục giác inox M8*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "12",
     "binRow": "2"
   },
@@ -963,7 +963,7 @@
     "code": "09TBP-BL229",
     "name": "Lục giác inox M10*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "12",
     "binRow": "3"
   },
@@ -971,7 +971,7 @@
     "code": "09TBP-BL230",
     "name": "Lục giác inox M10*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "12",
     "binRow": "4"
   },
@@ -979,7 +979,7 @@
     "code": "09TBP-BL231",
     "name": "Lục giác inox M10*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "13",
     "binRow": "1"
   },
@@ -987,7 +987,7 @@
     "code": "09TBP-BL232",
     "name": "Lục giác inox M10*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "13",
     "binRow": "2"
   },
@@ -995,7 +995,7 @@
     "code": "09TBP-BL233",
     "name": "Lục giác inox M10*80",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "13",
     "binRow": "3"
   },
@@ -1003,7 +1003,7 @@
     "code": "09TBP-BL234",
     "name": "Bulong inox M10*40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "13",
     "binRow": "4"
   },
@@ -1011,7 +1011,7 @@
     "code": "09TBP-BL235",
     "name": "Bulong inox M10*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "14",
     "binRow": "1"
   },
@@ -1019,7 +1019,7 @@
     "code": "09TBP-BL236",
     "name": "Bulong inox M10*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "14",
     "binRow": "2"
   },
@@ -1027,7 +1027,7 @@
     "code": "09TBP-BL237",
     "name": "Bulong inox M10*80",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "14",
     "binRow": "3"
   },
@@ -1035,7 +1035,7 @@
     "code": "09TBP-BL239",
     "name": "Bu long inox M12*25",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "14",
     "binRow": "4"
   },
@@ -1043,7 +1043,7 @@
     "code": "09TBP-BL240",
     "name": "Bu long inox M12*35",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "15",
     "binRow": "1"
   },
@@ -1051,7 +1051,7 @@
     "code": "09TBP-BL241",
     "name": "Bulong inox M12*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "15",
     "binRow": "2"
   },
@@ -1059,7 +1059,7 @@
     "code": "09TBP-BL242",
     "name": "Bulong inox M12*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "15",
     "binRow": "3"
   },
@@ -1067,7 +1067,7 @@
     "code": "09TBP-BL243",
     "name": "Bulong inox M12*100",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "15",
     "binRow": "4"
   },
@@ -1075,7 +1075,7 @@
     "code": "09TBP-BL245",
     "name": "Bulong inox M14*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "16",
     "binRow": "1"
   },
@@ -1083,7 +1083,7 @@
     "code": "09TBP-BL246",
     "name": "Bulong inox M14*60",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "16",
     "binRow": "2"
   },
@@ -1091,7 +1091,7 @@
     "code": "09TBP-BL247",
     "name": "Bulong inox M14*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "16",
     "binRow": "3"
   },
@@ -1099,7 +1099,7 @@
     "code": "09TBP-BL248",
     "name": "Bulong inox M14*120",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "16",
     "binRow": "4"
   },
@@ -1107,7 +1107,7 @@
     "code": "09TBP-BL249",
     "name": "Bulong inox M16*50",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "17",
     "binRow": "1"
   },
@@ -1115,7 +1115,7 @@
     "code": "09TBP-BL250",
     "name": "Bulong inox M16*70",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "17",
     "binRow": "2"
   },
@@ -1123,7 +1123,7 @@
     "code": "09TBP-BL251",
     "name": "Bulong inox M16*100",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "17",
     "binRow": "3"
   },
@@ -1131,7 +1131,7 @@
     "code": "09TBP-BL253",
     "name": "Bulong inox M20*50mm",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "17",
     "binRow": "4"
   },
@@ -1139,7 +1139,7 @@
     "code": "09TBP-BL255",
     "name": "Lục giác chìm M4*3",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "18",
     "binRow": "1"
   },
@@ -1147,7 +1147,7 @@
     "code": "09TBP-BL256",
     "name": "Lục giác chìm M4*5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "18",
     "binRow": "2"
   },
@@ -1155,7 +1155,7 @@
     "code": "09TBP-BL257",
     "name": "Lục giác chìm M4*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "18",
     "binRow": "3"
   },
@@ -1163,7 +1163,7 @@
     "code": "09TBP-BL258",
     "name": "Lục giác chìm M5*7",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "18",
     "binRow": "4"
   },
@@ -1171,7 +1171,7 @@
     "code": "09TBP-BL259",
     "name": "Lục giác chìm M5*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "1",
+    "level": "0",
     "bin": "19",
     "binRow": "1"
   },
@@ -1179,7 +1179,7 @@
     "code": "09P113",
     "name": "Phốt 68*83*10 chịu nhiệt máy nén khí kobleco",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "1",
     "binRow": "1"
   },
@@ -1187,7 +1187,7 @@
     "code": "09P112",
     "name": "Phốt 65*100*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "2",
     "binRow": "1"
   },
@@ -1195,7 +1195,7 @@
     "code": "09P111",
     "name": "Phốt 65*100*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "3",
     "binRow": "1"
   },
@@ -1203,7 +1203,7 @@
     "code": "09P110",
     "name": "Phốt 65*90*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "4",
     "binRow": "1"
   },
@@ -1211,7 +1211,7 @@
     "code": "09P109",
     "name": "Phốt 65*90*10 chịu nhiệt",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "5",
     "binRow": "1"
   },
@@ -1219,7 +1219,7 @@
     "code": "09P116.1",
     "name": "Phốt 70*110*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "6",
     "binRow": "1"
   },
@@ -1227,7 +1227,7 @@
     "code": "09P108",
     "name": "Phốt 65*85*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "7",
     "binRow": "1"
   },
@@ -1235,7 +1235,7 @@
     "code": "09P107",
     "name": "Phốt 60*100*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "8",
     "binRow": "1"
   },
@@ -1243,7 +1243,7 @@
     "code": "09P106",
     "name": "Phốt 60*85*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "9",
     "binRow": "1"
   },
@@ -1251,7 +1251,7 @@
     "code": "09P105",
     "name": "Phốt 60*82*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "10",
     "binRow": "1"
   },
@@ -1259,7 +1259,7 @@
     "code": "09P104",
     "name": "Phốt 60*80*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "11",
     "binRow": "1"
   },
@@ -1267,7 +1267,7 @@
     "code": "09P103",
     "name": "Phốt 55*90*8",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "12",
     "binRow": "1"
   },
@@ -1275,7 +1275,7 @@
     "code": "09P102",
     "name": "Phốt 55*80*8",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "13",
     "binRow": "1"
   },
@@ -1283,7 +1283,7 @@
     "code": "09P101",
     "name": "Phốt 55*78*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "14",
     "binRow": "1"
   },
@@ -1291,7 +1291,7 @@
     "code": "09P100",
     "name": "Phốt 55*78*8 (chịu nhiệt)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "15",
     "binRow": "1"
   },
@@ -1299,7 +1299,7 @@
     "code": "09P099",
     "name": "Phốt 55*75*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "1"
   },
@@ -1307,7 +1307,7 @@
     "code": "09P098",
     "name": "Phốt 55*72*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "1"
   },
@@ -1315,7 +1315,7 @@
     "code": "09P097",
     "name": "Phốt 55*72*9",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "1"
   },
@@ -1323,7 +1323,7 @@
     "code": "09P096",
     "name": "Phốt 55*65*6",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "1"
   },
@@ -1331,7 +1331,7 @@
     "code": "09P094",
     "name": "Phốt 52*75*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "21",
     "binRow": "1"
   },
@@ -1339,7 +1339,7 @@
     "code": "09P093",
     "name": "Phốt 52*63*7",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "22",
     "binRow": "1"
   },
@@ -1347,7 +1347,7 @@
     "code": "09P092",
     "name": "Phốt 50*80*8 (phốt chịu nhiệt)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "23",
     "binRow": "1"
   },
@@ -1355,7 +1355,7 @@
     "code": "09P090",
     "name": "Phốt 50*72*8",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "25",
     "binRow": "1"
   },
@@ -1363,7 +1363,7 @@
     "code": "09P089",
     "name": "phốt 50*68*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "26",
     "binRow": "1"
   },
@@ -1371,7 +1371,7 @@
     "code": "09P088",
     "name": "Phốt 50*68*8 (phốt chịu nhiệt)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "27",
     "binRow": "1"
   },
@@ -1379,7 +1379,7 @@
     "code": "09P122.1",
     "name": "Phốt 85*110*12/10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "28",
     "binRow": "1"
   },
@@ -1387,7 +1387,7 @@
     "code": "09P123",
     "name": "Phốt 90*115*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "29",
     "binRow": "1"
   },
@@ -1395,7 +1395,7 @@
     "code": "09P124",
     "name": "Phốt 90*120*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "30",
     "binRow": "1"
   },
@@ -1403,7 +1403,7 @@
     "code": "09P173",
     "name": "Phốt thủy lực 30*38*6.5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "2",
     "binRow": "2"
   },
@@ -1411,7 +1411,7 @@
     "code": "09P174",
     "name": "Phốt thủy lực 30*40*6",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "3",
     "binRow": "2"
   },
@@ -1419,7 +1419,7 @@
     "code": "09P175",
     "name": "Phốt thủy lực 22*33.3*3.5 máy in FOR DAH",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "4",
     "binRow": "2"
   },
@@ -1427,7 +1427,7 @@
     "code": "09P180",
     "name": "Phốt mặt chà 560A-32 Ø54 motor bơm nước 10 HP",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "8",
     "binRow": "2"
   },
@@ -1435,7 +1435,7 @@
     "code": "09P181",
     "name": "Phốt mặt chà motor bơm nước cốt 20*phi ngoài 35",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "9",
     "binRow": "2"
   },
@@ -1443,7 +1443,7 @@
     "code": "09P182",
     "name": "Phốt mặt chà lò 20*30",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "10",
     "binRow": "2"
   },
@@ -1451,7 +1451,7 @@
     "code": "09P183",
     "name": "Phốt mặt chà lò xo CM560-32 Ø48 chà bơm 15HP",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "11",
     "binRow": "2"
   },
@@ -1459,7 +1459,7 @@
     "code": "09P184",
     "name": "Phốt mặt chà lò xo phi 25x phi 40",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "12",
     "binRow": "2"
   },
@@ -1467,7 +1467,7 @@
     "code": "09P185",
     "name": "Phốt mặt chà motor bơm dầu nóng cụm godet MECHANICAL SEAL M32N24/32R-AQ1V AZHM-01318",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "13",
     "binRow": "2"
   },
@@ -1475,7 +1475,7 @@
     "code": "09P186",
     "name": "Phốt mặt chà dầu nóng cụm godet ADFI-01793",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "14",
     "binRow": "2"
   },
@@ -1483,7 +1483,7 @@
     "code": "09P188",
     "name": "Phốt lò xo mặt chà 12 x 25 (bơm nước)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "2"
   },
@@ -1491,7 +1491,7 @@
     "code": "09P189",
     "name": "Phốt lò xo mặt chà 18 x 31 ( phốt cơ khí mechanical seal HV2002-18/31)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "2"
   },
@@ -1499,7 +1499,7 @@
     "code": "09P190",
     "name": "Phốt 70*95*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "2"
   },
@@ -1507,7 +1507,7 @@
     "code": "09P191",
     "name": "Phốt ben 32*42*11.2",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "2"
   },
@@ -1515,7 +1515,7 @@
     "code": "09P133",
     "name": "Phốt 120*140*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "20",
     "binRow": "2"
   },
@@ -1523,7 +1523,7 @@
     "code": "09P136",
     "name": "Phốt 160*200*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "21",
     "binRow": "2"
   },
@@ -1531,7 +1531,7 @@
     "code": "09P137",
     "name": "Phốt gỗ 39*44*10.5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "22",
     "binRow": "2"
   },
@@ -1539,7 +1539,7 @@
     "code": "09P142",
     "name": "Phốt ben 16*20*3.5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "27",
     "binRow": "2"
   },
@@ -1547,7 +1547,7 @@
     "code": "09P142.1",
     "name": "Phốt ben 16*26*11",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "28",
     "binRow": "2"
   },
@@ -1555,7 +1555,7 @@
     "code": "09P167",
     "name": "Phốt ben thủy lực 40*50*6 (chịu nhiệt)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "3"
   },
@@ -1563,7 +1563,7 @@
     "code": "09P166",
     "name": "Phốt ben hơi (chắn bụi) 20*30*10.7",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "3"
   },
@@ -1571,7 +1571,7 @@
     "code": "09P165",
     "name": "Phốt ben 16*24*6 (phốt ben chắn nhớt)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "3"
   },
@@ -1579,7 +1579,7 @@
     "code": "09P153",
     "name": "Phốt ben 40*50*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "22",
     "binRow": "3"
   },
@@ -1587,7 +1587,7 @@
     "code": "09P152",
     "name": "Phốt ben 35*45*7",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "23",
     "binRow": "3"
   },
@@ -1595,7 +1595,7 @@
     "code": "09P151",
     "name": "Phốt ben 32*42*7",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "24",
     "binRow": "3"
   },
@@ -1603,7 +1603,7 @@
     "code": "09P150",
     "name": "Phốt ben 35*43*  5/6.5 (phốt chắn nhớt)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "25",
     "binRow": "3"
   },
@@ -1611,7 +1611,7 @@
     "code": "09P149",
     "name": "Phốt ben 30*38*5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "26",
     "binRow": "3"
   },
@@ -1619,7 +1619,7 @@
     "code": "09P148",
     "name": "Phốt ben 25*35*6",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "27",
     "binRow": "3"
   },
@@ -1627,7 +1627,7 @@
     "code": "09P147",
     "name": "Phốt ben 25*33*5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "28",
     "binRow": "3"
   },
@@ -1635,7 +1635,7 @@
     "code": "09P146",
     "name": "Phốt ben 25*32*6",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "29",
     "binRow": "3"
   },
@@ -1643,7 +1643,7 @@
     "code": "09P145",
     "name": "Phốt ben 20*28*4.5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "30",
     "binRow": "3"
   },
@@ -1651,7 +1651,7 @@
     "code": "09P095",
     "name": "Phốt 53*60*7",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "20",
     "binRow": "1"
   },
@@ -1659,7 +1659,7 @@
     "code": "09P091",
     "name": "Phốt 50*72*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "24",
     "binRow": "1"
   },
@@ -1667,7 +1667,7 @@
     "code": "09P138",
     "name": "Phốt PG-63 (50*63*7)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "23",
     "binRow": "2"
   },
@@ -1675,7 +1675,7 @@
     "code": "09P139",
     "name": "Phốt ben vuông máy may",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "24",
     "binRow": "2"
   },
@@ -1683,7 +1683,7 @@
     "code": "09P141",
     "name": "Phốt ben 15*19*4.5",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "26",
     "binRow": "2"
   },
@@ -1691,7 +1691,7 @@
     "code": "09P143",
     "name": "Phốt ben 19*41*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "29",
     "binRow": "2"
   },
@@ -1699,7 +1699,7 @@
     "code": "09P156",
     "name": "Phốt ben 47*62*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "3"
   },
@@ -1707,7 +1707,7 @@
     "code": "09P155",
     "name": "Phốt ben 40*51*8",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "20",
     "binRow": "3"
   },
@@ -1715,7 +1715,7 @@
     "code": "09P154",
     "name": "Phốt ben 40*50*14 (khí nén)",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "3",
+    "level": "2",
     "bin": "21",
     "binRow": "3"
   }

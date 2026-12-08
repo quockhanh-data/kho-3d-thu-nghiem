@@ -18,7 +18,7 @@ export function taoHopKeK({THREE,group,mat,drawerWhite,drawerLabel,binMat}){
       part(unitBox,boxColor,x,y-.045,-.354,widthHalf,.012,.012);
       part(unitBox,drawerLabel,x,y+.030,-.357,widthHalf*.55,.020,.012);
       if(row<3)part(handleGeo,boxColor,x,y-.010,-.369,1,1,1,Math.PI);
-      const hit=new THREE.Mesh(hitGeo,k4HitMat);hit.position.set(x,y,0);hit.userData.location={level,column:column+1,row:4-row};group.add(hit);
+      const hit=new THREE.Mesh(hitGeo,k4HitMat);hit.position.set(x,y,0);hit.userData.location={level:level-1,column:column+1,row:4-row};group.add(hit);
     }
   }
   // K1: bốn khay phía trong và sáu khay từ cột giữa ra cửa.
@@ -30,7 +30,7 @@ export function taoHopKeK({THREE,group,mat,drawerWhite,drawerLabel,binMat}){
     for(const side of [-1,1])part(unitBox,lowerBin,x+side*(width/2-.018),lowerY+.18,mid,.035,.34,depth);
     part(unitBox,lowerBin,x,lowerY+.065,front,width,.13,.035);
     part(unitBox,lowerLabel,x,lowerY+.075,front-.022,width*.86,.06,.012);
-    const hit=new THREE.Mesh(column<4?lowerHitGeo:new THREE.BoxGeometry(width,.36,.80),k4HitMat);hit.position.set(x,lowerY+.18,mid);hit.userData.location={level:1,column:column+1,row:1};group.add(hit);
+    const hit=new THREE.Mesh(column<4?lowerHitGeo:new THREE.BoxGeometry(width,.36,.80),k4HitMat);hit.position.set(x,lowerY+.18,mid);hit.userData.location={level:0,column:column+1,row:1};group.add(hit);
   }
   const kBinHitGeo=new THREE.BoxGeometry((7.24-.14)/16-.025,.18,.80),kBinHitMat=new THREE.MeshStandardMaterial({color:'#ffffff',transparent:true,opacity:0,depthWrite:false});
   const binColumns=16,binGap=.14,binPitch=(7.24-binGap)/binColumns,binWidth=binPitch-.025,front=-.48,back=.32,mid=(front+back)/2,depth=back-front,deckY=.28+4*.57;
@@ -41,7 +41,7 @@ export function taoHopKeK({THREE,group,mat,drawerWhite,drawerLabel,binMat}){
     for(const side of [-1,1])part(unitBox,binMat,x+side*(binWidth/2-.012),base+.09,mid,.025,.18,depth);
     part(unitBox,binMat,x,base+.035,front,binWidth,.055,.035);
     part(unitBox,drawerLabel,x,base+.052,front-.022,binWidth*.76,.023,.012);
-    const hit=new THREE.Mesh(kBinHitGeo,kBinHitMat);hit.position.set(x,base+.09,mid);hit.userData.location={level:5,column:column+1,row:row===1?'trên':'dưới'};group.add(hit);
+    const hit=new THREE.Mesh(kBinHitGeo,kBinHitMat);hit.position.set(x,base+.09,mid);hit.userData.location={level:4,column:column+1,row:row===1?'trên':'dưới'};group.add(hit);
   }
   for(const [geometry,materials] of batches)for(const [material,matrices] of materials){const mesh=new THREE.InstancedMesh(geometry,material,matrices.length);matrices.forEach((matrix,index)=>mesh.setMatrixAt(index,matrix));mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();group.add(mesh)}
 }

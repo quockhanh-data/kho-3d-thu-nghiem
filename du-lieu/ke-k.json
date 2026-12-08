@@ -3,7 +3,7 @@
     "code": "09TBD0646",
     "name": "Đầu lắp cảm biến 2 (Z4I-12569B)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "8",
     "binRow": "trên"
   },
@@ -11,7 +11,7 @@
     "code": "09TBD0645",
     "name": "Cảm biến chỉnh biên dao cắt, NON-RETURNABLE LIGHT BARRIER infrared 50m, 4-20mA/PNP AELE-01008",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "7",
     "binRow": "trên"
   },
@@ -19,7 +19,7 @@
     "code": "09TBD0644",
     "name": "Cáp tín hiệu cảm biến pít tông (AENZ-01089) M8 x 1 3-pol. l= 10,0m model: 7000-08201-2101000",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "6",
     "binRow": "trên"
   },
@@ -27,7 +27,7 @@
     "code": "09TBD0643",
     "name": "Dây tín hiệu sensor M8, COUPLING SOCKET ANGLE M8 x 1, 10m, 3-pole, yellow / AEEZ-01003",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "5",
     "binRow": "trên"
   },
@@ -35,7 +35,7 @@
     "code": "09TBD0642",
     "name": "Dây tín hiệu sensor M8 x 3 pole, AENZ-01018, COUPLING SOCKET STRAIGHT, 5m",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "4",
     "binRow": "trên"
   },
@@ -43,7 +43,7 @@
     "code": "09TBD0641",
     "name": "Dây tín hiệu sensor, COUPLING SOCKET STRAIGHT M8 x 1, 3-pole, 5m, AENZ-01018 (ENZ-1018)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "3",
     "binRow": "trên"
   },
@@ -51,7 +51,7 @@
     "code": "09TBD0640",
     "name": "Bộ sensor dao cắt biên VYC-00409G, EDGE-SENSOR WITH ONE-WAY-LIGHT BARRIER",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "2",
     "binRow": "trên"
   },
@@ -59,7 +59,7 @@
     "code": "09TBD0639",
     "name": "Sensor chỉnh biên ULTRASONIC EDGE SENSOR, base width 30mm / AENU-01013",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "1",
     "binRow": "trên"
   },
@@ -67,7 +67,7 @@
     "code": "09TBD0638",
     "name": "Đầu dò áp suất + nhiệt độ, MELT PRESSURE SENSOR + TEMP 0-500 bar, 4-20mA (AIRD-01081)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "8",
     "binRow": "dưới"
   },
@@ -75,7 +75,7 @@
     "code": "09TBD0637",
     "name": "Đầu dò áp suất, MELT PRESSURE SENSOR 0-500 bar, 4-20mA (AIRD-01080)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "7",
     "binRow": "dưới"
   },
@@ -83,7 +83,7 @@
     "code": "09TBD0636",
     "name": "Dây tín hiệu đầu dò áp suất AEKD-01015, DATA LINE AND SHIELD 4 x 0,5 mm² x 5m",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "6",
     "binRow": "dưới"
   },
@@ -91,7 +91,7 @@
     "code": "09TBD0635",
     "name": "Cảm biến áp suất, nhiệt độ 0-500 bar, 0-10 V (MELT PRESSURE SENSOR + TEMP.) / AIRD-01047",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "5",
     "binRow": "dưới"
   },
@@ -99,7 +99,7 @@
     "code": "09TBD0634",
     "name": "Cảm biến áp suất (MELT PRESSURE SENSOR 0-500 bar 0-10 V) / AIRD-01049",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "4",
     "binRow": "dưới"
   },
@@ -107,7 +107,7 @@
     "code": "09TBD0633",
     "name": "Dây tín hiệu đầu dò áp suất M16 x 0,75, 8-pol., 15m, AENZ-01129 COUPLING SOCKET STRAIGHT SHIELD",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "3",
     "binRow": "dưới"
   },
@@ -115,7 +115,7 @@
     "code": "09TBD0632",
     "name": "Đầu dò áp suất + nhiệt, MELT PRESSURE SENSOR + TEMP. 0-500 bar, 4-20mA M12 CAN-Open AIRD-01061",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "2",
     "binRow": "dưới"
   },
@@ -123,7 +123,7 @@
     "code": "09TBD0631",
     "name": "Đầu dò áp suất AIRD-01060, MELT PRESSURE SENSOR 0-500 bar CAN-Open, 4-20mA M12",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "1",
     "binRow": "dưới"
   },
@@ -131,7 +131,7 @@
     "code": "09TBD0655",
     "name": "Dây tín hiệu M8 x 1 3-pole l= 5,0m / COUPLING SOCKET ANGLE M8 x 1 3-pole l= 5,0m AENZ-01028 (ENZ-1028)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "9",
     "binRow": "trên"
   },
@@ -139,7 +139,7 @@
     "code": "09TBD0656",
     "name": "Dây tín hiệu  M12 x 1 4-pole l= 2,0m / COUPLING SOCKET ANGLE M12 x 1 4-pole l= 2,0m AENZ-01020 (ENZ-1020)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "10",
     "binRow": "trên"
   },
@@ -147,7 +147,7 @@
     "code": "09TBD0657",
     "name": "Dây tín hiệu solenoid 2POL+1 FORM A/24 V AC/DC, l = 5m/COUPLING SOCKET WITH APVZ-01340",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "11",
     "binRow": "trên"
   },
@@ -155,7 +155,7 @@
     "code": "09TBD0658",
     "name": "Dây tín hiệu solenoid 2POL+1 FORM A/24 V AC/DC, l = 10m APVZ-01340",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "12",
     "binRow": "trên"
   },
@@ -163,7 +163,7 @@
     "code": "09TBD0659",
     "name": "Dây tín hiệu OUPLING SOCKET STRAIGHT M8 x 1 l=5,0m 4-pole yellow - AEEZ-01013",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "13",
     "binRow": "trên"
   },
@@ -171,7 +171,7 @@
     "code": "09TBD0660",
     "name": "Dây tín hiệu nối sensor M12*1 (AENZ-01019 - ENZ-1019)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "14",
     "binRow": "trên"
   },
@@ -179,7 +179,7 @@
     "code": "09TBD0661",
     "name": "Dây tín hiệu M12 x 1 4-pol. l=10.0m",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "15",
     "binRow": "trên"
   },
@@ -187,7 +187,7 @@
     "code": "09TBD0647",
     "name": "Bộ xylanh dao cắt tráng (Xy Lanh MY1B40-1600Z, Cảm Biến D-M9BL,Gá Gắn BMY3-016)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "9",
     "binRow": "dưới"
   },
@@ -195,7 +195,7 @@
     "code": "09TBD0648",
     "name": "Dây tín hiệu cảm biến cánh cửa AEEZ-01002 M8 x 1 l=10,0m 4-pole yellow",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "10",
     "binRow": "dưới"
   },
@@ -203,7 +203,7 @@
     "code": "09TBD0649",
     "name": "Dây tín hiệu sensor  AENZ-01034 M8 x 1 l=10,0m 3-pole",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "11",
     "binRow": "dưới"
   },
@@ -211,7 +211,7 @@
     "code": "09TBD0650",
     "name": "Dây tín hiệu sensor  AENZ-01035 M12 x 1 l=10,0m 4-pole",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "12",
     "binRow": "dưới"
   },
@@ -219,7 +219,7 @@
     "code": "09TBD0651",
     "name": "Dây tín hiệu sensor  AENZ-01044; AENZ-01031, M8 x 1 l=10,0m 4-pole",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "13",
     "binRow": "dưới"
   },
@@ -227,7 +227,7 @@
     "code": "09TBD0652",
     "name": "Dây tín hiệu sensor  AENZ-01045 M12 x 1 l=10,0m 5-pole",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "14",
     "binRow": "dưới"
   },
@@ -235,7 +235,7 @@
     "code": "09TBD0653",
     "name": "Dây tín hiệu M12 x 1 4-pole l= 5,0m / COUPLING SOCKET STRAIGHT SHIELD AENZ-01009 (ENZ-1009)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "15",
     "binRow": "dưới"
   },
@@ -243,7 +243,7 @@
     "code": "09TBD0654",
     "name": "Dây tín hiệu COUPLING SOCKET STRAIGHT SHIELD M12 x 1 l= 5,0m 5-pole AENZ-01038",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "5",
+    "level": "4",
     "bin": "16",
     "binRow": "dưới"
   },
@@ -251,7 +251,7 @@
     "code": "09TBD0586",
     "name": "Sensor cảm biến từ thân xy lanh  BMF00C4 BMF 235K-PS-C-2A-SA2-S49-00,3",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "1",
     "binRow": "1"
   },
@@ -259,7 +259,7 @@
     "code": "09TBD0587",
     "name": "Sensor ben Festo (Cảm biến từ pít tông  DS1-EP-020)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "1",
     "binRow": "2"
   },
@@ -267,7 +267,7 @@
     "code": "09TBD0588",
     "name": "Cảm biến góc quay PM1360p-F130.1E8-V15. AEPW-01020 WINKELMESSSYSTEM induk tiv, analog I/U, 360 par",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "1",
     "binRow": "3"
   },
@@ -275,7 +275,7 @@
     "code": "09TBD0589",
     "name": "Cảm biến xylanh (pít tông) D-Z73 SMC REED SWITCH máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "1",
     "binRow": "4"
   },
@@ -283,7 +283,7 @@
     "code": "09TBD0590",
     "name": "Cảm biến RCB-2M REED SWITCH máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "2",
     "binRow": "1"
   },
@@ -291,7 +291,7 @@
     "code": "09TBD0591",
     "name": "Cảm biến RCA-2M (HV3) REED SWITCH máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "2",
     "binRow": "2"
   },
@@ -299,7 +299,7 @@
     "code": "09TBD0592",
     "name": "Cảm biến RCE1-2M REED SWITCH máy FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "2",
     "binRow": "3"
   },
@@ -307,7 +307,7 @@
     "code": "09TBD0593",
     "name": "Đầu dò nhiệt (cảm biến nhiệt lạnh) Carel IR33W7HR20 - Chiller xưởng 4",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "2",
     "binRow": "4"
   },
@@ -315,7 +315,7 @@
     "code": "09TBD0594",
     "name": "Đầu dò áp suất G1/4 - 250 - 250 mbar - APUW-01020",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "3",
     "binRow": "1"
   },
@@ -323,7 +323,7 @@
     "code": "09TBD0595",
     "name": "Đầu dò nhiệt nước AIRZ-01082  PLUG-IN THERMO ELEMENT \"K\" NiCr-Ni d6 x 175mm l=10",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "3",
     "binRow": "2"
   },
@@ -331,7 +331,7 @@
     "code": "09TBD0596",
     "name": "Đầu dò nhiệt (tổ ong) AIRZ-01083 MANTLE THERMOCOUPLE \"K\" NiCr-Ni d1,5 x 150",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "3",
     "binRow": "3"
   },
@@ -339,7 +339,7 @@
     "code": "09TBD0597",
     "name": "Đế gắn đầu dò nhiệt khí nóng Z3W-10492A SENSOR HOLDER",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "3",
     "binRow": "4"
   },
@@ -347,7 +347,7 @@
     "code": "09TBD0598",
     "name": "Đầu dò áp suất PT124G-121-M22-152/460 (0-30MPa, 2mV/V, 10VDC)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "4",
     "binRow": "1"
   },
@@ -355,7 +355,7 @@
     "code": "09TBD0599",
     "name": "Đầu dò nhiệt phi 4 (loại gài)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "4",
     "binRow": "2"
   },
@@ -363,7 +363,7 @@
     "code": "09TBD0600",
     "name": "Đầu dò nhiệt 3M",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "4",
     "binRow": "3"
   },
@@ -371,7 +371,7 @@
     "code": "09TBD0601",
     "name": "Đầu dò nhiệt phi 4 (loại ren vặn)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "4",
     "binRow": "4"
   },
@@ -379,7 +379,7 @@
     "code": "09TBD0602",
     "name": "Đầu dò nhiệt AIRZ-01084 (lò ủ) PLUG-IN THERMOCOUPLE  \"L\" Fe-CuNi d6 x 220",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "5",
     "binRow": "1"
   },
@@ -387,7 +387,7 @@
     "code": "09TBD0603",
     "name": "Đầu dò nhiệt nước AIRZ-01043 Thermo element with conneeeting head \"L\" Fe-CuNi D7 x 50",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "5",
     "binRow": "2"
   },
@@ -395,7 +395,7 @@
     "code": "09TBD0604",
     "name": "Đầu dò nhiệt motor vít - Mantle thermocouple \"L\" Fe-CuNi d1,5 AIRZ-01137",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "5",
     "binRow": "3"
   },
@@ -403,7 +403,7 @@
     "code": "09TBD0605",
     "name": "Đầu dò nhiệt D6*20, I=10m (AIRZ-01047, IRZ-1047) blug-in thermocouple \"L\" Fe-culi",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "5",
     "binRow": "4"
   },
@@ -411,7 +411,7 @@
     "code": "09TBD0606",
     "name": "Đầu dò nhiệt D6*20, I=14m (AIRZ-01036, IRZ-1036)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "6",
     "binRow": "1"
   },
@@ -419,7 +419,7 @@
     "code": "09TBD0607",
     "name": "Bộ chuyển đổi nhiệt MECY-04009 EXTENSION EXTRUDER DRIVE PT1000 TO KTY84",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "6",
     "binRow": "2"
   },
@@ -427,7 +427,7 @@
     "code": "09TBD0608",
     "name": "Đầu dò nhiệt tráng AIRZ-01047 PLUG-IN THERMOCOUPLE  \"L\" Fe-CuNi d6 x 220",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "6",
     "binRow": "3"
   },
@@ -435,7 +435,7 @@
     "code": "09TBD0609",
     "name": "Đầu dò nhiệt lạnh",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "6",
     "binRow": "4"
   },
@@ -443,7 +443,7 @@
     "code": "09TBD0610",
     "name": "Đầu dò nhiệt FeCuNi Ø5x12x6mm (TEMPERTURE SENSOR) AZEX-01451",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "7",
     "binRow": "1"
   },
@@ -451,7 +451,7 @@
     "code": "09TBD0611",
     "name": "Cảm biến pít tông dạng công tắc AEGS-01088 REED SWITCH + LED  5-30V AC/DC l= 5,0m (SME-8M-26-24V-K-5-OE 578249 K213 CE)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "7",
     "binRow": "2"
   },
@@ -459,7 +459,7 @@
     "code": "09TBD0612",
     "name": "Cảm biến Pít tông - AEGS-01085/MAGNETIC SWITCH (PNP) 10-30V DC, M8-plug, 3pole",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "7",
     "binRow": "3"
   },
@@ -467,7 +467,7 @@
     "code": "09TBD0613",
     "name": "Cảm biến pít tông  / MAGNETIC SWITCH (REED) AND LED 10-170V DC - l=5m AEGS-01056",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "7",
     "binRow": "4"
   },
@@ -475,7 +475,7 @@
     "code": "09TBD0614",
     "name": "Cảm biến quang REFLECTION LIGHT CANNER / PNP, IO-Link, Laser, Plug connector / AELT-01047",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "8",
     "binRow": "1"
   },
@@ -483,7 +483,7 @@
     "code": "09TBD0615",
     "name": "Cảm biến đường kính cuộn AENU-01015 ULTRASONIC SENSOR ANALO",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "8",
     "binRow": "2"
   },
@@ -491,7 +491,7 @@
     "code": "09TBD0616",
     "name": "Cảm biến vị trí dây cáp cụm lô tráng Imax=1000mm (WIRE ROPE POSITION SENSOR) AEPW-01009",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "8",
     "binRow": "3"
   },
@@ -499,7 +499,7 @@
     "code": "09TBD0617",
     "name": "Cảm biến pít tông 10-28 VCD, (REED SWITCH INDUCTIVE) AEGS-01050 model M/42/P",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "8",
     "binRow": "4"
   },
@@ -507,7 +507,7 @@
     "code": "09TBD0618",
     "name": "Cảm biến quang 10-30V DC PNP (REFLECTION LASER  LIGHT BARRIER) AELR-01026",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "9",
     "binRow": "1"
   },
@@ -515,7 +515,7 @@
     "code": "09TBD0619",
     "name": "Cảm biến ánh sáng an toàn (SAFETY LIGHT BERRIER) AELS-00005",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "9",
     "binRow": "2"
   },
@@ -523,7 +523,7 @@
     "code": "09TBD0620",
     "name": "Cảm biến ánh sáng an toàn (SAFETY LIGHT BERRIER) AELS-00004 SICK - L41E-21KA1A",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "9",
     "binRow": "3"
   },
@@ -531,7 +531,7 @@
     "code": "09TBD0621",
     "name": "Cảm biến pít tông REED SWITCH PNP + LED 10-30V DC l=0,3m M8-plug / AEGS-01099",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "9",
     "binRow": "4"
   },
@@ -539,7 +539,7 @@
     "code": "09TBD0622",
     "name": "Sensor cảm biến mức nước AENU-01026 ULTRASONIC SENSOR M18 350mm 0-10V",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "10",
     "binRow": "1"
   },
@@ -547,7 +547,7 @@
     "code": "09TBD0623",
     "name": "Cảm biến pít tông bộ dao tự động \nREED SWITCH PNP\n10-30VDC, M8-plug, 3pole - AEGS-01083 - SME-10M-DS-24V-E-2,5-LOE",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "10",
     "binRow": "2"
   },
@@ -555,7 +555,7 @@
     "code": "09TBD0624",
     "name": "Cảm biến (Sensor) lực căng sợi chỉ Z3C-04750A KRAFTSENSOR FORCE GAUGE",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "10",
     "binRow": "3"
   },
@@ -563,7 +563,7 @@
     "code": "09TBD0625",
     "name": "Giắc kết nối cảm biến lực căng AIKP-01130 FEDERLEISTE 4polig, RM3,5mm, f.Kraftsenso / máy cuốn chỉ stacoFIL 200XE",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "10",
     "binRow": "4"
   },
@@ -571,7 +571,7 @@
     "code": "09TBD0626",
     "name": "Cảm biến thắng, máy thâu chỉ TS 3.1 - Z4C-04060C (GEBER), 1053274S",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "11",
     "binRow": "1"
   },
@@ -579,7 +579,7 @@
     "code": "09TBD0627",
     "name": "Sensor quang BOSOOLM: BOS 18KW-PA-1LQH-S4-C AELR-01026",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "11",
     "binRow": "2"
   },
@@ -587,7 +587,7 @@
     "code": "09TBD0630",
     "name": "Sensor cảm biến lực căng VYC-00652C (VYC-00652D)- FORCE GAUGE WITH THREAD-ROLLER - KRAFTSENSOR M. SCHUTZKAPPE",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "4",
+    "level": "3",
     "bin": "11",
     "binRow": "3"
   },
@@ -595,7 +595,7 @@
     "code": "09TBD0533",
     "name": "Thẻ nhớ màn hình máy tráng lamiTEC MX (AIVV-01184) MEMORY STICK",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "7",
     "binRow": "1"
   },
@@ -603,7 +603,7 @@
     "code": "09TBD0585",
     "name": "Cảm biến nhận dấu hiệu in (sensor màu R58ECRGB1)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "6",
     "binRow": "1"
   },
@@ -611,7 +611,7 @@
     "code": "09TBD0535",
     "name": "Thẻ nhớ 2GB phần mềm ZPE-05091G (AIVV-01165)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "7",
     "binRow": "3"
   },
@@ -619,7 +619,7 @@
     "code": "09TBD0541",
     "name": "Sensor Wenglor I08H003 PNP150mA, UB 10-30V DC (2mm) M8x1",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "9",
     "binRow": "1"
   },
@@ -627,7 +627,7 @@
     "code": "09TBD0542",
     "name": "Sensor M8(SICK) IME08-01BPSZWDKS29 10-30VDC Ia=200mA Sn=1mm M8x1 AENI-01075",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "9",
     "binRow": "2"
   },
@@ -635,7 +635,7 @@
     "code": "09TBD0506",
     "name": "Bộ nút bấm (máy thâu chỉ TS4.1) - 1066235 keyboard (AZZI-01989) AZZG-00013",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "1",
     "binRow": "1"
   },
@@ -643,7 +643,7 @@
     "code": "09TBD0507",
     "name": "Module điều khiển hộp quấn I/O Modul (-P20) 80654-0543 - AZZI-01974",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "1",
     "binRow": "2"
   },
@@ -651,7 +651,7 @@
     "code": "09TBD0508",
     "name": "Module điều khiển lực căng máy thâu chỉ AZZG-00026 APPLICATION MODULE Lin-/twinTAPE 200LX /c no 19-00346-15120",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "1",
     "binRow": "3"
   },
@@ -659,7 +659,7 @@
     "code": "09TBD0509",
     "name": "Module kết nối tín hiệu cụm thâu (máy thâu chỉ TS4.1) 80654-0545 - AZZI-01986  I / O Module (Gateway)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "1",
     "binRow": "4"
   },
@@ -667,7 +667,7 @@
     "code": "09TBD0510",
     "name": "Bộ cảm ứng phanh MODULE cho STACOFIL 200X (MODUL BREMSSENSOR FUER STACOFIL 200X) ZME-01157 (IMW-1157), 1053796S",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "2",
     "binRow": "1"
   },
@@ -675,7 +675,7 @@
     "code": "09TBD0514",
     "name": "Bộ nguồn BUS AIVS-01337 POWER SUPPLY MODULE X20, RJ45 24VDC",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "2",
     "binRow": "2"
   },
@@ -683,7 +683,7 @@
     "code": "09TBD0515",
     "name": "Bộ nút nhấn (control panel) AIVS-01343 X2X KEYBOARD UNIT / E-RING 24V DC over ethernet provided",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "2",
     "binRow": "3"
   },
@@ -691,7 +691,7 @@
     "code": "09TBD0516",
     "name": "BOARD công suất - corona máy FORDAH  - IGBT DRIVING BOARD",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "2",
     "binRow": "4"
   },
@@ -699,7 +699,7 @@
     "code": "09TBD0517",
     "name": "Main Board ( PC board H-C09-24-T24R8-431 )",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "3",
     "binRow": "1"
   },
@@ -707,7 +707,7 @@
     "code": "09TBD0518",
     "name": "PC Board H-C09-I8-8",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "3",
     "binRow": "2"
   },
@@ -715,7 +715,7 @@
     "code": "09TBD0519",
     "name": "Transistor công suất SEMIKRON SKM100GB12V 18410 R 0617 / corona máy in FOR DAH xưởng 4",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "3",
     "binRow": "3"
   },
@@ -723,7 +723,7 @@
     "code": "09TBD0520",
     "name": "Bộ điều khiển loadcell (Two Load Cell Amp Lifter): Module H-A36-2-V2-160M-5",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "3",
     "binRow": "4"
   },
@@ -731,7 +731,7 @@
     "code": "09TBD0521",
     "name": "Card PLC module giao diện EPM-S110 bus CANopen",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "4",
     "binRow": "1"
   },
@@ -739,7 +739,7 @@
     "code": "09TBD0522",
     "name": "Card PLC module nguồn Lenze PWR I/O",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "4",
     "binRow": "2"
   },
@@ -747,7 +747,7 @@
     "code": "09TBD0523",
     "name": "Card PLC modul input lenze EPM-S202",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "4",
     "binRow": "3"
   },
@@ -755,7 +755,7 @@
     "code": "09TBD0524",
     "name": "Card PLC, modul output Lenze EPM-S302",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "4",
     "binRow": "4"
   },
@@ -763,7 +763,7 @@
     "code": "09TBD0525",
     "name": "Card PLC, modul ananlog input Lenze EPM-S401",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "5",
     "binRow": "1"
   },
@@ -771,7 +771,7 @@
     "code": "09TBD0526",
     "name": "Card PLC, cảm biến nhiệt modul ananlog input Lenze EPM-S405",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "5",
     "binRow": "2"
   },
@@ -779,7 +779,7 @@
     "code": "09TBD0527",
     "name": "Card PLC, modul ananlog output Lenze EPM-S501",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "5",
     "binRow": "3"
   },
@@ -787,7 +787,7 @@
     "code": "09TBD0528",
     "name": "Bộ điều chỉnh áp suất FESTO VPPE-3-1-1/8-10-010-E1",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "5",
     "binRow": "4"
   },
@@ -795,7 +795,7 @@
     "code": "09TBD0530",
     "name": "Đế kết nối biến tần B&R AIVS-01485 TERMINAL BLOCK 8TB2104 8TB2104.2210-00 4-pol. push.in 2.5mm²",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "6",
     "binRow": "2"
   },
@@ -803,7 +803,7 @@
     "code": "09TBD0531",
     "name": "Card truyền thông biến tần B&R AIVF-01484 X2X INTERFECE MODULE 8I1IF109.400-2",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "6",
     "binRow": "3"
   },
@@ -811,7 +811,7 @@
     "code": "09TBD0532",
     "name": "Thẻ card màn hình máy tráng lamiTEC MX (AIVV-01165) CFAST-CARD",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "6",
     "binRow": "4"
   },
@@ -819,7 +819,7 @@
     "code": "09TBD0534",
     "name": "Thẻ nhớ màn hình máy tráng lamiTEC MX (AIVV-01176) MEMORY STICK",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "7",
     "binRow": "2"
   },
@@ -827,7 +827,7 @@
     "code": "09TBD0536",
     "name": "Sensor đầu dò từ M5x0.5, PNP (AENI- 01014, ENI -1014)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "7",
     "binRow": "4"
   },
@@ -835,7 +835,7 @@
     "code": "09TBD0537",
     "name": "Sensor từ PNP dao cắt hộp quấn chỉ 80438-0078 - AZZI-02054  INDUCTIVE SENSOR",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "8",
     "binRow": "1"
   },
@@ -843,7 +843,7 @@
     "code": "09TBD0538",
     "name": "Sensor M8x1 BES054Z (BES M08EH1-PSC60F-S49G) 10-30VDC 200mA Sn=6mm PNP (AENI-01069)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "8",
     "binRow": "2"
   },
@@ -851,7 +851,7 @@
     "code": "09TBD0539",
     "name": "Sensor M8x1 PNP SICK IME08-2N5PSZTOS 1040854 10-30VDC, Ia=200mA, Sn=2.5mm AENI-01007",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "8",
     "binRow": "3"
   },
@@ -859,7 +859,7 @@
     "code": "09TBD0540",
     "name": "Sensor IMI08-02BPONCOS 1093886 10-30VDC Ia=200mA PNP, Sn=2mm, M8x1",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "8",
     "binRow": "4"
   },
@@ -867,7 +867,7 @@
     "code": "09TBD0543",
     "name": "Sensor từ BES0068 BESM12MI-PSC40B-S04G 10-30VDC (AENI-01018, AENI-01054, AENI-01005/PROXIMITY SWITCH INDUCTIVE M12x1, PNP, plug)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "9",
     "binRow": "3"
   },
@@ -875,7 +875,7 @@
     "code": "09TBD0544",
     "name": "Cảm biến (sensor từ M12x1 - AENI-01088)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "9",
     "binRow": "4"
   },
@@ -883,7 +883,7 @@
     "code": "09TBD0545",
     "name": "Đầu dò từ phi 12 (sensor từ)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "10",
     "binRow": "1"
   },
@@ -891,7 +891,7 @@
     "code": "09TBD0546",
     "name": "Sensor PR12-4DN",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "10",
     "binRow": "2"
   },
@@ -899,7 +899,7 @@
     "code": "09TBD0547",
     "name": "Sensor UP2RD-4PA",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "10",
     "binRow": "3"
   },
@@ -907,7 +907,7 @@
     "code": "09TBD0548",
     "name": "Sensor từ PR30-15AO",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "10",
     "binRow": "4"
   },
@@ -915,7 +915,7 @@
     "code": "09TBD0549",
     "name": "IME08-02BPSZT0K1040869 (Sensor M8/2mmA) PNP",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "11",
     "binRow": "1"
   },
@@ -923,7 +923,7 @@
     "code": "09TBD0550",
     "name": "Sensor cảm biến điện dung (AENK-01022)/PROXIMITY SWITCH, CAPACITIVE 10-60 VDC PNP M30x1.5/graviTEC",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "11",
     "binRow": "2"
   },
@@ -931,7 +931,7 @@
     "code": "09TBD0551",
     "name": "Cảm biến (Sensor màu báo hết chỉ ngang AELT-01035) REFLECTION LIGHT SCANNER PNP red light M12 plug",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "11",
     "binRow": "3"
   },
@@ -939,7 +939,7 @@
     "code": "09TBD0552",
     "name": "Sensor báo hết chỉ ngang máy RX6.1 pro AELT-01076 REFLEX PHOTOELECTRIC PROXIMITY SWITCH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "11",
     "binRow": "4"
   },
@@ -947,7 +947,7 @@
     "code": "09TBD0553",
     "name": "I.R Sensor M -18(IPL) (báo hết chỉ-Sensor quang)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "12",
     "binRow": "1"
   },
@@ -955,7 +955,7 @@
     "code": "09TBD0554",
     "name": "Magnetic sensor MG5001(ADITYA) (báo hết chỉ-Sensor từ)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "12",
     "binRow": "2"
   },
@@ -963,7 +963,7 @@
     "code": "09TBD0555",
     "name": "Sensor từ IFM IE5295 (IFM Đức)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "12",
     "binRow": "3"
   },
@@ -971,7 +971,7 @@
     "code": "09TBD0556",
     "name": "Sensor từ báo đứt chỉ ngang ZME-01086C",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "12",
     "binRow": "4"
   },
@@ -979,7 +979,7 @@
     "code": "09TBD0557",
     "name": "Sensor phản quang 10-30VDC (giám sát chỉ dọc)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "13",
     "binRow": "1"
   },
@@ -987,7 +987,7 @@
     "code": "09TBD0558",
     "name": "Phản quang của sensor giám sát chỉ dọc",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "13",
     "binRow": "2"
   },
@@ -995,7 +995,7 @@
     "code": "09TBD0559",
     "name": "Sensor từ (AS-35)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "13",
     "binRow": "3"
   },
@@ -1003,7 +1003,7 @@
     "code": "09TBD0560",
     "name": "Sensor từ M8x1 NPN",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "13",
     "binRow": "4"
   },
@@ -1011,7 +1011,7 @@
     "code": "09TBD0561",
     "name": "Sensor MHRM 12G5501/S14 Baumer 139244 GEAR SEOR (FOR CAMERA) máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "14",
     "binRow": "1"
   },
@@ -1019,7 +1019,7 @@
     "code": "09TBD0562",
     "name": "Đầu chỉnh biên khí EPC SENSOR A.JINS AIR EYE EL-1 máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "14",
     "binRow": "2"
   },
@@ -1027,7 +1027,7 @@
     "code": "09TBD0563",
     "name": "Sensor chỉnh biên TOUGU DENKI NO.74901 máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "14",
     "binRow": "3"
   },
@@ -1035,7 +1035,7 @@
     "code": "09TBD0564",
     "name": "Sensor WO-DNPW2 máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "14",
     "binRow": "4"
   },
@@ -1043,7 +1043,7 @@
     "code": "09TBD0565",
     "name": "Sensor WO-DPPW2 máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "15",
     "binRow": "1"
   },
@@ -1051,7 +1051,7 @@
     "code": "09TBD0566",
     "name": "Sensor từ (cảm biến tiệm cận) PM8-02N-K PROXIMITY SENSOR máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "15",
     "binRow": "2"
   },
@@ -1059,7 +1059,7 @@
     "code": "09TBD0567",
     "name": "Sensor từ (cảm biến tiệm cận) PM-4NA  PROXIMITY SENSOR máy in FOR DAH",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "15",
     "binRow": "3"
   },
@@ -1067,7 +1067,7 @@
     "code": "09TBD0568",
     "name": "Cảm biến dịch chuyển vị trí sensor LWH-0130 Novotechnik",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "15",
     "binRow": "4"
   },
@@ -1075,7 +1075,7 @@
     "code": "09TBD0569",
     "name": "Cảm biến chỉnh biên /Fife Guide Sensor A00021 E-SEN-023",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "1"
   },
@@ -1083,7 +1083,7 @@
     "code": "09TBD0570",
     "name": "Cảm biến A00109/Z000623 Sensor M12x1x45 Sensor E-SEN-045",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "2"
   },
@@ -1091,7 +1091,7 @@
     "code": "09TBD0571",
     "name": "Cảm biến vật FCM2-1204N-A3U2( sensor quang M18 10-30VDC CDR-30X )",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "3"
   },
@@ -1099,7 +1099,7 @@
     "code": "09TBD0572",
     "name": "Cảm biến biên miếng dán (OPTOELECTRONIC EDGE SENSOR Base Width: 40 mm) AZHM-01902",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "16",
     "binRow": "4"
   },
@@ -1107,7 +1107,7 @@
     "code": "09TBD0573",
     "name": "Sensor quang PNP AELT-01032 - Sick WTB4S-3P3260S02. P/N: 1 044 275 REFLECTION LIGHT SCANNER PNP red light plug",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "1"
   },
@@ -1115,7 +1115,7 @@
     "code": "09TBD0574",
     "name": "Sensor màu nhận dấu hiệu in. AELT-01043 KONTRAST-U-FARBSENSOR",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "2"
   },
@@ -1123,7 +1123,7 @@
     "code": "09TBD0575",
     "name": "Sensor quang báo lỗi khổ mành. AELR-01036 LIGHT BARRIER (MKSC-99137)10-36VDC, PNP",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "3"
   },
@@ -1131,7 +1131,7 @@
     "code": "09TBD0576",
     "name": "Sensor quang báo hết cuộn mành.REFLECTION LIGHT SCANNER PNP infrared plug AELT-01038 cụm UNWINDER",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "17",
     "binRow": "4"
   },
@@ -1139,7 +1139,7 @@
     "code": "09TBD0577",
     "name": "Cảm biến chỉnh biên OPTOELECTRONIC EDGE SENSOR (AZHM-01972)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "1"
   },
@@ -1147,7 +1147,7 @@
     "code": "09TBD0578",
     "name": "Sensor màu nhận dấu hiệu in / AELT-01064 CONTRAST SENSOR Push/Pull IO-Link / Bế 4.2 (SICK DE-79183)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "2"
   },
@@ -1155,7 +1155,7 @@
     "code": "09TBD0579",
     "name": "Sensor quang báo lỗi khổ mành (cụm mở miệng bao). AELR-01054 / REFLECTION LASER LIGHT BARRIER 10-30VDC PNP IO-Link (Bế 4.2)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "3"
   },
@@ -1163,7 +1163,7 @@
     "code": "09TBD0580",
     "name": "Sensor áp suất (máy TEMPRO) AZFK-02255 PRESSURE SENSOR PC010V-201-2UPN8X-H1141",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "18",
     "binRow": "4"
   },
@@ -1171,7 +1171,7 @@
     "code": "09TBD0581",
     "name": "Cảm biến (sensor) áp suất máy tempro APUW-01040 (Mã mới VYC-02005)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "1"
   },
@@ -1179,7 +1179,7 @@
     "code": "09TBD0582",
     "name": "Cảm biến cánh cửa AEEK-01110 SAFETY SWITCH SET 37x26x18mm M8 Sa=10mm",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "2"
   },
@@ -1187,7 +1187,7 @@
     "code": "09TBD0583",
     "name": "Cảm biến quang (sensor) 10-30VDC PNP IO-Link (REFLECTION LASER  LIGHT BARRIER) AELR-01054",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "3"
   },
@@ -1195,7 +1195,7 @@
     "code": "09TBD0584",
     "name": "Sensor quang SICK WL12-3P2431 (DC 10-30V) AELR-01041 REFLECTIONS-LIGHT BARRIER relay polarisation guide plug",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "3",
+    "level": "2",
     "bin": "19",
     "binRow": "4"
   },
@@ -1203,7 +1203,7 @@
     "code": "09TBD0502",
     "name": "Đĩa nhựa; ENCODER Z2U-02220A ROTARY ENCODER COVER (xả cuộn máy tráng 3.1)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "1"
   },
@@ -1211,7 +1211,7 @@
     "code": "09TBD0503",
     "name": "ENCODER Mod.RE-21-1-A05-VSN (motor vít sợi 4.1)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "2"
   },
@@ -1219,7 +1219,7 @@
     "code": "09TBD0504",
     "name": "Encoder MOTOR quấn cuộn giàn thâu (1055225S.1 MODUL DREHIMPULSGEBER MIT 1 SPUREN)  AZZI-02353, ZME-01165C  MODULE ENCODER",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "3"
   },
@@ -1227,7 +1227,7 @@
     "code": "09TBD0505",
     "name": "Encoder (thâu chỉ TS4.1) circuit board cpl. - AZZG-00009 ROTARY ENCODER COMPLETE 1063550  WITH 500mm CABLE",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "1",
     "binRow": "4"
   },
@@ -1235,7 +1235,7 @@
     "code": "09TBD0498",
     "name": "ENCODER FOR-HL-1-160 máy 81300A1H",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "1"
   },
@@ -1243,7 +1243,7 @@
     "code": "09TBD0499",
     "name": "ENCODER 32 ppr 8-26VDC (ITD 27 A 4 Y37 0032 H BX10SK4 S 14) AEPI-01058",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "2"
   },
@@ -1251,7 +1251,7 @@
     "code": "09TBD0500",
     "name": "Encoder melt pump ITD21H01 00120 H NI S21SG8 E 14 IP65 019 - 8-30 VDC / 120 ppr AEPI-01069",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "3"
   },
@@ -1259,7 +1259,7 @@
     "code": "09TBD0501",
     "name": "ENCODER ITD2LH00 1024 H NI KT0.6 E 14 IP65 021 AEPI-01063 (8-30VDC 1024 ppr)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "2",
     "binRow": "4"
   },
@@ -1267,7 +1267,7 @@
     "code": "09TBD0493",
     "name": "Đĩa nhận tín hiệu encoder (Z3U-02312A) COUNTER WHEEL",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "1"
   },
@@ -1275,7 +1275,7 @@
     "code": "09TBD0494",
     "name": "Bo encoder máy dệt RX6 ZME-01165A",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "2"
   },
@@ -1283,7 +1283,7 @@
     "code": "09TBD0495",
     "name": "Bo encoder máy dệt RX6.1 PRO",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "3"
   },
@@ -1291,7 +1291,7 @@
     "code": "09TBD0496",
     "name": "Nắp bảo vệ encoder (motorkeos đầu) Z2U-02220B ROTARY ENCODER COVER",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "3",
     "binRow": "4"
   },
@@ -1299,7 +1299,7 @@
     "code": "09TBD0488",
     "name": "Bộ điều khiển loadcell ANALOG 0-20mV/0-10V- AIGW-01001 or IGW-100 CONVERTER DMS BRIDGE",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "1"
   },
@@ -1307,7 +1307,7 @@
     "code": "09TBD0489",
     "name": "Cảm biến lực căng 50kg ( AEJM-01191) DMS-WEIGHING CELL LOAD SENSOR nominal value = 50 kg",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "2"
   },
@@ -1315,7 +1315,7 @@
     "code": "09TBD0490",
     "name": "Cảm biến lực AEJM-01034 / DMS-WEIGHGING SELL LOAD SENSOR nominal value = 30 kg",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "3"
   },
@@ -1323,7 +1323,7 @@
     "code": "09TBD0491",
     "name": "Cảm biến lực (load sell) DMS-WEIGHGING SELL LOAD SENSOR nominal value =30kg AEJM-01134 Gravitech",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "4",
     "binRow": "4"
   },
@@ -1331,7 +1331,7 @@
     "code": "09TBD0481",
     "name": "MODULE nhiệt TEMPERATURE MODULE AT2402 X20, 2AT, thermocouple element J,K,S  AIVS-01200",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "1"
   },
@@ -1339,7 +1339,7 @@
     "code": "09TBD0482",
     "name": "Module dao diện - INTERFACE MODULE CS1030/AIVS-01220",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "2"
   },
@@ -1347,7 +1347,7 @@
     "code": "09TBD0483",
     "name": "Cạc truyền thông, biến tần 8200 máy bế bao-type: E82ZAFCC001",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "3"
   },
@@ -1355,7 +1355,7 @@
     "code": "09TBD0484",
     "name": "Màn hình biến tần LENZE AIRU-01167 KEYPAD for i500",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "5",
     "binRow": "4"
   },
@@ -1363,7 +1363,7 @@
     "code": "09TBD0477",
     "name": "Modul đếm xung COUNTER MODULE DC2395 X20, SSI, ABR, AB, PWM AIVS-01239",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "1"
   },
@@ -1371,7 +1371,7 @@
     "code": "09TBD0478",
     "name": "Modul an toàn ngõ vào kỹ thuật số AIVS-01295 SAFE DIGITAL INPUT MODULE SI4100 X20, 4SE, 24VDC",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "2"
   },
@@ -1379,7 +1379,7 @@
     "code": "09TBD0479",
     "name": "Module an toàn - SAFE MIXED MODULE SC2432 X20, 2SE,2TA,2SRA,24VDC / AIVS-01299",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "3"
   },
@@ -1387,7 +1387,7 @@
     "code": "09TBD0480",
     "name": "Module đầu ra tín hiệu số (AIVS-01353)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "6",
     "binRow": "4"
   },
@@ -1395,7 +1395,7 @@
     "code": "09TBD0473",
     "name": "Module kỹ thuật số ngõ ra (AIVS-01243)  DIGITAL CS AUSGANGS MODUL DO2649",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "1"
   },
@@ -1403,7 +1403,7 @@
     "code": "09TBD0474",
     "name": "Đế Module tiêu chuẩn  (AIVS-01184) BUSMODUL BM11 STANDARD X20, Versorgung",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "2"
   },
@@ -1411,7 +1411,7 @@
     "code": "09TBD0475",
     "name": "Module tiêu chuẩn BM31 x 20 (AIVS-01288)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "3"
   },
@@ -1419,7 +1419,7 @@
     "code": "09TBD0476",
     "name": "Module 24 VDC Led+Diode (None-Static Module) APVZ-01339",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "7",
     "binRow": "4"
   },
@@ -1427,7 +1427,7 @@
     "code": "09TBD0469",
     "name": "Đế gắn Module tín hiệu truyền thông (Z3I-11693) UNTERLAGE FUER SPS X20",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "1"
   },
@@ -1435,7 +1435,7 @@
     "code": "09TBD0470",
     "name": "Đế BB80 x 20 (AIVS-01246) BUS MODULE BB80 X20, for bus controller   AIVS-01246",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "2"
   },
@@ -1443,7 +1443,7 @@
     "code": "09TBD0471",
     "name": "Card Module nguồn (AIVS-01245) FEED MODULE PS9400 X20, 24 VDC, for bus X2X",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "3"
   },
@@ -1451,7 +1451,7 @@
     "code": "09TBD0472",
     "name": "Module giao diện bộ servo AIRS-01158 PLUG-IN MODULE RESOLVER AC0122",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "8",
     "binRow": "4"
   },
@@ -1459,7 +1459,7 @@
     "code": "09TBD0464",
     "name": "Đế gắn bo mạch BM33 x 20 - AIVS-01297 -(XBD) BUSMODUL BM33 SAFETY X20, double-width",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "1"
   },
@@ -1467,7 +1467,7 @@
     "code": "09TBD0465",
     "name": "Đế gắn card PLC (AIVS-01183) BUS MODULE BM01 FEED X20, supply",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "2"
   },
@@ -1475,7 +1475,7 @@
     "code": "09TBD0467",
     "name": "Đế gắn Card PLC ngỏ vào analog AL A744 AIVS-01367 TERMINAL BLOCK TB1F",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "3"
   },
@@ -1483,7 +1483,7 @@
     "code": "09TBD0468",
     "name": "Đế lắp card PLC BUS MODULE BB80 (AIVS-01246)bằng nhựa",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "9",
     "binRow": "4"
   },
@@ -1491,7 +1491,7 @@
     "code": "09TBD0460",
     "name": "Card PLC ngỏ vào analog AIVS-01381 ANALOG INPUT MODULE AI A744",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "1"
   },
@@ -1499,7 +1499,7 @@
     "code": "09TBD0461",
     "name": "PLC AIVS-01380 CENTRAL PROCESSING UNIT CP1381 X20 , ethernet, Powerlink",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "2"
   },
@@ -1507,7 +1507,7 @@
     "code": "09TBD0462",
     "name": "Card DIGITAL OUTPUT MODEL DO4332 (AIVS-01212)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "3"
   },
@@ -1515,7 +1515,7 @@
     "code": "09TBD0463",
     "name": "Bo CARD SCHRITTMOTOR MODUL SM1426 ( AIVS-01284 )",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "10",
     "binRow": "4"
   },
@@ -1523,7 +1523,7 @@
     "code": "09TBD0456",
     "name": "Đế gắn Card CPU điều khiển máy dệt (AIVS-01435 BUS MODULE BB57 X20, für Compact CPU)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "1"
   },
@@ -1531,7 +1531,7 @@
     "code": "09TBD0457",
     "name": "Card Module nguồn PLC (AIVS-01436 POWER SUPPLY MODULE PS9600)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "2"
   },
@@ -1539,7 +1539,7 @@
     "code": "09TBD0458",
     "name": "Card Module PLC (AIVS-01188 DIGITAL INPUT MODULE DI2377)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "3"
   },
@@ -1547,7 +1547,7 @@
     "code": "09TBD0459",
     "name": "Card PLC tín hiệu số AIVS-01405 DIGITAL SIGNAL IO-LINK DS438A",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "11",
     "binRow": "4"
   },
@@ -1555,7 +1555,7 @@
     "code": "09TBD0452",
     "name": "Bo mạch điều khiển motor  (AIVS-01285) SCHRITTMOTORMODUL SM1436",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "1"
   },
@@ -1563,7 +1563,7 @@
     "code": "09TBD0453",
     "name": "Bo điện card PLC ENERGY MEASUREMENT MODULE / AIVS-01345",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "2"
   },
@@ -1571,7 +1571,7 @@
     "code": "09TBD0454",
     "name": "Bo điện DIGITAL INPUT MODULE DIF371 / AIVS-01366",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "3"
   },
@@ -1579,7 +1579,7 @@
     "code": "09TBD0455",
     "name": "Card CPU điều khiển máy dệt AIVS-01445 COMPACT-S CPU CP0483 X20",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "12",
     "binRow": "4"
   },
@@ -1587,7 +1587,7 @@
     "code": "09TBD0448",
     "name": "Bo mạch card UNIVERSAL MIXED MODULE CM8281 X20, 4DI, 2DO, 1AI, 1AO, 24VDC / AIVS-01327",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "1"
   },
@@ -1595,7 +1595,7 @@
     "code": "09TBD0449",
     "name": "Bo mạch ANALOG INPUT MODUL AI2622  (AIVS-01196)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "2"
   },
@@ -1603,7 +1603,7 @@
     "code": "09TBD0450",
     "name": "Bo mạch card BM15*20  (AIVS-01235) BUSMODUL BMI5 STANDAR",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "3"
   },
@@ -1611,7 +1611,7 @@
     "code": "09TBD0451",
     "name": "Bo mạch card PLC DIGITALES ENGANSMODULE DI6371 AIVS-01190",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "13",
     "binRow": "4"
   },
@@ -1619,7 +1619,7 @@
     "code": "09TBD0444",
     "name": "Bo mạch điều khiển nhiệt (AIVS-01201)  TEMPERATURE MODULE AT6402",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "1"
   },
@@ -1627,7 +1627,7 @@
     "code": "09TBD0445",
     "name": "Bo mạch điều khiển Kỹ thuật số (AIVS-01361) DIGITES AUSGANGSMODUL D04529",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "2"
   },
@@ -1635,7 +1635,7 @@
     "code": "09TBD0446",
     "name": "Bo điện DIGITAL OUTPUT MODULE DO9322 X20 12A 24VDC 0,5A 1-WIRE CONNECTION  AIVS-01195",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "3"
   },
@@ -1643,7 +1643,7 @@
     "code": "09TBD0447",
     "name": "Bo mạch card (AIVS-01226) - ANALOGES EINGANGSMODUL AI1744 X20, DMS-Modul",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "14",
     "binRow": "4"
   },
@@ -1651,7 +1651,7 @@
     "code": "09TBD0439",
     "name": "CARD màn hình (AIVV-01126 PC CARD COMPACTFLASH 512 MB PC CARD COMPACT FLASH (CF) 512 MB)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "1"
   },
@@ -1659,7 +1659,7 @@
     "code": "09TBD0440",
     "name": "Card truyền thông biến tần LENZE AEXC-01041 EMC-SHIELD MOUNTING (for i500, up to 2,2kW inverter)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "2"
   },
@@ -1667,7 +1667,7 @@
     "code": "09TBD0441",
     "name": "Card truyền thông biến tần LENZE8200 AIRU-01044 - FUNCTION MODULE CAN-MODULE for FU-serial E82EV",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "3"
   },
@@ -1675,7 +1675,7 @@
     "code": "09TBD0443",
     "name": "Card PLC AIVS-01404 ZAEHLERMODUL X20DC1976",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "15",
     "binRow": "4"
   },
@@ -1683,7 +1683,7 @@
     "code": "09TBD0435",
     "name": "Card PLC AIVS-01194 DIGITAL OUTPUT MODULE DO6322 X20, 3A, 24VDC, 0.5A, 2-WIRE CONNECTION",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "1"
   },
@@ -1691,7 +1691,7 @@
     "code": "09TBD0436",
     "name": "Card PLC AIVS-01198 ANALOG OUTPUT MODULE AO2622 X20, 2AO, +/-10VDC or 0-20mA",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "2"
   },
@@ -1699,7 +1699,7 @@
     "code": "09TBD0437",
     "name": "Card PLC (AIVS-01186) FEED MODULE PS3300 X20, 24 VDC, for I/O and bus",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "3"
   },
@@ -1707,7 +1707,7 @@
     "code": "09TBD0438",
     "name": "Bo kết nối card PLC AIVS-01234 BUSMODUL BM05 EINSPEISUNG",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "16",
     "binRow": "4"
   },
@@ -1715,7 +1715,7 @@
     "code": "09TBD0430",
     "name": "Card Bo mạch PLC DI4371 x 20, 24 VDC (AIVS-01189)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "17",
     "binRow": "1"
   },
@@ -1723,7 +1723,7 @@
     "code": "09TBD0431",
     "name": "Bo mạch PLC (AIVS-01185) FEED MODULE PS2100 X20, 24 VDC, 10 A, for I/O",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "17",
     "binRow": "2"
   },
@@ -1731,7 +1731,7 @@
     "code": "09TBD0432",
     "name": "Bo mạch card PLC ZF0000x 20 (AIVS-01205) BLIND MODULE",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "17",
     "binRow": "3"
   },
@@ -1739,7 +1739,7 @@
     "code": "09TBD0433",
     "name": "Card (modul) PLC SAFE LOGIC SL8100 X20, EPL, max.100 Safety Nodes /AIVS-01411/Bế 4.1+4.2",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "17",
     "binRow": "4"
   },
@@ -1747,7 +1747,7 @@
     "code": "09TBD0426",
     "name": "Bo mạch PLC MK 0201 x 20 (AIVS-01294) MEMORY KEY MK0201 X20, 2 Mbyte",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "18",
     "binRow": "1"
   },
@@ -1755,7 +1755,7 @@
     "code": "09TBD0427",
     "name": "Bo mạch kết nối PLC BC0083 x 20 (BUS CONTROLLER X20, ethernetPowerLink (EPL))  AIVS-01204",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "18",
     "binRow": "2"
   },
@@ -1763,7 +1763,7 @@
     "code": "09TBD0428",
     "name": "Bo mạch PLC CS1070 x 20 (AIVS-01219) INTERFACE MODULE CS1070 X20, CAN",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "18",
     "binRow": "3"
   },
@@ -1771,7 +1771,7 @@
     "code": "09TBD0429",
     "name": "Bo mạch PLC SI9100 x 20SE, 24VDC (AIVS-01312)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "18",
     "binRow": "4"
   },
@@ -1779,7 +1779,7 @@
     "code": "09TBD0422",
     "name": "Bo mạch Card PLC AIVS-01296 SAFE DIGITAL OUTPUT MODULE S04110 X20, 4SA, 24VDC",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "1"
   },
@@ -1787,7 +1787,7 @@
     "code": "09TBD0423",
     "name": "Bo mạch card PLC - AIVS-01203 BUS TRANSMITTER BT9100 X20, X2X link expansion",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "2"
   },
@@ -1795,7 +1795,7 @@
     "code": "09TBD0424",
     "name": "Bo mạch card PLC - AIVS-01202 BUS RECEIVER BR9300 X20, X2X link, incl. I/O vers.",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "3"
   },
@@ -1803,7 +1803,7 @@
     "code": "09TBD0425",
     "name": "Bo mạch PLC SL8000*20 (AIVS-01293 ) SAFE LOGIC SL8000 X20, EPL, max. 20 safety nodes",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "2",
+    "level": "1",
     "bin": "19",
     "binRow": "4"
   },
@@ -1811,7 +1811,7 @@
     "code": "09TBP-DE0262",
     "name": "Khung thoi Z2O-02880A - GUIDE BRACKET",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "1",
     "binRow": "1"
   },
@@ -1819,7 +1819,7 @@
     "code": "09TBP-DE0263",
     "name": "Khung đế thoi Z2O-02879A - BRACKET ARM",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "2",
     "binRow": "1"
   },
@@ -1827,7 +1827,7 @@
     "code": "09TBP-DE0225",
     "name": "Bộ bánh vít, trục vít (XBD)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "3",
     "binRow": "1"
   },
@@ -1835,7 +1835,7 @@
     "code": "09TBP-DE0273",
     "name": "Bánh vít hộp số kéo đầu dệt XBD",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "3",
     "binRow": "1"
   },
@@ -1843,7 +1843,7 @@
     "code": "09TBP-DE0321",
     "name": "Cốt bánh xe đôi ngắn RX6 (BR UPTAK) Z4A-03408A",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "4",
     "binRow": "1"
   },
@@ -1851,7 +1851,7 @@
     "code": "09TBP-DE0322",
     "name": "Vít lắp đầu dù dài RX6 (COUNTERSUNK SCREW M5 X 12) ANSE-01056",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "4",
     "binRow": "1"
   },
@@ -1859,7 +1859,7 @@
     "code": "09TBP-DE0318",
     "name": "Phe lỗ bánh xe đôi ngả tâm + lưng thoi RX6 (LOCKING) AVSR-02002",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "5",
     "binRow": "1"
   },
@@ -1867,7 +1867,7 @@
     "code": "09TBP-DE0317",
     "name": "Phe lỗ bánh xe đôi dài RX6 (LOCKING RING J 26) AVSR-02001",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "5",
     "binRow": "1"
   },
@@ -1875,7 +1875,7 @@
     "code": "09TBP-DE0247",
     "name": "Long đền căn, bạc đạn đầu dù máy dệt RX6, ANCP-01151 ADJUSTING WASHER PS 9 X 15 X 0,2",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "6",
     "binRow": "1"
   },
@@ -1883,7 +1883,7 @@
     "code": "09TBP-DE0323",
     "name": "Lục giác lắp bánh xe lệch tâm RX6 (ALLEN SCREW M5 X 16) ANSI-02079",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "6",
     "binRow": "1"
   },
@@ -1891,13 +1891,13 @@
     "code": "09TBP-DE0018",
     "name": "Lò xo trục đầu dù RX6 - PRESSURE SPRING OU D17,6 X 64,5 WIRE D1,6 ATFD-01190",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "7",
     "binRow": "1",
     "extraLocations": [
       {
         "rack": "KỆ K THIẾT BỊ ĐIỆN",
-        "level": "1",
+        "level": "0",
         "bin": "8",
         "binRow": "1"
       }
@@ -1907,7 +1907,7 @@
     "code": "09TBP-DE0378",
     "name": "Vỏ đầu dù ngắn Z4R-13099A PICK-UP REAR (Đầu dù B - XBD)",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "9",
     "binRow": "1"
   },
@@ -1915,7 +1915,7 @@
     "code": "09TBP-DE0377",
     "name": "Vỏ đầu dù dài - PICK-UP FRONT Z4R-13098A",
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
-    "level": "1",
+    "level": "0",
     "bin": "10",
     "binRow": "1"
   }

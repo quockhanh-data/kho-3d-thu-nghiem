@@ -9,7 +9,7 @@ export function taoKhayKeI({THREE,group,mat}) {
     part(blue,x,y,mid,width,.03,depth);part(blue,x,y+.09,back,width,.18,.025);
     for(const side of [-1,1])part(blue,x+side*(width/2-.012),y+.09,mid,.024,.18,depth);
     part(blue,x,y+.035,front,width,.07,.025);part(label,x,y+.045,front+.016,width*.78,.026,.008);
-    const hit=new THREE.Mesh(new THREE.BoxGeometry(width,.18,depth),hitMat);hit.position.set(x,y+.09,mid);hit.userData.location={level:3,column:col+1,row};group.add(hit);
+    const hit=new THREE.Mesh(new THREE.BoxGeometry(width,.18,depth),hitMat);hit.position.set(x,y+.09,mid);hit.userData.location={level:2,column:col+1,row};group.add(hit);
   }
   for(const [material,matrices] of batches){const mesh=new THREE.InstancedMesh(geometry,material,matrices.length);matrices.forEach((m,i)=>mesh.setMatrixAt(i,m));mesh.instanceMatrix.needsUpdate=true;mesh.computeBoundingSphere();group.add(mesh)}
 }
