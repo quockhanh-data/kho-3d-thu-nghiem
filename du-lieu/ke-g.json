@@ -223,5 +223,149 @@
     "face": "P",
     "bin": "16",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0676",
+    "name": "Lô hút van Z1W-10071A CYLINDER",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0736",
+    "name": "Motor HGT kéo băng tải ra bao HELICAL GEAR MOTOR 0,55kW 50Hz 43,9/min BG 71",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0678",
+    "name": "Đĩa xích 08B-1 1/2 x 5/16 T=18 AATP-01031",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0733",
+    "name": "Thanh ép SQUEEZE BAR Z3A-05608A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0680",
+    "name": "Đĩa xích dẫn Z4T-03507A DRIVE WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0732",
+    "name": "Motor AC-SERVO MOTOR 8LSA35 3000 rpm 2,10 Nm ARST-01201",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0681",
+    "name": "Đĩa xích Z=22 1/2 x 5/16 Z4T-03678A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0731",
+    "name": "Motor servo + HGT VYC-00895 MOTOR TRANSMISSION UNIT",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0684",
+    "name": "Đĩa xích Z4R-10370A CHAIN WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0721",
+    "name": "Đầu vòng đệm đầu đột lỗ Z4R-14532 WASHER (nhựa)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0685",
+    "name": "Đĩa xích Z4T-03618B CHAIN WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0719",
+    "name": "Con lăn Z4A-05794 ROLL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0686",
+    "name": "Đĩa xích 10B-1 5/8 x 3/8 T=14 AATP-01030",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0718",
+    "name": "Đĩa xích Z3T-04133 RACK CHAIN WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0689",
+    "name": "Trục đĩa xích tải Z3R-10505B AXLE CHAINWHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0713",
+    "name": "Tấm dẫn BAG_GUIDANCE_OS Z3I-12237A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "8",
+    "binRow": "2"
   }
 ]
