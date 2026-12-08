@@ -10,6 +10,7 @@ export function khoiTaoTuongTacHop({
   rackX,
   rackV,
   rackL,
+  rackG,
   getItems,
   rackId,
   levelNumber,
@@ -93,6 +94,7 @@ export function khoiTaoTuongTacHop({
       ...rackX.children,
       ...rackV.children,
       ...rackL.children,
+      ...rackG.children,
     ].filter(o => o.userData.location);
 
     const hit = ray.intersectObjects(boxes, false)[0];
@@ -104,9 +106,10 @@ export function khoiTaoTuongTacHop({
     const isX = hit.object.parent === rackX;
     const isV = hit.object.parent === rackV;
     const isL = hit.object.parent === rackL;
+    const isG = hit.object.parent === rackG;
     const isSmall = hit.object.parent === smallRack;
-    const row = (isK || isI || isX || isV || isL) ? pos.row : 5 - pos.row;
-    const targetRack = isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isSmall ? 'X02' : 'A01';
+    const row = (isK || isI || isX || isV || isL || isG) ? pos.row : 5 - pos.row;
+    const targetRack = isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isG ? 'C02' : isSmall ? 'X02' : 'A01';
 
     const matches = getItems().filter(i => (
       (rackId(i.rack) === targetRack
@@ -132,6 +135,8 @@ export function khoiTaoTuongTacHop({
       ? `KỆ K THIẾT BỊ ĐIỆN · K${pos.level}`
       : isI
         ? `KỆ I THIẾT BỊ ĐIỆN · I${pos.level}`
+        : isG
+          ? `KỆ G BẾ BAO · GP${pos.level}`
         : isL
           ? `KỆ L DỆT · L${pos.level}`
         : isV

@@ -1,3 +1,4 @@
+import {taoHopGP1} from './mo-hinh-ke/ke-g.js?v=1';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=1';
 import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=v3-1';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-2';
@@ -5,9 +6,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=2';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-2';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=l2-1';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=gp1-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=fgh-0-5';
+import {taoKeHang} from './ke-hang.js?v=gp1-1';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -92,9 +93,10 @@ taoHopKeL({THREE,group:rackL,mat});
 // KHÚC 3 · Kho lạnh: KỆ H (C01), KỆ G (C02), KỆ F (C03) giống KỆ A BẠC ĐẠN (8.05m, 23 ô: 12 trái + 11 phải), cùng KỆ K, KỆ E và KỆ I THIẾT BỊ ĐIỆN.
 doubleBinsRacks.push(
   rack(-1.695,-40.80,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,empty:true}),
-  rack(-1.695,-37.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,emptyGround:true}),
+  rack(-1.695,-37.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,emptyGround:true,customGP1:true}),
   rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,emptyGround:true})
 );
+const rackG=rackRegistry[19];taoHopGP1({THREE,group:rackG,mat});
 const rackK=rack(7.35,-37.55,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackE=rack(-1.60,-30.80,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackI=rack(-1.60,-44.00,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
 // Kệ K: ba tầng hộp ngăn kéo màu, tầng trên cùng có hai hàng khay xanh.
 // Các chi tiết giống nhau được vẽ theo nhóm để phù hợp cả điện thoại.
@@ -726,7 +728,7 @@ function showItem(item){
     }else{
       toast('Chưa đủ vị trí: hãy nhập tầng 2–4, cột 1–13 và hộp 1–4.');
     }
-  }else if(['C04','I01','X01','B07','L01'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[1,2,3,4,5]).includes(levelNumber(item.level))){
+  }else if(['C04','I01','X01','B07','L01','C02'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[1,2,3,4,5]).includes(levelNumber(item.level))){
     matchedBox=findPickBox(r,item);
     if(matchedBox){highlightMatchedBox(matchedBox);toast(`Đến ${locationText(item)}`)}
     else toast(`Chưa đủ thông tin tầng, cột hoặc hộp của kệ ${rackDisplay(r.id)}.`);
@@ -1283,7 +1285,7 @@ $('resetLocalData').onclick=()=>{
   toast('Đã khôi phục dữ liệu kho mặc định.');
 };
 
-khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,smallRack,rackK,rackI,rackX,rackV,rackL,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
+khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,smallRack,rackK,rackI,rackX,rackV,rackL,rackG,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
 function animate(){
   requestAnimationFrame(animate);
