@@ -79,5 +79,149 @@
     "face": "P",
     "bin": "8",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0752",
+    "name": "Bulong M8 x 22.5 (Z4T-04054)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0793",
+    "name": "Đế dao cắt miếng dán đáy Z1A-04785C KNIFE CARRIER",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0753",
+    "name": "Vòng bi cầu ALUS-01122 (bi tròn bộ thay cuộn mành)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0792",
+    "name": "Đế dao cắt miếng dán đầu Z1A-04786E KNIFE CARRIER",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0757",
+    "name": "Ốc lục giác M4*20 (100.732)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0791",
+    "name": "Dây đai răng 3MGT 10 - 234 (chỉnh biên miếng dán)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0758",
+    "name": "Long đền inox M4 (101.008)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0790",
+    "name": "Cùm giữ lô cao su dán van, đầu, đáy Z4R-10113A CLAMPING RING",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0760",
+    "name": "Chụp giá đỡ sứ điện trở tổ ong (113.827)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0789",
+    "name": "Motor quạt MKSC-99170 SIDE CHANNEL BLOWER 50Hz 380-420V / 60Hz 440-480V",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0761",
+    "name": "Đệm lót phốt chịu nhiệt (100.194)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0788",
+    "name": "Bộ thổi khí nóng MKSC-99147E MODIFICATION HOT AIR WELDING AND VACUUM",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0762",
+    "name": "Bát gắn cụm pít tông 32 x 25 (Z4R-12622A FLANGE)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0787",
+    "name": "Kết nối xoay khí thắng cuộn 1/4 APZV-01660 ROTARY CONNECTION FOR AIR 1/4",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0770",
+    "name": "Đầu đệm đầu đột lỗ ANCP-01094 ADJUSTING WASHER PS 20x28x2",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0779",
+    "name": "Màn hình AINV-01108 power panel PP520",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "P",
+    "bin": "16",
+    "binRow": "2"
   }
 ]
