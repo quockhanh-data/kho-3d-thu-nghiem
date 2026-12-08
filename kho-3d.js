@@ -92,9 +92,9 @@ const rackL=rack(7.35,-21.85,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,r
 taoHopKeL({THREE,group:rackL,mat});
 // KHÚC 3 · Kho lạnh: KỆ H (C01), KỆ G (C02), KỆ F (C03) giống KỆ A BẠC ĐẠN (8.05m, 23 ô: 12 trái + 11 phải), cùng KỆ K, KỆ E và KỆ I THIẾT BỊ ĐIỆN.
 doubleBinsRacks.push(
-  rack(-1.695,-40.80,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,empty:true}),
-  rack(-1.695,-37.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,emptyGround:true,customGP1:true}),
-  rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,emptyGround:true})
+  rack(-1.695,-40.80,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,empty:true}),
+  rack(-1.695,-37.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,emptyGround:true,customGP1:true}),
+  rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,emptyGround:true})
 );
 const rackG=rackRegistry[19];taoHopGP1({THREE,group:rackG,mat});
 const rackK=rack(7.35,-37.55,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackE=rack(-1.60,-30.80,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackI=rack(-1.60,-44.00,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
