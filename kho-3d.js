@@ -112,13 +112,14 @@ function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1,st
     ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,160,96);ctx.fillStyle='#24333c';ctx.font='bold 62px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(letter+level,80,51);
     const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
     const label=new THREE.Mesh(new THREE.PlaneGeometry(.23,.14),new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide}));
-    label.position.set(group.userData.len/2,.28+i*step+(baseY-.28),face*(group.userData.depth/2+.062));
+    const labelY=letter==='X'?baseY+i*step:(level===0?.08:level===5?3.16:baseY+(level-1)*step);
+    label.position.set(group.userData.len/2,labelY,face*(group.userData.depth/2+.062));
     if(face<0)label.rotation.y=Math.PI;
     label.userData.levelTag={level,side:'all'};
     group.add(label);
   }
 }
-for(const [index,letter,levels,base,step,face,start] of [[1,'S',5,.28,.57,1],[2,'T',5,.28,.57,-1],[7,'Đ',5,.28,.57,1],[8,'V',5,.28,.57,1],[11,'R',5,.28,.57,-1],[16,'M',5,.28,.57,-1],[17,'L',5,.28,.57,-1],[21,'K',5,.28,.57,-1],[22,'E',5,.28,.57,-1],[23,'I',5,.28,.57,1]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face,start);
+for(const [index,letter,levels,base,step,face,start] of [[0,'U',6,.28,.57,1,0],[1,'S',6,.28,.57,1,0],[2,'T',6,.28,.57,-1,0],[7,'Đ',6,.28,.57,1,0],[8,'V',6,.28,.57,1,0],[11,'R',6,.28,.57,-1,0],[16,'M',6,.28,.57,-1,0],[17,'L',6,.28,.57,-1,0],[21,'K',6,.28,.57,-1,0],[22,'E',6,.28,.57,-1,0],[23,'I',6,.28,.57,1,0]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face,start);
 // Kệ X có một tầng chưa dán nhãn giữa X1 và X2.
 for(const [i,n] of [[0,0],[1,1],[3,2],[4,3],[5,4],[6,5]]){addWallRackLevelLabels(rackX,'X',1,.18+i*.42,.42,1,n)}
 // Nhãn tầng hai mặt trái/phải cho các kệ lấy hàng hai bên: <TênKệ>Tx (trái) và <TênKệ>Px (phải).
@@ -126,13 +127,13 @@ function addDoubleRackLevelLabels(group,letter,endSign){
   const halfL=group.userData.len/2,halfD=group.userData.depth/2,geo=new THREE.PlaneGeometry(.31,.14);
   const sides=[['T',endSign],['P',-endSign]];
   for(const [sideCode,zSign] of sides){
-    for(let level=letter==='F'||letter==='G'||letter==='H'?0:1;level<=5;level++){
+    for(let level=0;level<=5;level++){
       const c=document.createElement('canvas');c.width=200;c.height=96;const ctx=c.getContext('2d');
       ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,200,96);ctx.strokeStyle='#c9b078';ctx.lineWidth=4;ctx.strokeRect(2,2,196,92);
       ctx.fillStyle='#24333c';ctx.font='bold 58px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(`${letter}${sideCode}${level}`,100,51);
       const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
       const matLabel=new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide});
-      const y=['F','G','H'].includes(letter)?.15+level*.57:.28+(level-1)*.57;
+      const y=['F','G','H'].includes(letter)?.15+level*.57:(level===0?.08:level===5?3.16:.28+(level-1)*.57);
       const endTag=new THREE.Mesh(geo,matLabel);
       endTag.position.set(endSign*(halfL+.062),y,zSign*(halfD-.17));
       endTag.rotation.y=endSign>0?Math.PI/2:-Math.PI/2;
