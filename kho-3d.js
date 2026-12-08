@@ -112,7 +112,7 @@ function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1,st
     ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,160,96);ctx.fillStyle='#24333c';ctx.font='bold 62px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(letter+level,80,51);
     const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
     const label=new THREE.Mesh(new THREE.PlaneGeometry(.23,.14),new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide}));
-    if(level===0&&['T','U','S'].includes(letter))continue;
+    if(level===0&&['T','S'].includes(letter))continue;
     const labelY=letter==='X'?baseY+i*step:baseY+(3.16-baseY)*level/5;
     label.position.set(group.userData.len/2,labelY,face*(group.userData.depth/2+.062));
     if(face<0)label.rotation.y=Math.PI;
