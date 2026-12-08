@@ -13,4 +13,11 @@ export function taoHopKeV({THREE,group,mat}){
   const box=new THREE.Mesh(new THREE.BoxGeometry(w,.10,.70),row===1?v1Colors[col-1]:body);box.position.set(x,y,0);box.userData.location={level:1,column:col,row};group.add(box);
   if(col<19||row===1){const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.68,.022,.012),label);tag.position.set(x,y+.025,.356);group.add(tag);}
  }
+ // V3: 30 cột từ trái sang phải, ba hàng; trụ giữa cột 15 và 16.
+ const blue=mat('#536ac2'),hitMat=mat('#536ac2'),emptyV3=new Set(["1-2", "1-3", "10-3", "11-3", "12-3", "13-3", "14-3", "15-2", "15-3", "2-3", "25-2", "3-3", "30-2", "4-3", "5-2", "5-3", "6-2", "6-3", "7-2", "7-3", "8-3", "9-3"]);
+ for(let col=1;col<=30;col++)for(let row=1;row<=3;row++){
+  const pitch=3.82/15,x=col<=15?-3.91+(col-.5)*pitch:.09+(col-15-.5)*pitch,y=.28+2*.57+.07+(3-row)*.145,w=pitch-.012;
+  const box=new THREE.Mesh(new THREE.BoxGeometry(w,.13,.70),blue);box.position.set(x,y,0);box.userData.location={level:3,column:col,row};group.add(box);
+  if(!emptyV3.has(`${col}-${row}`)){const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.75,.025,.012),label);tag.position.set(x,y-.018,.356);group.add(tag);}
+ }
 }

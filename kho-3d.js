@@ -1,5 +1,5 @@
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=1';
-import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=v1-1';
+import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=v3-1';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u2-2';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';

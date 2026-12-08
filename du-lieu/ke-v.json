@@ -1174,5 +1174,549 @@
     "level": "1",
     "bin": "19",
     "binRow": "1"
+  },
+  {
+    "code": "09P113",
+    "name": "Phốt 68*83*10 chịu nhiệt máy nén khí kobleco",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09P112",
+    "name": "Phốt 65*100*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09P111",
+    "name": "Phốt 65*100*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09P110",
+    "name": "Phốt 65*90*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09P109",
+    "name": "Phốt 65*90*10 chịu nhiệt",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09P116.1",
+    "name": "Phốt 70*110*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09P108",
+    "name": "Phốt 65*85*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09P107",
+    "name": "Phốt 60*100*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09P106",
+    "name": "Phốt 60*85*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09P105",
+    "name": "Phốt 60*82*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09P104",
+    "name": "Phốt 60*80*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09P103",
+    "name": "Phốt 55*90*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09P102",
+    "name": "Phốt 55*80*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09P101",
+    "name": "Phốt 55*78*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09P100",
+    "name": "Phốt 55*78*8 (chịu nhiệt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09P099",
+    "name": "Phốt 55*75*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09P098",
+    "name": "Phốt 55*72*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09P097",
+    "name": "Phốt 55*72*9",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09P096",
+    "name": "Phốt 55*65*6",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09P094",
+    "name": "Phốt 52*75*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09P093",
+    "name": "Phốt 52*63*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1"
+  },
+  {
+    "code": "09P092",
+    "name": "Phốt 50*80*8 (phốt chịu nhiệt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1"
+  },
+  {
+    "code": "09P090",
+    "name": "Phốt 50*72*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "1"
+  },
+  {
+    "code": "09P089",
+    "name": "phốt 50*68*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "1"
+  },
+  {
+    "code": "09P088",
+    "name": "Phốt 50*68*8 (phốt chịu nhiệt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "27",
+    "binRow": "1"
+  },
+  {
+    "code": "09P122.1",
+    "name": "Phốt 85*110*12/10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "28",
+    "binRow": "1"
+  },
+  {
+    "code": "09P123",
+    "name": "Phốt 90*115*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "29",
+    "binRow": "1"
+  },
+  {
+    "code": "09P124",
+    "name": "Phốt 90*120*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "30",
+    "binRow": "1"
+  },
+  {
+    "code": "09P173",
+    "name": "Phốt thủy lực 30*38*6.5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09P174",
+    "name": "Phốt thủy lực 30*40*6",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09P175",
+    "name": "Phốt thủy lực 22*33.3*3.5 máy in FOR DAH",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09P180",
+    "name": "Phốt mặt chà 560A-32 Ø54 motor bơm nước 10 HP",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09P181",
+    "name": "Phốt mặt chà motor bơm nước cốt 20*phi ngoài 35",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09P182",
+    "name": "Phốt mặt chà lò 20*30",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09P183",
+    "name": "Phốt mặt chà lò xo CM560-32 Ø48 chà bơm 15HP",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09P184",
+    "name": "Phốt mặt chà lò xo phi 25x phi 40",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09P185",
+    "name": "Phốt mặt chà motor bơm dầu nóng cụm godet MECHANICAL SEAL M32N24/32R-AQ1V AZHM-01318",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09P186",
+    "name": "Phốt mặt chà dầu nóng cụm godet ADFI-01793",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09P188",
+    "name": "Phốt lò xo mặt chà 12 x 25 (bơm nước)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09P189",
+    "name": "Phốt lò xo mặt chà 18 x 31 ( phốt cơ khí mechanical seal HV2002-18/31)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09P190",
+    "name": "Phốt 70*95*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09P191",
+    "name": "Phốt ben 32*42*11.2",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09P133",
+    "name": "Phốt 120*140*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09P136",
+    "name": "Phốt 160*200*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2"
+  },
+  {
+    "code": "09P137",
+    "name": "Phốt gỗ 39*44*10.5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2"
+  },
+  {
+    "code": "09P142",
+    "name": "Phốt ben 16*20*3.5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "27",
+    "binRow": "2"
+  },
+  {
+    "code": "09P142.1",
+    "name": "Phốt ben 16*26*11",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "28",
+    "binRow": "2"
+  },
+  {
+    "code": "09P167",
+    "name": "Phốt ben thủy lực 40*50*6 (chịu nhiệt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "3"
+  },
+  {
+    "code": "09P166",
+    "name": "Phốt ben hơi (chắn bụi) 20*30*10.7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "3"
+  },
+  {
+    "code": "09P165",
+    "name": "Phốt ben 16*24*6 (phốt ben chắn nhớt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "3"
+  },
+  {
+    "code": "09P153",
+    "name": "Phốt ben 40*50*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "3"
+  },
+  {
+    "code": "09P152",
+    "name": "Phốt ben 35*45*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "3"
+  },
+  {
+    "code": "09P151",
+    "name": "Phốt ben 32*42*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "3"
+  },
+  {
+    "code": "09P150",
+    "name": "Phốt ben 35*43*  5/6.5 (phốt chắn nhớt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "3"
+  },
+  {
+    "code": "09P149",
+    "name": "Phốt ben 30*38*5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "3"
+  },
+  {
+    "code": "09P148",
+    "name": "Phốt ben 25*35*6",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "27",
+    "binRow": "3"
+  },
+  {
+    "code": "09P147",
+    "name": "Phốt ben 25*33*5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "28",
+    "binRow": "3"
+  },
+  {
+    "code": "09P146",
+    "name": "Phốt ben 25*32*6",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "29",
+    "binRow": "3"
+  },
+  {
+    "code": "09P145",
+    "name": "Phốt ben 20*28*4.5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "30",
+    "binRow": "3"
+  },
+  {
+    "code": "09P095",
+    "name": "Phốt 53*60*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09P091",
+    "name": "Phốt 50*72*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "1"
+  },
+  {
+    "code": "09P138",
+    "name": "Phốt PG-63 (50*63*7)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2"
+  },
+  {
+    "code": "09P139",
+    "name": "Phốt ben vuông máy may",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "2"
+  },
+  {
+    "code": "09P141",
+    "name": "Phốt ben 15*19*4.5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "2"
+  },
+  {
+    "code": "09P143",
+    "name": "Phốt ben 19*41*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "29",
+    "binRow": "2"
+  },
+  {
+    "code": "09P156",
+    "name": "Phốt ben 47*62*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "3"
+  },
+  {
+    "code": "09P155",
+    "name": "Phốt ben 40*51*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "3"
+  },
+  {
+    "code": "09P154",
+    "name": "Phốt ben 40*50*14 (khí nén)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "3"
   }
 ]
