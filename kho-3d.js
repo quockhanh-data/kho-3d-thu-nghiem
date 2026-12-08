@@ -7,7 +7,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=2';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=k1-2';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=l2-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=ke-h-trong-1';
+import {taoKeHang} from './ke-hang.js?v=fgh-0-5';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -91,9 +91,9 @@ const rackL=rack(7.35,-21.85,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,r
 taoHopKeL({THREE,group:rackL,mat});
 // KHÚC 3 · Kho lạnh: KỆ H (C01), KỆ G (C02), KỆ F (C03) giống KỆ A BẠC ĐẠN (8.05m, 23 ô: 12 trái + 11 phải), cùng KỆ K, KỆ E và KỆ I THIẾT BỊ ĐIỆN.
 doubleBinsRacks.push(
-  rack(-1.695,-40.80,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,empty:true}),
-  rack(-1.695,-37.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
-  rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11})
+  rack(-1.695,-40.80,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,empty:true}),
+  rack(-1.695,-37.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,emptyGround:true}),
+  rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:6,baseY:.15,postH:3.65,topY:3.60,emptyGround:true})
 );
 const rackK=rack(7.35,-37.55,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackE=rack(-1.60,-30.80,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackI=rack(-1.60,-44.00,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
 // Kệ K: ba tầng hộp ngăn kéo màu, tầng trên cùng có hai hàng khay xanh.
@@ -124,13 +124,13 @@ function addDoubleRackLevelLabels(group,letter,endSign){
   const halfL=group.userData.len/2,halfD=group.userData.depth/2,geo=new THREE.PlaneGeometry(.31,.14);
   const sides=[['T',endSign],['P',-endSign]];
   for(const [sideCode,zSign] of sides){
-    for(let level=1;level<=5;level++){
+    for(let level=letter==='F'||letter==='G'||letter==='H'?0:1;level<=5;level++){
       const c=document.createElement('canvas');c.width=200;c.height=96;const ctx=c.getContext('2d');
       ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,200,96);ctx.strokeStyle='#c9b078';ctx.lineWidth=4;ctx.strokeRect(2,2,196,92);
       ctx.fillStyle='#24333c';ctx.font='bold 58px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(`${letter}${sideCode}${level}`,100,51);
       const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
       const matLabel=new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide});
-      const y=.28+(level-1)*.57;
+      const y=['F','G','H'].includes(letter)?.15+level*.57:.28+(level-1)*.57;
       const endTag=new THREE.Mesh(geo,matLabel);
       endTag.position.set(endSign*(halfL+.062),y,zSign*(halfD-.17));
       endTag.rotation.y=endSign>0?Math.PI/2:-Math.PI/2;
