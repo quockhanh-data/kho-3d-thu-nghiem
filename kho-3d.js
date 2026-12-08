@@ -112,8 +112,8 @@ function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1,st
     ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,160,96);ctx.fillStyle='#24333c';ctx.font='bold 62px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(letter+level,80,51);
     const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
     const label=new THREE.Mesh(new THREE.PlaneGeometry(.23,.14),new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide}));
-    if(level===0&&['T','S'].includes(letter))continue;
-    const labelY=letter==='X'?baseY+i*step:baseY+(3.16-baseY)*level/5;
+    if((level===0&&['T','S'].includes(letter))||(letter==='U'&&level>0))continue;
+    const labelY=letter==='X'?baseY+i*step:level===0?.08:baseY+(level-1)*step;
     label.position.set(group.userData.len/2,labelY,face*(group.userData.depth/2+.062));
     if(face<0)label.rotation.y=Math.PI;
     label.userData.levelTag={level,side:'all'};
@@ -134,7 +134,7 @@ function addDoubleRackLevelLabels(group,letter,endSign){
       ctx.fillStyle='#24333c';ctx.font='bold 58px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(`${letter}${sideCode}${level}`,100,51);
       const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
       const matLabel=new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide});
-      const y=['F','G','H'].includes(letter)?.15+level*.57:.28+(3.16-.28)*level/5;
+      const y=['F','G','H'].includes(letter)?.15+level*.57:level===0?.08:.28+(level-1)*.57;
       const endTag=new THREE.Mesh(geo,matLabel);
       endTag.position.set(endSign*(halfL+.062),y,zSign*(halfD-.17));
       endTag.rotation.y=endSign>0?Math.PI/2:-Math.PI/2;
