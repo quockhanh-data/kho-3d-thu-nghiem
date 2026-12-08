@@ -11,7 +11,7 @@ export function taoHopGP1({THREE,group,mat}){
  }
 }
 
-// GP2: tám cột đầu, mỗi cột hai hộp theo ảnh trên xuống.
+// GP2: 16 cột, mỗi cột hai hộp theo ảnh trên xuống.
 export function taoHopGP2({THREE,group,mat}){
  const blue=mat('#536ac2'),pink=mat('#e4a5b2'),orange=mat('#e5bf88'),hit=new THREE.MeshStandardMaterial({transparent:true,opacity:0,depthWrite:false});
  const pitch=3.72/8,w=pitch-.012,front=-.68,back=-.08,depth=back-front,base=.15+2*.57+.08;

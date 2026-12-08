@@ -367,5 +367,149 @@
     "face": "P",
     "bin": "8",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0690",
+    "name": "Puli đai răng TOOTHED BELT WHEEL_HTD_8M_36_30 - Z3T-04842",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0712",
+    "name": "Tấm dẫn BAG_GUIDANCE_DS - Z3I-12236A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0691",
+    "name": "Đĩa xích TIGHTENER SPROCKET 10B-1 5/8 x 3/8 T=17 AATP-01028",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0708",
+    "name": "Thanh dẫn SLAT_DS - Z3W-11967B",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0693",
+    "name": "Cữ chặn BACKSTOP Z4R-10441C",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0707",
+    "name": "Thanh định hình GUIDE_ROD_OS_2 - Z2W-10280C",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0695",
+    "name": "Bulong đầu lục giác HEXAGON SCREW M5 x 10 / ANSK-05128",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0706",
+    "name": "Thanh định hình GUIDE_ROD_OS_1 - Z2W-10279C",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0697",
+    "name": "Bạc FLOATING BUSH D50 x D55 x 30 - ALGL-01100",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0705",
+    "name": "Mang xông AVSS-01172 CLAMPING SET D30/40 x 42",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0698",
+    "name": "Nối DISTANCE - Z2G-01034A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0704",
+    "name": "Puli đai răng liền trục - GEAR SHAFT_HTD (10751)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0699",
+    "name": "Tấm đệm PUSHER PLATE - Z3A-05603A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0703",
+    "name": "Chốt nối xoay LOWER_BOLT - Z4A-05831A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0701",
+    "name": "Tấm đệm PUSHER PLATE - Z3A-05768C (bế 4.1)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0702",
+    "name": "Lẫy EXCENTER - Z4A-05857A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "P",
+    "bin": "16",
+    "binRow": "2"
   }
 ]
