@@ -511,5 +511,149 @@
     "face": "P",
     "bin": "16",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0632",
+    "name": "Đĩa xích 8M-30 Z=44 (Z4T-04174) SPROCKET",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0675",
+    "name": "Lô lỗ hít đầu đáy Z1W-10090 CYLINDER",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0633",
+    "name": "Đĩa xích trung gian (AATP-01029) TIGHTENER SPROCKET 12B-1 3/4\" X 7/16\" T=15",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0673",
+    "name": "Đầu lọc khí quạt thổi gió ADDITIONAL SILENCER - ARVP-01077",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0634",
+    "name": "Bánh răng Z3T-04584 GEARWHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0672",
+    "name": "Mang sông khóa vòng bi LOCK SCREW M30 X 1,5 - ANSU-01016",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0635",
+    "name": "Bánh răng Z3T-03892 GEAR WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0671",
+    "name": "Cốt trục đầu dao (dán đầu đáy) Z3R-09803D SHAFT",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0637",
+    "name": "Bánh răng trục chính GEARWHEEL_Z44_M-3 - Z3T-04582",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0670",
+    "name": "Đĩa xích (Z3T-03431B) CHAIN WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0638",
+    "name": "Bánh răng trục chính GEARWHEEL_Z44_M-3 - Z3T-04583",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0669",
+    "name": "Đĩa xích (Z4T-03555A) CHAIN WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0644",
+    "name": "Bánh răng đầu lô hít Z3T-03406A GEAR WHEEL_Z-25_M-4 / Z3T-03406A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0667",
+    "name": "Z3R-09880 CASING_F_GASKET",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0645",
+    "name": "Vòng khóa bánh răng đầu lô hít Z4R-10138A LOCKING RING",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0666",
+    "name": "Bánh răng Z3T-03471 GEAR WHEEL_Z-70_M-3",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "8",
+    "binRow": "2"
   }
 ]

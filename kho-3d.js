@@ -1,5 +1,5 @@
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
-import {taoHopGP1,taoHopGP2} from './mo-hinh-ke/ke-g.js?v=4';
+import {taoHopGP1,taoHopGP2,taoHopGP3} from './mo-hinh-ke/ke-g.js?v=5';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=2';
 import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=nhan0-2';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=so0-1';
@@ -9,7 +9,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=so0-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=gp2-2';
+import {taoKeHang} from './ke-hang.js?v=gp3-1';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -98,7 +98,7 @@ doubleBinsRacks.push(
   rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,emptyGround:true})
 );
 taoHopHP4({THREE,group:rackRegistry[18],mat});
-const rackG=rackRegistry[19];taoHopGP1({THREE,group:rackG,mat});taoHopGP2({THREE,group:rackG,mat});
+const rackG=rackRegistry[19];taoHopGP1({THREE,group:rackG,mat});taoHopGP2({THREE,group:rackG,mat});taoHopGP3({THREE,group:rackG,mat});
 const rackK=rack(7.35,-37.55,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackE=rack(-1.60,-30.80,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});const rackI=rack(-1.60,-44.00,8.2,1.05,'x',12,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
 // Kệ K: ba tầng hộp ngăn kéo màu, tầng trên cùng có hai hàng khay xanh.
 // Các chi tiết giống nhau được vẽ theo nhóm để phù hợp cả điện thoại.
