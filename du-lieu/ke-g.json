@@ -729,12 +729,21 @@
     "binRow": "2"
   },
   {
-    "code": "09TBP-BE0658",
-    "name": "Ngàm chặn chữ C Z4I-11851A HEAT PROTECTION LIP",
+    "code": "09TBP-BE0657",
+    "name": "Bánh răng Z3T-03469A GEAR WHEEL_Z-50_M-4",
     "rack": "KỆ G BẾ BAO",
     "level": "3",
     "face": "P",
     "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0658",
+    "name": "Ngàm giữ đệm nhựa chữ C Z3U-02540 Z4I-11851A HEAT PROTECTION LIP",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "14",
     "binRow": "1"
   },
   {
@@ -752,7 +761,7 @@
     "rack": "KỆ G BẾ BAO",
     "level": "3",
     "face": "P",
-    "bin": "14",
+    "bin": "15",
     "binRow": "1"
   },
   {
@@ -770,7 +779,7 @@
     "rack": "KỆ G BẾ BAO",
     "level": "3",
     "face": "P",
-    "bin": "15",
+    "bin": "16",
     "binRow": "2"
   }
 ]
