@@ -655,5 +655,122 @@
     "face": "P",
     "bin": "8",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0646",
+    "name": "Cốt dao cắt van Z2R-09861B SHAFT",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0665",
+    "name": "Bánh răng Z3T-03472A GEAR WHEEL_Z-52_M-3",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0648",
+    "name": "Bánh xe EXCENTER ROLL Z4C-03365E (VYC-00213E EXCENTER ROLL COMPLETE WITH BOLT)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0664",
+    "name": "Bánh răng cụm van Z3R-11155 GEAR WHEEL_Z-34_M-3",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0655",
+    "name": "Cốt lắp dao cắt van trên Z2R-09653B CUTTER SPINDLE",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0663",
+    "name": "Bánh răng cụm van 3T-03715 GEAR WHEEL_Z-33_M-4",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0656",
+    "name": "Bánh răng Z3T-03468A GEAR WHEEL_Z-51_M-3",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0662",
+    "name": "Bánh răng kéo lô cao su dán van GEAR WHEEL_Z-50_M-4 / Z3T-03416A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0658",
+    "name": "Ngàm chặn chữ C Z4I-11851A HEAT PROTECTION LIP",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0661",
+    "name": "Trục giữ mặt bít lô hít Z4R-10101 BOLT",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0658.1",
+    "name": "Ngàm chặn chữ C Z4I-11847A HEAT PROTECTION LIP (bên đáy)",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0660",
+    "name": "Bánh răng lô hít Z3T-03421 GEAR WHEEL_Z25_M-4",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0659",
+    "name": "Mặt bít lô hít DISTRIBUTION WASHER_COVER PATCH UNIT Z2A-04974",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "P",
+    "bin": "15",
+    "binRow": "2"
   }
 ]
