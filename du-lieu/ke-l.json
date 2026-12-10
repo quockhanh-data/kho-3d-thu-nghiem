@@ -125,7 +125,15 @@
     "rack": "KỆ L DỆT",
     "level": "2",
     "bin": "3",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ L DỆT",
+        "level": "3",
+        "bin": "4",
+        "binRow": "1"
+      }
+    ]
   },
   {
     "code": "09TBP-DE0137",
@@ -261,6 +269,70 @@
     "rack": "KỆ L DỆT",
     "level": "2",
     "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0258",
+    "name": "Past bắt đầu dù dài Z3A-05717A BEARING BLOCK Z3A-05717C",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ L DỆT",
+        "level": "3",
+        "bin": "1",
+        "binRow": "2"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-DE0419",
+    "name": "Thanh nhựa kẹp dây đai go Z3U-00013 CLAMPING PIECE",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0132",
+    "name": "Lò xo ATFD-01051(Lò xo trục đầu dù XBD) - PRESSURE SPRING OU D17,6 X 51,5 WIRE D1,6",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0254",
+    "name": "Móc lò xo thanh bù, dệt RX6 - Z4F-00495 SPRING HOLDER D1,2",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0253",
+    "name": "lò xo thanh bù, dệt RX6 - Z4F-00496 EXTENSION SPRING D0,5/D3,8/20,5",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09DE0006",
+    "name": "Trục đầu dù ngắn máy 6.1pro Z4R-15817 NUT EXT. SEALING MEASURES FOR CORE 218MM",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0561",
+    "name": "Đế móc lò xo thắng cơ - COMPLETE ANGLE FOR SPRING CONNECTION (Z4C-05384; Z4C-05381)",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "6",
     "binRow": "2"
   }
 ]

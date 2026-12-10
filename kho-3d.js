@@ -1,6 +1,6 @@
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
-import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=2';
+import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=3';
 import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=nhan0-2';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=so0-1';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';

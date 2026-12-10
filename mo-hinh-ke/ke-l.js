@@ -19,5 +19,13 @@ export function taoHopKeL({THREE,group,mat}){
   if(!(col===8&&row===1))part(label,x,y+.05,front-.017,w*.75,.025,.01);
   const box=new THREE.Mesh(new THREE.BoxGeometry(w,.20,depth),hit);box.position.set(x,y+.10,mid);box.userData.location={level:2,column:col,row};group.add(box);
  }
-
+ // L3: sáu cột đầu đã chụp, mỗi cột gồm hai hộp xếp trên dưới.
+ for(let col=1;col<=6;col++)for(let row=1;row<=2;row++){
+  const l3Pitch=3.62/5.65,w=(col===6?l3Pitch*.65:l3Pitch)-.025;
+  const x=col<=5?3.71-(col-.5)*l3Pitch:3.71-(5+.325)*l3Pitch,y=.28+3*.57+.04+(2-row)*.23;
+  function part(m,px,py,pz,sx,sy,sz){const o=new THREE.Mesh(new THREE.BoxGeometry(sx,sy,sz),m);o.position.set(px,py,pz);group.add(o)}
+  part(blue,x,y,mid,w,.025,depth);part(blue,x,y+.10,back,w,.20,.025);for(const side of [-1,1])part(blue,x+side*(w/2-.012),y+.10,mid,.024,.20,depth);part(blue,x,y+.035,front,w,.07,.025);
+  if(!((col===1||col===2||col===3||col===5)&&row===1))part(label,x,y+.05,front-.017,w*.75,.025,.01);
+  const box=new THREE.Mesh(new THREE.BoxGeometry(w,.20,depth),hit);box.position.set(x,y+.10,mid);box.userData.location={level:3,column:col,row};group.add(box);
+ }
 }
