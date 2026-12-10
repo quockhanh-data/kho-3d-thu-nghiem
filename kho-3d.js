@@ -1,5 +1,5 @@
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
-import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1} from './mo-hinh-ke/ke-g.js?v=9';
+import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1} from './mo-hinh-ke/ke-g.js?v=10';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=2';
 import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=nhan0-2';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=so0-1';
