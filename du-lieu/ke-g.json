@@ -781,5 +781,257 @@
     "face": "P",
     "bin": "16",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0545",
+    "name": "Puli đai răng 8M-30 Z=44 AASZ-01185",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0509",
+    "name": "Mặt bít đầu dao cắt đầu đáy VYC-01473B",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0544",
+    "name": "Puli đai răng HTD 8M Z34 B30 Z4T-05787",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0510",
+    "name": "Thùng nước máy gia nhiệt nước Tempro AZFK-02142",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0543",
+    "name": "Hộp bánh chia 3 nhánh AAGK-01024",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0511",
+    "name": "Đệm cao su giảm chấn BUFFER D30 M8 x 20 ATFW-01038",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0542",
+    "name": "Bộ van lọc chỉnh áp khí nén FESTO 170683 192556 162733",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0512",
+    "name": "HARMONIC DRIVE FLAT GEARBOX HDUA-32-104-BLS AAGV-01020",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0541",
+    "name": "Tán vam cốt lô băng tải AVWM-01016 SLOTTED NUT M30 x 1,5",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0513",
+    "name": "Thước LiVo chỉnh dao máy bế 60x40mm AHWI-01049",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0540",
+    "name": "Bulong bắt đầu pít tông miệng thổi khí nóng ANSD-01130",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0515",
+    "name": "Thanh dẫn hướng DS Z1W-10823E",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0539",
+    "name": "Bulong bắt đuôi pít tông miệng thổi khí nóng ANSD-01129",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0516",
+    "name": "Thanh định hình mở miệng ngắn Z1W-10807C",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0537",
+    "name": "Đĩa xích đôi 60 Z17 cụm dán van Z3T-03487A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0517",
+    "name": "Mặt bích đầu dao cắt van VYC-01479A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0533",
+    "name": "Vòng bạc chặn đầu trục rãnh thổi khí nóng AVSL-01049",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0518",
+    "name": "Buly đai răng chủ động dao cắt thân Z3T-04155B",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0532",
+    "name": "Trục gắn đế piston trục rãnh thổi khí nóng Z4R-12622A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0519",
+    "name": "Buly đai răng dao cắt thân Z3T-04156B",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0529",
+    "name": "Ống chịu nhiệt nước đầu dao cắt ADSL-01408",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0520",
+    "name": "Lô nhám kéo miếng dán đầu đáy Z3R-10522B",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0528",
+    "name": "Băng tải chuyền kiểm bao AARF-01372",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0521",
+    "name": "Lô nhám kéo miếng dán van Z3R-10521A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0527",
+    "name": "Băng tải chuyền kiểm bao AARF-01431",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0522",
+    "name": "Lô nhôm dẫn mành cụm bù mành Z3C-04863C",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0525",
+    "name": "Đế lắp thanh carbon đỡ cánh bướm",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0523",
+    "name": "Sên (xích) 12B2",
+    "rack": "KỆ G BẾ BAO",
+    "level": "1",
+    "face": "T",
+    "bin": "14",
+    "binRow": "2"
   }
 ]

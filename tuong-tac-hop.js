@@ -113,11 +113,13 @@ export function khoiTaoTuongTacHop({
 
     const matches = getItems().filter(i => (
       (rackId(i.rack) === targetRack
+        && (!isG || !pos.face || String(i.face || "P").toUpperCase() === pos.face)
         && levelNumber(i.level) === pos.level
         && Number(i.bin) === pos.column
         && (isK && pos.level === 4 ? i.binRow === row : Number(i.binRow) === row))
       || (!isSmall && Array.isArray(i.extraLocations) && i.extraLocations.some(l => (
         rackId(l.rack) === targetRack
+        && (!isG || !pos.face || String(l.face || "P").toUpperCase() === pos.face)
         && levelNumber(l.level) === pos.level
         && Number(l.bin) === pos.column
         && Number(l.binRow) === row
@@ -136,7 +138,7 @@ export function khoiTaoTuongTacHop({
       : isI
         ? `KỆ I THIẾT BỊ ĐIỆN · I${pos.level}`
         : isG
-          ? `KỆ G BẾ BAO · GP${pos.level}`
+          ? `KỆ G BẾ BAO · G${pos.face || "P"}${pos.level}`
         : isL
           ? `KỆ L DỆT · L${pos.level}`
         : isV
