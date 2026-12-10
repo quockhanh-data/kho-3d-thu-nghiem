@@ -478,5 +478,53 @@
     "level": "4",
     "bin": "5",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0341",
+    "name": "đầu điều chỉnh sức căng chỉ ngang (phía đầu dù dài) Z2U-02503B / COMPLETE BRAKE BUSH BACK Z4C-05383",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0342",
+    "name": "Đầu điều chỉnh sức căng chỉ ngang (bát thắng phụ sau) COMPLETE SLIDE BUSH FRONT (Z2U-02504A; Z4C-05382)",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0343",
+    "name": "Past nhựa lắp bát thắng thoi da (BRAKE BEARING) Z3U-02035",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0416",
+    "name": "Past nhựa thắng thoi phụ sau Z2U-02504 brake bush back",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0344",
+    "name": "Xốp chắn bụi bạc đạn con lăn đai go máy dệt RX6 (FELT RING D25 X D9 X 6) AHDF-01038",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0135",
+    "name": "Bát bắt tay dên (RX6 XBD).đế nhôm gắn tay zên - BEARING BLOCK Z2A-03348D / Z2A-05078 /Z2A-03348C",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1"
   }
 ]

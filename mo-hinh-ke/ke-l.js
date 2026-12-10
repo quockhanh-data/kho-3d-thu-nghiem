@@ -28,9 +28,9 @@ export function taoHopKeL({THREE,group,mat}){
   if(!([1,2,3,5,7].includes(col)&&row===1))part(label,x,y+.05,front-.017,w*.75,.025,.01);
   const box=new THREE.Mesh(new THREE.BoxGeometry(w,.20,depth),hit);box.position.set(x,y+.10,mid);box.userData.location={level:3,column:col,row};group.add(box);
  }
- // L4: năm hộp đầu từ cửa kho đến trụ giữa.
- for(let col=1;col<=5;col++){
-  const x=3.71-(col-.5)*pitch,y=.28+4*.57+.04;
+ // L4: năm hộp mỗi bên trụ giữa.
+ for(let col=1;col<=10;col++){
+  const x=col<=5?3.71-(col-.5)*pitch:-.09-(col-5-.5)*pitch,y=.28+4*.57+.04;
   function part(m,px,py,pz,sx,sy,sz){const o=new THREE.Mesh(new THREE.BoxGeometry(sx,sy,sz),m);o.position.set(px,py,pz);group.add(o)}
   part(blue,x,y,mid,w,.025,depth);part(blue,x,y+.10,back,w,.20,.025);for(const side of [-1,1])part(blue,x+side*(w/2-.012),y+.10,mid,.024,.20,depth);part(blue,x,y+.035,front,w,.07,.025);part(label,x,y+.05,front-.017,w*.75,.025,.01);
   const box=new THREE.Mesh(new THREE.BoxGeometry(w,.20,depth),hit);box.position.set(x,y+.10,mid);box.userData.location={level:4,column:col,row:1};group.add(box);
