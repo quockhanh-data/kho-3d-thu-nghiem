@@ -438,5 +438,45 @@
     "level": "3",
     "bin": "11",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0249",
+    "name": "Lò xo đầu chặn cuộn chỉ ngang thoi dệt - Z4F-00384A SPRING RING D1,2/D34,8 Z4F-00384B",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0259",
+    "name": "Past bắt đầu dù ngắn Z2U-02501 (Z2U-02501B) BEARING BLOCK REAR",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0326",
+    "name": "Đế lắp cần bù FLEXIBLE SPRING SEPERATOR DOWN 20 Z3U-02598",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0142",
+    "name": "Đế nhựa lắp tay thoi (Z3C-03794C).bát lắp tay thoi INSERTION FINGER MOUNTING SUPPORT",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0250",
+    "name": "Nắp chụp bánh xe lưng thoi - dệt RX6- Z4U-02433 COVERING",
+    "rack": "KỆ L DỆT",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1"
   }
 ]
