@@ -1033,5 +1033,149 @@
     "face": "T",
     "bin": "14",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0581",
+    "name": "Tấm định vị Z4A-05854 ECCENTRIC SUPPORT",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0546",
+    "name": "Puly đai răng (puli dẫn) Z3T-04340 DRIVE PULLEY",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0580",
+    "name": "Trục định vị Z4A-05852 SHOULDER PIN",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0548",
+    "name": "Puli đai răng 8M-20 T=48 AASZ-01188",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0579",
+    "name": "Cần điều chỉnh Z4A-05833 REAR HOSE BRACKET",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0549",
+    "name": "Xích đôi RS12B-2 3/4 x 7/16 x 1238,25 AATK-01176",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0578",
+    "name": "Thanh trượt BGCX25BE L=750 ALLS-01110",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0551",
+    "name": "Puly đai răng Z3T-04316 HTD 8M 44 47",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0577",
+    "name": "Motor AC-SERVO MOTOR 8LSA43 2200 rpm 3,5 Nm ARST-01200",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0552",
+    "name": "Căn lăn dẫn đai Z3R-10877 BELT DRIVE ROLL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0576",
+    "name": "Puli đai răng liền trục Z3R-10750A GEAR SHAFT HTD 5M 18",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0553",
+    "name": "Lò xo nén OU D20 x 30 WIRE D2 ATFD-01129",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0575",
+    "name": "Đai ốc định vị chân định hình ANUD-01026 WING NUTS CWN.32 FP-M6",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0554",
+    "name": "Lò xo quay D3/D40/30,6 Z4F-00543",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0574",
+    "name": "Miếng kẹp chân định hình Z4D-00626 SHIM PLATE",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0555",
+    "name": "Lò xo quay D3/D40/30,6 Z4F-00544",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "8",
+    "binRow": "2"
   }
 ]
