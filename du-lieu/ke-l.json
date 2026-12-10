@@ -326,5 +326,117 @@
     "level": "3",
     "bin": "6",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0381",
+    "name": "Vòng đệm bánh xe lưng thoi máy dệt RX6 (SEALING WASHER) Z4R-10376A",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0288",
+    "name": "vòng đệm chặn lò xo đầu dù dài - Z4R-13022 SUPPORT DISC (long đền chặn lò xo đầu dù dài) RX6",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0387",
+    "name": "Rơ le nhiệt (7-10)",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0275",
+    "name": "Bánh xe căng mành XBD",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0232",
+    "name": "bánh xe nhựa căng mành dệt RX 6 - Z4U- 00053F SPREADER ROLL",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0376",
+    "name": "Rơ le nhiệt 6-10A",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0271",
+    "name": "Rơ le nhiệt 7-10A LG",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0384",
+    "name": "Rơ le nhiệt (6-9)",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0385",
+    "name": "Rơ le nhiệt (4-6)",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0111",
+    "name": "Nỉ thắng thoi x3-Má thắng ( Z4C-04893)- 4CA 1967 - BRAKE LINING WITH ADHESIVE TAPE 15 X 5.5 X 80",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0383",
+    "name": "Rơ le nhiệt (1,6-2,5)",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0171",
+    "name": "Con lăn dẫn go Z4C-05484 / Z4U-00010B RETURN PULLEY",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0267",
+    "name": "Rơ le nhiệt 1A-1,6A",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0172",
+    "name": "Nắp bánh xe lưng thoi (Z4U - 02433,XBD)",
+    "rack": "KỆ L DỆT",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2"
   }
 ]
