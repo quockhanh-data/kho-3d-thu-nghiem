@@ -1177,5 +1177,149 @@
     "face": "T",
     "bin": "8",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0573",
+    "name": "Miếng kẹp 2 chân định hình CLAMP CONICAL 2",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0556",
+    "name": "Motor HGT 0,25 kW 391/min BG 63 ARDS-01493",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0572",
+    "name": "Miếng kẹp 1 chân định hình Z3A-05548A CLAMP CONICAL 1",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0557",
+    "name": "Đĩa xích dây xích từ Z3T-03801A CHAIN WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0571",
+    "name": "Mang xông AVSS-01168 CLAMPING SET D25/35 x 36",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0558",
+    "name": "Puli đai răng HTD 8M Z34 B30 Z4T-05786",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0570",
+    "name": "Bộ motor hộp số cụm định hình đầu đáy bao VYC-01324",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0559",
+    "name": "Thanh nhựa trượt xích từ 3 CHAIN GUIDE AT THE TOP 3",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0569",
+    "name": "Bạc dẫn Z4B-00815A FLOATING BUSH",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0560",
+    "name": "Thanh nhựa trượt xích từ 2 Z3C-04977A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0568",
+    "name": "Ổ bạc trượt Z3A-04902B ALUMINIUM BEARING BLOCK",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0561",
+    "name": "Puli đai thép Z1C-04729A DEFLECTION WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0567",
+    "name": "Họng khí Z3W-10215B / Z3W-10215A HOOD",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0562",
+    "name": "Đĩa xích cụm xích từ Z4T-03651A CHAIN WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0565",
+    "name": "Miệng dẫn khí nóng Z2W-10256A HOT AIR INJECTOR",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0564",
+    "name": "Puli Z4A-06435 BELT PULLEY CURVED",
+    "rack": "KỆ G BẾ BAO",
+    "level": "2",
+    "face": "T",
+    "bin": "16",
+    "binRow": "2"
   }
 ]
