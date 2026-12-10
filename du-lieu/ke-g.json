@@ -1321,5 +1321,140 @@
     "face": "T",
     "bin": "16",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0630",
+    "name": "Bánh răng Z3T-03489A GEAR WHEEL",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0629",
+    "name": "Trục nối truyền động chính Lz=680 La=330 FlanschD=90 ATWG-01041",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0583",
+    "name": "Nắp bít Z4U-02756A NOZZLE SCREWED",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0628",
+    "name": "Trục nối truyền động chính Lz=3520 La=130 FlanschD=90",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0584",
+    "name": "Khớp liên kết Z3U-02578 ENLACEMENT JOINT",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0627",
+    "name": "Khớp nối SHAFT CLUTCH D1/D2 40/28 AAKW-01095",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0585",
+    "name": "Nối xoay Z3A-05600A PIVOT JOINT",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0626",
+    "name": "Đầu định vị puli đai răng TAPER LOCK CLAMPING BUSH 2012 ID35",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0586",
+    "name": "Khối trượt Z4I-11659 SLIDE BLOCK",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0625",
+    "name": "Motor servo chính 8LSC57 3000 rpm 22,75 Nm ARST-01199 ARST-01110",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0587",
+    "name": "Puly đai răng AT10 Z28 Z3T-04850A",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0624",
+    "name": "Bạc cao su giảm chấn 10x22x17",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0588",
+    "name": "Bánh xe căng đai ROLE2",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0622",
+    "name": "Đèn tầng cảnh báo đỏ xanh XVGB2ST",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0589",
+    "name": "Lò xo OU D4,41 x 31,8 EXTENSION SPRING TFZ-1031",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "8",
+    "binRow": "2"
   }
 ]
