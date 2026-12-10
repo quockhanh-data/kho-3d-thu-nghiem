@@ -1456,5 +1456,149 @@
     "face": "T",
     "bin": "8",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0616",
+    "name": "Bạc cao su giảm chấn pít tông thổi khí nóng AZBZ-01095",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0590",
+    "name": "Motor HGT 1,35 kW 225/min BG 80 ARDS-01722",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0613",
+    "name": "Phe trong phốt 12 x 18 x 3 LOCKING RING J22",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0591",
+    "name": "Motor AC-SERVO 8LSC66 2200 rpm ARST-01197",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0611",
+    "name": "Bánh xe PU dẫn đai F1-35 dẫn bao sau dán đầu đáy Z4C-04851",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0592",
+    "name": "Hộp GT AAGP-00016 PLANETARY GEAR I=3,0 Mmax=450 Nm",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0610",
+    "name": "Sin SEEGER SNAP RING SB 62 AVSR-03026",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0593",
+    "name": "Bạc nhựa bộ đột lỗ D20 x D24 x 30 ALGL-01336",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0609",
+    "name": "Puli đai răng HTD 8M 36 30 Z4T-06060",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0594",
+    "name": "Lò xo bộ thổi khí ATFZ-01056 OU D18 x 80",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0600",
+    "name": "Lò xo kéo OU D17,5 x 73,9 ATFZ-01110",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0595",
+    "name": "Thanh dẫn hướng đai Z2C-05043A BELT GUIDE",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0599",
+    "name": "Van thổi khí IONISIERSTAB AIVI-01041",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0596",
+    "name": "Khung carbon Z2D-00387 TAPPER",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0598",
+    "name": "Khung thổi khí cắt bao dưới Z0W-10285C",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0597",
+    "name": "Khung thổi khí cắt bao trên Z0W-10284 Z0W-10284C",
+    "rack": "KỆ G BẾ BAO",
+    "level": "3",
+    "face": "T",
+    "bin": "16",
+    "binRow": "2"
   }
 ]
