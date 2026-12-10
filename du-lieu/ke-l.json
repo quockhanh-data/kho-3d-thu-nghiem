@@ -277,15 +277,7 @@
     "rack": "KỆ L DỆT",
     "level": "3",
     "bin": "1",
-    "binRow": "1",
-    "extraLocations": [
-      {
-        "rack": "KỆ L DỆT",
-        "level": "3",
-        "bin": "1",
-        "binRow": "2"
-      }
-    ]
+    "binRow": "2"
   },
   {
     "code": "09TBP-DE0419",
