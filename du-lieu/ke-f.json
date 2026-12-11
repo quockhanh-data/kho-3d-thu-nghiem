@@ -592,5 +592,203 @@
     "face": "P",
     "bin": "23",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0298",
+    "name": "Khởi động từ 40A-24V AC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0349",
+    "name": "Rơle 14 chân dẹp trung gian 24V DC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0299",
+    "name": "Khởi động từ 40A-24V DC LS",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0348",
+    "name": "Rơle 14 chân dẹp trung gian 220V AC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0300",
+    "name": "Khởi động từ 32A 24VAC LS",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0347",
+    "name": "Rơle 5 chân 24V DC RSSS113024 (PX2)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0301",
+    "name": "Khởi động từ LC1-D38 BL 24VCD",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0346",
+    "name": "Rơle 8 chân 24V DC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0302",
+    "name": "Khởi động từ LC1D 18B7",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0345",
+    "name": "Rơle 14 chân 24V DC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0303",
+    "name": "Khởi động từ LC1D 25B7",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0341",
+    "name": "Rơle cơ Tạo sợi 220V (on delay 30S)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0305",
+    "name": "Rơle nhiệt 0,6A-1A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0339",
+    "name": "Rơle thời gian ANLY AH3-NA (AC220~240V 50/60HZ)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0307",
+    "name": "Rơle nhiệt 1.6-2.5A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0337",
+    "name": "Rơle thời gian AT8PMN 220VAC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0308",
+    "name": "Rơle nhiệt 2.5-4A (AERT-01069)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0336",
+    "name": "Rơle thời gian OMROM TIMER DH48S-S AC220V",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0309",
+    "name": "Rơle nhiệt 4-6A LG",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0335",
+    "name": "Rơle thời gian 0,1sec-100h 12-240V AC/DC AERG-01076",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0310",
+    "name": "Rơle nhiệt 6-9A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0334",
+    "name": "Rơle thời gian ON DELAY RELAY (SH3 series 250VAC/5A) 5 SEC (5 giây)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "11",
+    "binRow": "2"
   }
 ]
