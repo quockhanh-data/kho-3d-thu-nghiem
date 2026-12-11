@@ -1,5 +1,5 @@
-import {taoHopE3} from './mo-hinh-ke/ke-e.js?v=e3-2';
-import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=e3-2';
+import {taoHopE3} from './mo-hinh-ke/ke-e.js?v=e3-facing-1';
+import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=e3-facing-1';
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=6';
@@ -11,7 +11,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=fp2-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=e3-2';
+import {taoKeHang} from './ke-hang.js?v=e3-facing-1';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -430,7 +430,7 @@ function getApproachCandidates(r,item,boxPos=null,off=0.55){
     const tx=boxPos?Math.max(r.x-hx+0.35,Math.min(r.x+hx-0.35,boxPos.x)):r.x;
     const front={x:tx,z:r.z+hz+off,nx:0,nz:1};
     const back={x:tx,z:r.z-hz-off,nx:0,nz:-1};
-    if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
+    if(r.id==='E01' && levelNumber(item?.level)===3)faces.push(back);else if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
     ends.push({x:r.x-hx-off,z:r.z,nx:-1,nz:0},{x:r.x+hx+off,z:r.z,nx:1,nz:0});
   }
   return{faces,ends};
