@@ -97,5 +97,113 @@
     "face": "P",
     "bin": "11",
     "binRow": "1"
+  },
+  {
+    "code": "09TBD0409",
+    "name": "Cuộn coil solenoil 24V",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0410",
+    "name": "Cuộn hút (cuộn coil) 9013TE80NC57-Type 778-AC 230V 50Hz 18VA ED 100% DN 8-3/8\" P 1÷10 bar",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0411",
+    "name": "Cuộn coil NO, NC 1a1b (32A)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0413",
+    "name": "Cuộn coil của van silenoi máy IN ReMak (DC24V 1.6W) CPV15B-050",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0414",
+    "name": "Cuộn coil của bộ châm silicon (máy dệt RX6) JVL ZCD 0-1.6Mpa DC24v",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0415",
+    "name": "Cuộn coil: GDV14024CY (21AK2KV55-ORW) AZFK-01465 FILLING VALVE",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0416",
+    "name": "Cuộn coil ( vn solenoid GDV14024CY 24VDC/14W)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0417",
+    "name": "Đế gắn cuộn coil Festo VABW-B10-25-G12-6-P53",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0418",
+    "name": "Đầu bịt cuộn coil Festo VABB-B10-25-A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0419",
+    "name": "Giắc cắm cuộn coil Festo MSSD-EB",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0420",
+    "name": "Giắc kết nối cuộn coil (FESTO VAVE-L1-1VR8-LP E613 12/24VDC)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "22",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0421",
+    "name": "Giắc cắm cuộn coil van góc Van Plug Murr 7000-29961-0000000",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "23",
+    "binRow": "1"
   }
 ]
