@@ -394,5 +394,203 @@
     "face": "P",
     "bin": "11",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0362.1",
+    "name": "Đế cắm (rơle) relay 8 chân tròn PS08 Autonics",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0384.1",
+    "name": "Relay SSR (1 pha) solid-state relay KSIM380D10-L",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0363",
+    "name": "Rơle điện ( AERE - 01048) SAFTY RELAY",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0384",
+    "name": "relay SSR-40.DA (1 pha)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0364",
+    "name": "Rơle 8 chân dẹp bán dẫn G2R-2-DC24",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0383",
+    "name": "Rơle an toàn phoenix contact PSR-ESD-30 (Input 24VDC, Output 250Vdc/24Vdc 6A)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0365",
+    "name": "Rơle an toàn Pilez máy dệt, model: PNOZs1C24VDC 2n/o (XBD)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0381",
+    "name": "Rơle chính áp SOLID-STATE RELAY 2-pole 75A 42-600V AC (AERO-01058)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0366",
+    "name": "Rơle Phoenix Contact Relay 24VDC 8-10A/250V",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0380",
+    "name": "Bộ Rơle (Đế + rơ le) Phonenix contact 29 61 192 / 29 00 93 1 RIF-1-BPT/2x21",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0367",
+    "name": "Rơle (relay) PN 29 61 192 PHONENIX CONTACT - dệt RX 6",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0379",
+    "name": "Rơle 500V/25A - AERO-01019 or ERO-1019 SOLID-STATE-RELAY 500V/25A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0368",
+    "name": "Rơle (relay) TRS 24VDC 1CO PN 112277000 (RSS113024) WEIDMULLER",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0378",
+    "name": "Rơle điều khiển nhiệt cụm khí nóng SOLID-STATE-RELAY 60A (AERO-01054), 1 Phase, SSR",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0369",
+    "name": "Rơle an toàn OMRON G9SE-201 AERE-01071 SAFETY RELAY DC24 2 NO/1 AUXILIARY (rx6.1 Pro)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0377",
+    "name": "Rơle (SoLid-state-Relay 1-pol, 30A 600VAC) AERO-01059",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0370",
+    "name": "Rơle 8 chân bán dẫn 24V DC 10A/250AC Phoenix Contact Relay (AERC-01037)IDM-YCAE-156 RELAY",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0376",
+    "name": "Rơle bảo vệ quá nhiệt bộ gia nhiệt nước TEMPLUS (AZEK-01315)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "21",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0371",
+    "name": "Rơle 8 chân AERT-01072",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "22",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0375",
+    "name": "Bộ điều khiển an toàn 20E,4A, 24 VDC (AERE-01038)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "22",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0372",
+    "name": "Đèn tín hiệu rơle 24V AC/DV (for 2-pole relay) AESZ-01076 SUPPRESSOR MODUL VARISTOR",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "23",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0373",
+    "name": "Rơle bảo vệ mất pha máy chiller ANLY APR-4S ( 3-PHASE SEQUENCE PROTECTION RELAY)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "23",
+    "binRow": "2"
   }
 ]
