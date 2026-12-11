@@ -9,7 +9,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=gt1-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=gt3-1';
+import {taoKeHang} from './ke-hang.js?v=fp1-empty-1';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -95,7 +95,7 @@ taoHopKeL({THREE,group:rackL,mat});
 doubleBinsRacks.push(
   rack(-1.695,-40.80,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,empty:true}),
   rack(-1.695,-37.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,emptyGround:true,customGP1:true}),
-  rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,emptyGround:true})
+  rack(-1.695,-34.00,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:5,baseY:.15,postH:3.05,topY:3.00,emptyGround:true,emptyFP1:true})
 );
 taoHopHP4({THREE,group:rackRegistry[18],mat});
 const rackG=rackRegistry[19];taoHopGP1({THREE,group:rackG,mat});taoHopGP2({THREE,group:rackG,mat});taoHopGP3({THREE,group:rackG,mat});taoHopGT1({THREE,group:rackG,mat});taoHopGT2({THREE,group:rackG,mat});taoHopGT3({THREE,group:rackG,mat});
