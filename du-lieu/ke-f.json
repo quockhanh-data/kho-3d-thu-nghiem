@@ -934,5 +934,203 @@
     "face": "T",
     "bin": "19",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0243",
+    "name": "Đế bộ nút nhấn ON AEBU-01047 PUSHBUTON BOTTOM PART AEBU-01015, ZB4BZ141",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0297",
+    "name": "Khởi động từ 24V DC 11kW (CONTACTOR D- SERES) AESK-01059",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0244",
+    "name": "Đế bộ nút nhấn OFF AEBU-01016 PUSHBUTON BOTTOM PART",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0296",
+    "name": "Khởi động từ 24V DC 7,5kW (CONTACTOR D -SERES) AESK-01058",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0245",
+    "name": "Nút nhấn nhả có đèn báo màu trắng phi 22 XA2EA11",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0295",
+    "name": "Khởi động từ LC1D12BD (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0246",
+    "name": "Đế nút nhấn ZB4BZ102",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0294",
+    "name": "Khởi động từ Schneider 24VDC-LC1D25 BL",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0247",
+    "name": "Đế nút nhấn + tiếp điển No ZB4BZ101",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0293",
+    "name": "Khởi động từ Schneider 24VDC-LC1D18 BL",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0248",
+    "name": "Nút nhấn Stop khẩn cấp phi 22",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0292",
+    "name": "Khởi động từ Schneider 24VDC-LC1D09 BL",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0249",
+    "name": "Nút nhấn đen máy in FOR DAH",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0291",
+    "name": "Khởi động từ LC1D32M7 Schneider 220v",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0250",
+    "name": "Nút nhấn màu xanh máy in FOR DAH",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0290",
+    "name": "Khởi động từ LC1 D95M7(AESK-01071)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0251",
+    "name": "Nút nhấn vàng máy in FOR DAH",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0289",
+    "name": "Khởi động từ LG GMC-100. 220V",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0252",
+    "name": "Nút nhấn đỏ máy in FOR DAH",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0288",
+    "name": "Khởi động từ SCHNEIDER LC1D25M7-25A - 220vac",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0254",
+    "name": "Nút nhấn màu xanh phi 22",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0287",
+    "name": "Khởi động từ 80A/220W",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "11",
+    "binRow": "2"
   }
 ]
