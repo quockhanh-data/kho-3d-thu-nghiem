@@ -1,0 +1,14 @@
+// E3: 12 cột từ cửa đến giữa kệ; mỗi cột có hộp trên và dưới.
+export function taoHopE3({THREE,group,mat}){
+ const blue=mat('#536ac2'),green=mat('#b7d99d'),yellow=mat('#e5d18c');
+ const hitMat=new THREE.MeshStandardMaterial({transparent:true,opacity:0,depthWrite:false});
+ const pitch=3.92/12,width=pitch-.012,front=.47,back=-.32,depth=front-back,mid=(front+back)/2,base=.28+3*.57+.075;
+ for(let col=1;col<=12;col++)for(let row=1;row<=2;row++){
+  const x=4.01-(col-.5)*pitch,y=base+(2-row)*.22;
+  function part(m,x,y,z,w,h,d){const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m);o.position.set(x,y,z);group.add(o)}
+  part(blue,x,y,mid,width,.03,depth);part(blue,x,y+.09,back,width,.18,.025);
+  for(const side of [-1,1])part(blue,x+side*(width/2-.012),y+.09,mid,.024,.18,depth);
+  part(blue,x,y+.035,front,width,.07,.025);part(row===1&&col<=5?green:yellow,x,y+.045,front+.016,width*.78,.026,.008);
+  const box=new THREE.Mesh(new THREE.BoxGeometry(width,.18,depth),hitMat);box.position.set(x,y+.09,mid);box.userData.location={level:3,column:col,row};group.add(box);
+ }
+}

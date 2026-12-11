@@ -1,4 +1,5 @@
-import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=ke-e-start-1';
+import {taoHopE3} from './mo-hinh-ke/ke-e.js?v=e3-1';
+import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=e3-1';
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=6';
@@ -10,7 +11,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=fp2-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=ke-e-start-1';
+import {taoKeHang} from './ke-hang.js?v=e3-1';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -106,6 +107,7 @@ const rackK=rack(7.35,-37.55,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,r
 // Các chi tiết giống nhau được vẽ theo nhóm để phù hợp cả điện thoại.
 taoHopKeK({THREE,group:rackK,mat,drawerWhite,drawerLabel,binMat});
 taoKhayKeI({THREE,group:rackI,mat});
+taoHopE3({THREE,group:rackE,mat});
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
 // Thùng trang trí ở các tầng E0–E2; chưa gán vật tư.
 for(const [x,level,w,h,d] of [[-2.9,0,.70,.34,.62],[.2,1,.82,.38,.68],[2.8,2,.72,.35,.60]]){const carton=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),boxMat);carton.position.set(x,.28+level*.57+.05+h/2,0);carton.castShadow=true;carton.receiveShadow=true;rackE.add(carton)}
@@ -735,7 +737,7 @@ function showItem(item){
     }else{
       toast(r.id==='A01'?'Chưa đủ vị trí: hãy nhập tầng 1–3, cột 1–13 và hộp 1–4.':'Chưa đủ vị trí của kệ nhỏ.');
     }
-  }else if(['C04','I01','X01','B07','L01','C02','C03'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[0,1,2,3,4,5]).includes(levelNumber(item.level))){
+  }else if(['C04','E01','I01','X01','B07','L01','C02','C03'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[0,1,2,3,4,5]).includes(levelNumber(item.level))){
     matchedBox=findPickBox(r,item);
     if(matchedBox){highlightMatchedBox(matchedBox);toast(`Đến ${locationText(item)}`)}
     else toast(`Chưa đủ thông tin tầng, cột hoặc hộp của kệ ${rackDisplay(r.id)}.`);

@@ -1,0 +1,194 @@
+[
+  {
+    "code": "09TBD0137",
+    "name": "CB chỉnh dòng Schneider GV2ME21 (17-23A) 9kW",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0184",
+    "name": "Cầu chì sứ vuông 35A AECN-01044 NH-FUSE INSERT",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0138",
+    "name": "CB chỉnh dòng Schneider 3p- GV2ME20 (13-18A) 7.5kW",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0183",
+    "name": "Cầu chì sứ vuông 25A AECN-01009 NH-FUSE INSERT",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0139",
+    "name": "CB bảo vệ qua dòng Schneider 3P-GV2ME20",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0182",
+    "name": "Cầu chì sứ vuông 50A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0140",
+    "name": "CB báo vệ quá dòng Schneider 3P-GV2ME22 - (20-25A)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0181",
+    "name": "Cầu chì sứ vuông 35A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0141",
+    "name": "CB chỉnh dòng Schneider 3P- GV2ME10 2.2kW 4-6.3A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0179",
+    "name": "Cầu chì sứ vuông 20A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0142",
+    "name": "CB bảo vệ động cơ GV2ME06 1-1.6A (động cơ từ 0.12 kW đến 0.55 kW)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0178",
+    "name": "Cầu chì sứ vuông 16A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0143",
+    "name": "Tiếp điểm phụ công tắc 3 pha schneider GVAE11",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0177",
+    "name": "Cầu chì sứ vuông 10A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0144",
+    "name": "Cầu chì thủy tinh 1A (phi 2*20mm) AECG-01002",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0176",
+    "name": "Cầu chì sứ tròn 32A (FUSE D22x58mm)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0145",
+    "name": "Cầu chì thủy tinh 2A (phi 2*20mm)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0175",
+    "name": "Cầu chì sứ tròn 20A (FUSE D22x58mm)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0146",
+    "name": "Cầu chì thủy tinh 4A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0172",
+    "name": "Cầu chì sứ tròn 12A (FUSE D22x58mm)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0147",
+    "name": "Cầu chì thủy tinh 5A (phi 6*30)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0171",
+    "name": "Cầu chì sứ tròn 63A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0148",
+    "name": "Cầu chì 6A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0170",
+    "name": "Cầu chì sứ tròn 50A lớn",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2"
+  }
+]
