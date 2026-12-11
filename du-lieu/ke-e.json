@@ -454,5 +454,133 @@
     "level": "4",
     "bin": "7",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0107",
+    "name": "CB tép 63A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0130",
+    "name": "Cầu dao bảo vệ động cơ 0,25-0,4A (MOTOR CIRCUIT BREAKER) AEUK-01024 (EUK-1024)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0108",
+    "name": "CB 3 Pha 63A panasonic",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0129",
+    "name": "Cầu dao bảo vệ động cơ 0,4-0,63 (MOTOR CIRCUIT BREAKER) AEUK-01025 (EUK-1025)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0109",
+    "name": "CB 3 pha 40A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0128",
+    "name": "CB cốc 30A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0112",
+    "name": "CB 2 Pha 32A panasonic",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0127",
+    "name": "CB cốc 20A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0113",
+    "name": "CB 3 pha 32A panasonic",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0126",
+    "name": "CB tép 50A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0118",
+    "name": "CB 3 pha 20A panasonic",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0125",
+    "name": "CB tép 32A panansonic",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0120",
+    "name": "CB LS tép 10A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0124",
+    "name": "CB tép 20A panasonic",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0121",
+    "name": "CB tép 16A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0122",
+    "name": "CB tép 10A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "2"
   }
 ]
