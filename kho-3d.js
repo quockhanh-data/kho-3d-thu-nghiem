@@ -1,4 +1,4 @@
-import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=fp1-restore-1';
+import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=ke-e-start-1';
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=6';
@@ -10,7 +10,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=fp2-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=fp1-restore-1';
+import {taoKeHang} from './ke-hang.js?v=ke-e-start-1';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -107,6 +107,8 @@ const rackK=rack(7.35,-37.55,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,r
 taoHopKeK({THREE,group:rackK,mat,drawerWhite,drawerLabel,binMat});
 taoKhayKeI({THREE,group:rackI,mat});
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
+// Thùng trang trí ở các tầng E0–E2; chưa gán vật tư.
+for(const [x,level,w,h,d] of [[-2.9,0,.70,.34,.62],[.2,1,.82,.38,.68],[2.8,2,.72,.35,.60]]){const carton=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),boxMat);carton.position.set(x,.28+level*.57+.05+h/2,0);carton.castShadow=true;carton.receiveShadow=true;rackE.add(carton)}
 demoDrawers.scale.y=1.45;rackRegistry[1].scale.y=1.45;rackRegistry[2].scale.y=1.45;rackDD.scale.y=1.45;rackV.scale.y=1.45;rackM.scale.y=1.45;rackL.scale.y=1.45;rackK.scale.y=1.45;rackE.scale.y=1.45;rackI.scale.y=1.45;for(const g of doubleBinsRacks)g.scale.y=1.45;scene.traverse(o=>{if(o.isMesh&&o.material===wallMat){o.position.y*=1.45;o.scale.y*=1.45}});
 // Nhãn tầng cho các kệ đặt sát tường hoặc vách ngăn; số bắt đầu từ tầng dưới cùng.
 function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1,start=1){
