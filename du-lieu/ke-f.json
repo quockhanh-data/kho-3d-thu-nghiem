@@ -205,5 +205,176 @@
     "face": "P",
     "bin": "22",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0350",
+    "name": "Rơle 8 chân dẹp trung gian 24V DC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0397",
+    "name": "Van điện từ 1 đầu (solenoi 24VDC)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0396",
+    "name": "Van điện từ VICKERS D-02 101728 Solenoid Valve Coil 220V/50Hz 0.22A 240V/60Hz 0.20A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0352",
+    "name": "Rơle trung gian 14C -24VAC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0395",
+    "name": "Nhôm tản nhiệt relay SSR 110*100*80mm",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0353",
+    "name": "Rơle 8 chân dẹp trung gian 24V AC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0394",
+    "name": "SSR 3pha 40A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0393SC",
+    "name": "Biến áp 220V/20V - 5A (tủ báo cháy tđ pccc)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0355",
+    "name": "Rơle 8 chân 220V/6A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0356",
+    "name": "Rơle nhiệt 14P ->220V",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0392",
+    "name": "Biến trở 1k",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0391",
+    "name": "Biến trở 5K (loại tốt)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0358",
+    "name": "Rơle 8 chân tròn trung gian 220V-10A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0390",
+    "name": "Biến trở 10K (loại tốt)-tỉ lệ 10:1",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0360",
+    "name": "Đế rơle 8 chân vuông (AERS-01020)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0387",
+    "name": "Rơle SSR-80 VA",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0361",
+    "name": "Đế rơle 14 chân vuông",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0362",
+    "name": "Đế rơle 8 chân tròn",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0385",
+    "name": "Rơle cóc (dao cắt máy may)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "12",
+    "binRow": "2"
   }
 ]
