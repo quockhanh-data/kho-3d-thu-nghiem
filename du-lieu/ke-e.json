@@ -190,5 +190,157 @@
     "level": "3",
     "bin": "12",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0149",
+    "name": "Cầu chì thủy tinh 10A (phi 6*30)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0169",
+    "name": "Đế cầu chì sứ 50A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0150",
+    "name": "Cầu chì thủy tinh 20A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0168",
+    "name": "Cầu chì sứ 40A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0151",
+    "name": "Cầu chì 16 A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0152",
+    "name": "Cầu chì 8A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0167",
+    "name": "Cầu chì tròn 20A lớn",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0153",
+    "name": "Hộp cầu chì dạng dây 5 x 20",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0165",
+    "name": "Cầu chì sứ tròn 10A D10x38",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0154",
+    "name": "Hộp cầu chì dạng dây 6 x 30",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0164",
+    "name": "Cầu chì sứ tròn 50A 10x38",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0156",
+    "name": "Cầu chì sứ 4A tròn D10x38mm",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0163",
+    "name": "Cầu chì 40 A tròn D10x38mm",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0157",
+    "name": "Cầu chì sứ 6A tròn D10x38mm",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0162",
+    "name": "Cầu chì sứ 32A (tròn phi 10xL38)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0158",
+    "name": "Cầu chì sứ 8A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0161",
+    "name": "Cầu chì sứ 15A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0159",
+    "name": "Cầu chì sứ tròn 25A 10x38mm",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0160",
+    "name": "Cầu chì sứ 20A tròn 10x38mm",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2"
   }
 ]
