@@ -790,5 +790,149 @@
     "face": "T",
     "bin": "11",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0311",
+    "name": "Rơle nhiệt 6-10A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0333",
+    "name": "Rơle thời gian AH3-3-220V-60S",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0312",
+    "name": "Rơle nhiệt 7-10A LG",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0332",
+    "name": "Rơle thời gian REXL4TMP7",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0313",
+    "name": "Rơle nhiệt 5.5-8A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0331",
+    "name": "Rơle thời gian (chiller X4)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0314",
+    "name": "Rơle nhiệt 9-13A (AERT-01073)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0326",
+    "name": "RELAY bảo vệ mất pha nguồn 3 pha RM22TR31",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0316",
+    "name": "Rơle nhiệt 12-18A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0325",
+    "name": "Rơle nhiệt 0,25-0,4A (MOTOR CIRCUIT BREAKER) AEUK-01024 (EUK-1024)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0318",
+    "name": "Rơle nhiệt 16-24A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0324",
+    "name": "Rơle nhiệt 54-75A LS",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0320",
+    "name": "Rơle nhiệt 18-25A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0323",
+    "name": "Rơle nhiệt 43-65A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0321",
+    "name": "Rơle nhiệt 23-32A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0322",
+    "name": "Rơle nhiệt 32-50A LS",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "1",
+    "face": "T",
+    "bin": "19",
+    "binRow": "2"
   }
 ]
