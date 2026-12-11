@@ -11,6 +11,7 @@ export function khoiTaoTuongTacHop({
   rackV,
   rackL,
   rackG,
+  rackF,
   getItems,
   rackId,
   levelNumber,
@@ -95,6 +96,7 @@ export function khoiTaoTuongTacHop({
       ...rackV.children,
       ...rackL.children,
       ...rackG.children,
+      ...rackF.children,
     ].filter(o => o.userData.location);
 
     const hit = ray.intersectObjects(boxes, false)[0];
@@ -106,20 +108,21 @@ export function khoiTaoTuongTacHop({
     const isX = hit.object.parent === rackX;
     const isV = hit.object.parent === rackV;
     const isL = hit.object.parent === rackL;
+    const isF = hit.object.parent === rackF;
     const isG = hit.object.parent === rackG;
     const isSmall = hit.object.parent === smallRack;
-    const row = (isK || isI || isX || isV || isL || isG) ? pos.row : 5 - pos.row;
-    const targetRack = isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isG ? 'C02' : isSmall ? 'X02' : 'A01';
+    const row = (isK || isI || isX || isV || isL || isG || isF) ? pos.row : 5 - pos.row;
+    const targetRack = isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : 'A01';
 
     const matches = getItems().filter(i => (
       (rackId(i.rack) === targetRack
-        && (!isG || !pos.face || String(i.face || "P").toUpperCase() === pos.face)
+        && (!(isG || isF) || !pos.face || String(i.face || "P").toUpperCase() === pos.face)
         && levelNumber(i.level) === pos.level
         && Number(i.bin) === pos.column
         && (isK && pos.level === 4 ? i.binRow === row : Number(i.binRow) === row))
       || (!isSmall && Array.isArray(i.extraLocations) && i.extraLocations.some(l => (
         rackId(l.rack) === targetRack
-        && (!isG || !pos.face || String(l.face || "P").toUpperCase() === pos.face)
+        && (!(isG || isF) || !pos.face || String(l.face || "P").toUpperCase() === pos.face)
         && levelNumber(l.level) === pos.level
         && Number(l.bin) === pos.column
         && Number(l.binRow) === row
@@ -137,6 +140,8 @@ export function khoiTaoTuongTacHop({
       ? `KỆ K THIẾT BỊ ĐIỆN · K${pos.level}`
       : isI
         ? `KỆ I THIẾT BỊ ĐIỆN · I${pos.level}`
+        : isF
+          ? `KỆ F THIẾT BỊ ĐIỆN · F${pos.face || "P"}${pos.level}`
         : isG
           ? `KỆ G BẾ BAO · G${pos.face || "P"}${pos.level}`
         : isL

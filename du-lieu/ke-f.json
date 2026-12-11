@@ -1,0 +1,101 @@
+[
+  {
+    "code": "09TBD0398",
+    "name": "Van điện từ 220V (Van solenoi 4V21008A) 1 đầu",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0399",
+    "name": "Van điện từ solenoid 2 đầu 220VAC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0400",
+    "name": "Van điện từ - Solenoid valve VUVG-B14-B52-ZT-F-1P3",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0401",
+    "name": "Van điện từ FC81-674#02 mấy nén khí kobelco",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0402",
+    "name": "Van điện từ (đk nước) APVE-01223 (3/2 WAY VALVE - MAGNET VALVE 230V 50/60Hz) - 00178676",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0403",
+    "name": "Cuộn hút của van điện từ 6012 DN 00552283 Burkert",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0404",
+    "name": "Cuộn hút của van điện từ 6012 DN 00552286 Burkert",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0405",
+    "name": "Van điện từ cấp dung môi (18-Solenoid valve for solvent supply)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0406",
+    "name": "Cuộn coil van thủy lực cụm thu cuộn (coil 24v Duplomatic)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0407",
+    "name": "cuộn coil 3-PORT/2-WAY VALVE 230V 50/60Hz APVE-01251",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0408",
+    "name": "Cuộn Coil máy nén khí (Kobelco AG37A-H) 4628Y0V12. 0-15 bar AC . LBA 230-50. 10VA ED100",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "P",
+    "bin": "11",
+    "binRow": "1"
+  }
+]
