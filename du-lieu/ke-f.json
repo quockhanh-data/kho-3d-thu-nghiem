@@ -1330,5 +1330,419 @@
     "face": "T",
     "bin": "22",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0185",
+    "name": "Cầu chì sứ vuông 63A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0242",
+    "name": "Đèn tín hiệu cho bộ nút nhấn 24V AC/DC AEBU-01026 màu đỏ Nút nhấn nhả phi 22 XA2EA42 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0186",
+    "name": "Cầu chì sứ tròn 100A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0241",
+    "name": "Đèn tín hiệu cho bộ nút nhấn 24V AC/DC AEBU-01027 Nút nhấn có đèn phi 22 màu cam XA2EW35B1 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0187",
+    "name": "Cầu chì sứ vuông 80A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0240",
+    "name": "Đèn tín hiệu màu xanh cho bộ nút nhấn phi 22/24V AC/DC (AEBU-01028 XA2EW33B1 SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0188",
+    "name": "Cầu chì sứ vuông 125A AECN-01000 NH-FUSE INSERT",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0239",
+    "name": "Đèn tín hiệu cho bộ nút nhấn AEBU-01045 LAMP SOCKET WHITE LED",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0189",
+    "name": "Cầu chì sứ vuông 160A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0238",
+    "name": "Nút nhấn STOP AEBF-01017/AEBP-01017 - MUSHROOM PUSHBUTON red / D40mm / detent",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0190",
+    "name": "Cầu chì sứ vuông 130A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0237",
+    "name": "Nút nhấn màu trắng AEBF-01079 PUSHBUTON white/flat/for LED ZB4BW313",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0191",
+    "name": "Cầu chì sứ vuông 200A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0236",
+    "name": "Nút nhấn màu đỏ AEBF-01061 PUSHBUTON red/flat phi 22 ZB4BA4 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0192",
+    "name": "Cầu chì sứ vuông 250A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0235",
+    "name": "Nút nhấn màu đen AEBF-01059 PUSHBUTON black/flat phi 22 XA2EA21 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0193",
+    "name": "Cầu chì sứ vuông 400A AECN-01055 NH-FUSE INSERT",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0226",
+    "name": "Công tắc hạt sino",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0194",
+    "name": "Cầu chì sứ vuông 100A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0225",
+    "name": "Công tắc Pana",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0196",
+    "name": "Đế cầu chì 63A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0224",
+    "name": "Công tắc treo",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0197",
+    "name": "Hộp gắn cầu chì (Công tắc ngắt kết nối Cầu chì ) - Fuse switch disconnector, model: AECS-01023",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0223",
+    "name": "Công tắc ON-OF 15A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0200",
+    "name": "Công tắc nguồn 3 pha -380A (AEIL-01224)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0222",
+    "name": "Công tắc gạt 3 vị trí, phi 22",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0201",
+    "name": "Công tắc hành trình AEEK-01069 POSITION SWITCH 1S, 1Ö, roller lever / plug",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0221",
+    "name": "Công tắc gạt (máy in)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0202",
+    "name": "Công tắc hành trình có bánh xe (Z-156022-B)máy đóng đai tự động.",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0220",
+    "name": "Công Tắc 3 pha 10A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0203",
+    "name": "Công tắc hành trình của máy ép kiện tự động V-152-1C25",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0219",
+    "name": "Công tắc vặn AEBF-01075 (EBF-1075)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0204",
+    "name": "Công tắc hành trình mini CMV100D (tiếp điểm công tắc hành trình)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0218",
+    "name": "Công tắc vặn ON -OFF phi 30 (công tắc xoay )",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0205",
+    "name": "Bộ bánh xe công tắc hành trình AEEK-01003 (EEK-1003)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0216",
+    "name": "Công tắc xoay (Công tắc vặn) Phi 22",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0206",
+    "name": "Công tắc hành trình của corona máy tráng AZHM-02086 SAFETY SWITCH",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0215",
+    "name": "Công tắc xoay máy in FOR DAH",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0207",
+    "name": "Công tắc hành trình AEEK-01013 (EEK-1013) POSITION SWITCH 1S, 1Ö, roller lever",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0214",
+    "name": "Chốt công tắc an toàn cửa ( ACTUATOR pivoting) AEEK-01085",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0208",
+    "name": "Công tắc hành trình AEEK-01080 (POSITION SWITCH 1S, 1Ö, adjustable roller lever)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0213",
+    "name": "Công tắc an toàn cửa ( SAFETY SWITCH MECHNICAL with locking device) AEEK-01083",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "21",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0209",
+    "name": "Công tắc nguồn xoay 3 pha 20A (nguồn tủ điện máy dệt RX6.0)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "22",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0212",
+    "name": "Công tắc kéo dừng khẩn emergency stop switch 80415-0011- AZZI-01795",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "22",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0210",
+    "name": "Công tắc dây kéo an toàn (AEIS-01016) SAFETY-ROPE SWITCH with rope split relase",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "23",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0211",
+    "name": "Công tắc giới hạn điều khiển bộ vít AEEK-01004 (EEK-1004) POSITION SWITCH",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "T",
+    "bin": "23",
+    "binRow": "2"
   }
 ]
