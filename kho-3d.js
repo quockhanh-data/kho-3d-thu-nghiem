@@ -1,5 +1,5 @@
-import {taoHopE3} from './mo-hinh-ke/ke-e.js?v=e3-facing-1';
-import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=e3-facing-1';
+import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=e4-1';
+import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=e4-1';
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=6';
@@ -11,7 +11,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=fp2-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=e3-facing-1';
+import {taoKeHang} from './ke-hang.js?v=e4-1';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -108,6 +108,7 @@ const rackK=rack(7.35,-37.55,7.6,1.05,'z',12,{style:'frame',levels:5,roof:true,r
 taoHopKeK({THREE,group:rackK,mat,drawerWhite,drawerLabel,binMat});
 taoKhayKeI({THREE,group:rackI,mat});
 taoHopE3({THREE,group:rackE,mat});
+taoHopE4({THREE,group:rackE,mat});
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
 // Thùng trang trí ở các tầng E0–E2; chưa gán vật tư.
 for(const [x,level,w,h,d] of [[-2.9,0,.70,.34,.62],[.2,1,.82,.38,.68],[2.8,2,.72,.35,.60]]){const carton=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),boxMat);carton.position.set(x,.28+level*.57+.05+h/2,0);carton.castShadow=true;carton.receiveShadow=true;rackE.add(carton)}
@@ -430,7 +431,7 @@ function getApproachCandidates(r,item,boxPos=null,off=0.55){
     const tx=boxPos?Math.max(r.x-hx+0.35,Math.min(r.x+hx-0.35,boxPos.x)):r.x;
     const front={x:tx,z:r.z+hz+off,nx:0,nz:1};
     const back={x:tx,z:r.z-hz-off,nx:0,nz:-1};
-    if(r.id==='E01' && levelNumber(item?.level)===3)faces.push(back);else if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
+    if(r.id==='E01' && [3,4].includes(levelNumber(item?.level)))faces.push(back);else if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
     ends.push({x:r.x-hx-off,z:r.z,nx:-1,nz:0},{x:r.x+hx+off,z:r.z,nx:1,nz:0});
   }
   return{faces,ends};

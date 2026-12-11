@@ -342,5 +342,117 @@
     "level": "3",
     "bin": "21",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0100",
+    "name": "CB 3 pha 250A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0136",
+    "name": "Cầu dao bảo vệ động cơ Schneider 3P-GV2ME16 - (9-14A)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0101",
+    "name": "MCCB 800A ( APTOMAT 3 PHA 800A)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0135",
+    "name": "CB chỉnh dòng Schneider 3p- GV2ME14 (6-10A) 3kW",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0102",
+    "name": "CB 3 pha 50A (MEC ABE 53b 50a , MCCB APTOMAT LS 3P)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0134",
+    "name": "CB chỉnh dòng Schneider GV2ME08 (2.5-4A) 1.1kW",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0103",
+    "name": "CB 3 PHA 100A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0133",
+    "name": "CB chỉnh dòng Schneider 3P-GV2ME02 0.16-0.25A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0104",
+    "name": "CB 3 pha 250A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0132",
+    "name": "CB chỉnh dòng Schneider GV2ME05 0.25kW 0.63-1A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0105",
+    "name": "CB 3 pha 175A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0131",
+    "name": "Cầu dao bảo vệ động cơ Schneider 3P-GV2ME04 - 0.4-0.63A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0106",
+    "name": "CB 3 pha 300A",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0130.1",
+    "name": "MCCB 75A ( MCCB APTOMAT 3 PHA)",
+    "rack": "KỆ E THIẾT BỊ ĐIỆN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2"
   }
 ]
