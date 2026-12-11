@@ -1132,5 +1132,203 @@
     "face": "T",
     "bin": "11",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0257",
+    "name": "Nút nhấn NO vàng",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0285",
+    "name": "Khởi động từ MC 40A/220v",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0258",
+    "name": "Nút nhấn phi 22 màu xanh ZB4BA3 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0284",
+    "name": "Khởi động từ 32A/220V LS",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0259",
+    "name": "Nút nhấn phi 22 màu vàng NC BE102",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0283",
+    "name": "Khởi động từ 22A/220V LS",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0260",
+    "name": "Nút nhấn đen ZB4 BA2 (schneider)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0282",
+    "name": "Khởi động từ 18A/220v",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0261",
+    "name": "Nút nhấn đèn báo trắng ZB4 BW313 (schneider)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0281",
+    "name": "Khởi động tư 12A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0262",
+    "name": "Nút nhấn ON -OFF phi 30 màu đỏ",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0280",
+    "name": "Khởi động từ 9A/220v Schneider LC1N0901 9A",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0263",
+    "name": "Nút nhấn ON -OFF phi 30 màu xanh",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0275",
+    "name": "Tiếp điểm phụ Schneider LADN20 (khởi động tư)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0264",
+    "name": "Bộ nút nhấn điều khiển cầu trục ( 4 nút nhấn )",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0274",
+    "name": "Tiếp điểm phụ công tắc 3 pha bảo vệ dòng AEUZ-01013",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0265",
+    "name": "Nút bấm 2 cấp tốc độ cho cầu trục loại 4 nút + 1 nút khẩn cấp",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0273",
+    "name": "Tiếp điểm NO ZBE101 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0266",
+    "name": "Tiếp điểm nút nhấn điều khiển cầu trục XENG1191 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0272",
+    "name": "Tiếp điểm NC ZBE102 (SCHNEIDER)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "21",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBD0270",
+    "name": "Tiếp điểm NO",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "22",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0271",
+    "name": "Tiếp điểm NC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "2",
+    "face": "T",
+    "bin": "22",
+    "binRow": "2"
   }
 ]
