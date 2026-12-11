@@ -1,4 +1,4 @@
-import {taoHopFP2,taoHopFP3} from './mo-hinh-ke/ke-f.js?v=4';
+import {taoHopFP2,taoHopFP3} from './mo-hinh-ke/ke-f.js?v=5';
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=6';

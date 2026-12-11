@@ -376,5 +376,23 @@
     "face": "P",
     "bin": "12",
     "binRow": "2"
+  },
+  {
+    "code": "09TBD0351",
+    "name": "Rơle 8 chân tròn 24V DC",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBD0386",
+    "name": "Rơle SIEMENS 3RN1010-1BM00 220-240VAC (AERM-01008 THERMISTOR MOTOR PROTECTION RELAY)",
+    "rack": "KỆ F THIẾT BỊ ĐIỆN",
+    "level": "3",
+    "face": "P",
+    "bin": "11",
+    "binRow": "2"
   }
 ]
