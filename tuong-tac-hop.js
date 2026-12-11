@@ -6,6 +6,7 @@ export function khoiTaoTuongTacHop({
   drawers,
   smallRack,
   rackK,
+  rackE,
   rackI,
   rackX,
   rackV,
@@ -91,6 +92,7 @@ export function khoiTaoTuongTacHop({
       ...drawers.children,
       ...smallRack.children,
       ...rackK.children,
+      ...rackE.children,
       ...rackI.children,
       ...rackX.children,
       ...rackV.children,
@@ -104,6 +106,7 @@ export function khoiTaoTuongTacHop({
 
     const pos = hit.object.userData.location;
     const isK = hit.object.parent === rackK;
+    const isE = hit.object.parent === rackE;
     const isI = hit.object.parent === rackI;
     const isX = hit.object.parent === rackX;
     const isV = hit.object.parent === rackV;
@@ -111,8 +114,8 @@ export function khoiTaoTuongTacHop({
     const isF = hit.object.parent === rackF;
     const isG = hit.object.parent === rackG;
     const isSmall = hit.object.parent === smallRack;
-    const row = (isK || isI || isX || isV || isL || isG || isF) ? pos.row : 5 - pos.row;
-    const targetRack = isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : 'A01';
+    const row = (isK || isE || isI || isX || isV || isL || isG || isF) ? pos.row : 5 - pos.row;
+    const targetRack = isE ? 'E01' : isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : 'A01';
 
     const matches = getItems().filter(i => (
       (rackId(i.rack) === targetRack
@@ -136,7 +139,9 @@ export function khoiTaoTuongTacHop({
 
     const heading = document.createElement('strong');
     const unitLabel = (isI || (isK && pos.level === 0)) ? 'Khay' : (isK && pos.level === 4) ? 'Ô' : 'Hộp';
-    const rackLabel = isK
+    const rackLabel = isE
+      ? `KỆ E THIẾT BỊ ĐIỆN · E${pos.level}`
+      : isK
       ? `KỆ K THIẾT BỊ ĐIỆN · K${pos.level}`
       : isI
         ? `KỆ I THIẾT BỊ ĐIỆN · I${pos.level}`
