@@ -29,26 +29,14 @@ export function taoHopKeV({THREE,group,mat}){
 
 
  // V4: hai hàng. Số cột mỗi nửa là tạm tính theo bộ ảnh.
- const v4ColumnsPerHalf=11, v4Label=mat('#eee2b4');
+ const v4ColumnsPerHalf=11;
  const v4Pitch=3.82/v4ColumnsPerHalf;
  for(let col=1;col<=2*v4ColumnsPerHalf;col++)for(let row=1;row<=2;row++){
   const x=col<=v4ColumnsPerHalf?-3.91+(col-.5)*v4Pitch:.09+(col-v4ColumnsPerHalf-.5)*v4Pitch;
   const y=.28+4*.57+.07+(2-row)*.145;
-  const width=v4Pitch-.012, depth=.70, wall=.014;
-  const location={level:4,column:col,row};
-  const parts=[
-   [width,wall,depth,0,-.052,0,blue],
-   [wall,.13,depth,-(width-wall)/2,0,0,blue],
-   [wall,.13,depth,(width-wall)/2,0,0,blue],
-   [width,.13,wall,0,0,-(depth-wall)/2,blue],
-   [width,.057,wall,0,-.025,(depth-wall)/2,blue],
-   [width*.78,.033,.006,0,-.025,depth/2+.003,v4Label],
-  ];
-  for(const [w,h,d,dx,dy,dz,material] of parts){
-   const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
-   part.position.set(x+dx,y+dy,dz);
-   part.userData.location=location;
-   group.add(part);
-  }
+  const box=new THREE.Mesh(new THREE.BoxGeometry(v4Pitch-.012,.13,.70),blue);
+  box.position.set(x,y,0);
+  box.userData.location={level:4,column:col,row};
+  group.add(box);
  }
 }
