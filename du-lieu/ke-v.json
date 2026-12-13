@@ -2062,5 +2062,13 @@
     "level": "3",
     "bin": "15",
     "binRow": "3"
+  },
+  {
+    "code": "09P010.1",
+    "name": "Phốt chịu nhiệt 15*27*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1"
   }
 ]
