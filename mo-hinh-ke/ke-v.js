@@ -27,4 +27,16 @@ export function taoHopKeV({THREE,group,mat}){
   if(!((col===13&&row===2)||(col>=24&&col<=27&&row===1))){const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.75,.025,.012),label);tag.position.set(x,y-.018,.356);group.add(tag)}
  }
 
+
+ // V4: hai hàng. Số cột mỗi nửa là tạm tính theo bộ ảnh.
+ const v4ColumnsPerHalf=11;
+ const v4Pitch=3.82/v4ColumnsPerHalf;
+ for(let col=1;col<=2*v4ColumnsPerHalf;col++)for(let row=1;row<=2;row++){
+  const x=col<=v4ColumnsPerHalf?-3.91+(col-.5)*v4Pitch:.09+(col-v4ColumnsPerHalf-.5)*v4Pitch;
+  const y=.28+4*.57+.07+(2-row)*.145;
+  const box=new THREE.Mesh(new THREE.BoxGeometry(v4Pitch-.012,.13,.70),blue);
+  box.position.set(x,y,0);
+  box.userData.location={level:4,column:col,row};
+  group.add(box);
+ }
 }

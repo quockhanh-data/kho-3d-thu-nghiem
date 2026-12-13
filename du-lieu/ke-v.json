@@ -2398,5 +2398,221 @@
     "level": "3",
     "bin": "30",
     "binRow": "3"
+  },
+  {
+    "code": "09P115",
+    "name": "Phốt 70*92*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P116",
+    "name": "Phốt 70*95*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P168",
+    "name": "Phốt ben GP63",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P114",
+    "name": "Phốt 70*90*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P116.2",
+    "name": "Phốt 70*100*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P118",
+    "name": "Phốt 75*95*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P119",
+    "name": "Phốt 75*100*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P120",
+    "name": "Phốt 80*100*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P120.1",
+    "name": "Phốt chịu nhiệt 80*100*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P121",
+    "name": "Phốt 85*100*9 (Phốt chịu nhiệt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P135",
+    "name": "Phốt 130*170*15",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P157",
+    "name": "Phốt ben 50*60*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P158",
+    "name": "Phốt ben 50*59*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P159",
+    "name": "Phốt ben 67*83*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P160",
+    "name": "Phốt ben 80*100*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P161",
+    "name": "Phốt ben 100*120*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P169",
+    "name": "Phốt ben thuỷ lực chịu nhiệt 85*100*9",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P170",
+    "name": "Phốt chắn bụi 65*110*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P171",
+    "name": "Phốt chắn bụi phi 100*114*12 - (5/12) pít tông thủy lực ép phế",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P125",
+    "name": "Phốt 95*120*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P126",
+    "name": "Phốt 95*125*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P127",
+    "name": "phốt 100*120*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P128",
+    "name": "Phốt 100*130*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P129",
+    "name": "Phốt chắn mỡ chịu nhiệt godet tạo sợi A100*130*12 (ATWD-01158)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P130",
+    "name": "Phốt 110*140*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P131",
+    "name": "Phốt chắn mỡ chịu nhiệt godet tạo sợi A115*140*12 (ATWD-01160)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09P134",
+    "name": "Phốt 120*150*14",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
   }
 ]
