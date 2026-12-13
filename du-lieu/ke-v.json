@@ -2404,7 +2404,7 @@
     "name": "Phốt 70*92*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "2",
+    "bin": "4",
     "binRow": "1"
   },
   {
@@ -2412,7 +2412,7 @@
     "name": "Phốt 70*95*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "4",
+    "bin": "5",
     "binRow": "1"
   },
   {
@@ -2420,7 +2420,7 @@
     "name": "Phốt ben GP63",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "4",
+    "bin": "2",
     "binRow": "2"
   },
   {
@@ -2428,7 +2428,7 @@
     "name": "Phốt 70*90*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "1",
+    "bin": "3",
     "binRow": "1"
   },
   {
@@ -2436,7 +2436,7 @@
     "name": "Phốt 70*100*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "5",
+    "bin": "6",
     "binRow": "1"
   },
   {
@@ -2444,7 +2444,7 @@
     "name": "Phốt 75*95*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "7",
+    "bin": "8",
     "binRow": "1"
   },
   {
@@ -2452,7 +2452,7 @@
     "name": "Phốt 75*100*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "8",
+    "bin": "9",
     "binRow": "1"
   },
   {
@@ -2460,7 +2460,7 @@
     "name": "Phốt 80*100*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "9",
+    "bin": "10",
     "binRow": "1"
   },
   {
@@ -2484,7 +2484,7 @@
     "name": "Phốt 130*170*15",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "10",
+    "bin": "11",
     "binRow": "1"
   },
   {
@@ -2532,7 +2532,7 @@
     "name": "Phốt ben thuỷ lực chịu nhiệt 85*100*9",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "3",
+    "bin": "1",
     "binRow": "2"
   },
   {
@@ -2540,16 +2540,16 @@
     "name": "Phốt chắn bụi 65*110*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "2",
-    "binRow": "2"
+    "bin": "1",
+    "binRow": "1"
   },
   {
     "code": "09P171",
     "name": "Phốt chắn bụi phi 100*114*12 - (5/12) pít tông thủy lực ép phế",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "1",
-    "binRow": "2"
+    "bin": "2",
+    "binRow": "1"
   },
   {
     "code": "09P125",
