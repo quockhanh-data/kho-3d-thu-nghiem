@@ -20,3 +20,5 @@ Các mũi tên chỉ hai ngăn liền kề theo chiều từ trái sang phải k
 - Đã nhập 09P125–09P131 và 09P134. Các ảnh chụp chồng nhau cho thấy 09P126 → 09P127 → 09P128 → 09P129 → 09P130 → 09P131 theo chiều từ trái sang phải.
 - Đoạn từ 09P131 đến 09P134 cần ảnh nối. Mép phải ảnh 15 có nhãn bị cắt. Danh mục có 09P132 và 09P133, nhưng loạt ảnh chưa xác nhận mã trên hộp đó hay số hộp thiếu.
 - Ảnh 17 và 18 chụp cùng một hộp. Ảnh 2, 3, 5, 7, 9, 11, 16–20 có ô nhãn chính để trắng. Ảnh 13 có chữ viết tay mờ, chưa xác nhận được mã.
+
+Các vị trí V4 đã được gắn tạm theo thứ tự ảnh và các nhãn liền kề. Số cột tuyệt đối và các hộp không nhãn cần đối chiếu với kệ thật.
