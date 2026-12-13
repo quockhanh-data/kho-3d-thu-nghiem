@@ -20,11 +20,11 @@ export function taoHopKeV({THREE,group,mat}){
   const box=new THREE.Mesh(new THREE.BoxGeometry(w,.13,.70),blue);box.position.set(x,y,0);box.userData.location={level:2,column:col,row};group.add(box);
   if(!emptyV3.has(`${col}-${row}`)){const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.75,.025,.012),label);tag.position.set(x,y-.018,.356);group.add(tag);}
  }
- // V3: nửa đầu theo hướng mũi tên, 15 cột và ba hàng.
- for(let col=1;col<=15;col++)for(let row=1;row<=3;row++){
-  const pitch=3.82/15,x=-3.91+(col-.5)*pitch,y=.28+3*.57+.07+(3-row)*.145,w=pitch-.012;
+ // V3: 30 cột theo hướng mũi tên, ba hàng.
+ for(let col=1;col<=30;col++)for(let row=1;row<=3;row++){
+  const pitch=3.82/15,x=col<=15?-3.91+(col-.5)*pitch:.09+(col-15-.5)*pitch,y=.28+3*.57+.07+(3-row)*.145,w=pitch-.012;
   const box=new THREE.Mesh(new THREE.BoxGeometry(w,.13,.70),blue);box.position.set(x,y,0);box.userData.location={level:3,column:col,row};group.add(box);
-  if(!(col===13&&row===2)){const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.75,.025,.012),label);tag.position.set(x,y-.018,.356);group.add(tag)}
+  if(!((col===13&&row===2)||(col>=24&&col<=27&&row===1))){const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.75,.025,.012),label);tag.position.set(x,y-.018,.356);group.add(tag)}
  }
 
 }

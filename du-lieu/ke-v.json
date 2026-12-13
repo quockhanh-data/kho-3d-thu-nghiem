@@ -2070,5 +2070,333 @@
     "level": "3",
     "bin": "11",
     "binRow": "1"
+  },
+  {
+    "code": "09P015",
+    "name": "Phốt 17*28*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09P042",
+    "name": "Phốt 28*47*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09P073",
+    "name": "Phốt 45*62*9",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "3"
+  },
+  {
+    "code": "09P016",
+    "name": "Phốt 17*30*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09P041",
+    "name": "Phốt 28*47*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09P074",
+    "name": "Phốt 45*65*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "3"
+  },
+  {
+    "code": "09P017",
+    "name": "Phốt 17*35*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09P040",
+    "name": "Phốt 28*40*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09P075",
+    "name": "Phốt 45*65*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "3"
+  },
+  {
+    "code": "09P018",
+    "name": "Phốt 17*40*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09P039",
+    "name": "Phốt 27*37,5*4,5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09P076",
+    "name": "Phốt 45*56*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "3"
+  },
+  {
+    "code": "09P019",
+    "name": "Phốt 19*35*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09P038",
+    "name": "Phốt 27*33,5*3,5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09P077",
+    "name": "Phốt 45*70*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "3"
+  },
+  {
+    "code": "09P020",
+    "name": "Phốt 20*32*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09P037",
+    "name": "Phốt 26*35*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2"
+  },
+  {
+    "code": "09P078",
+    "name": "Phốt 45*72*8 (chịu nhiệt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "3"
+  },
+  {
+    "code": "09P021",
+    "name": "Phốt 20*28*5.5",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1"
+  },
+  {
+    "code": "09P036.1",
+    "name": "Phốt chịu nhiệt 25*52*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2"
+  },
+  {
+    "code": "09P079",
+    "name": "Phốt 45*75*8 (phốt chịu nhiệt)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "3"
+  },
+  {
+    "code": "09P021.1",
+    "name": "Phốt 20*35*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1"
+  },
+  {
+    "code": "09P036",
+    "name": "Phốt 25*52*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2"
+  },
+  {
+    "code": "09P080",
+    "name": "Phốt 45*75*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "3"
+  },
+  {
+    "code": "09P035",
+    "name": "Phốt 25*50*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "2"
+  },
+  {
+    "code": "09P081",
+    "name": "Phốt 45*80*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "3"
+  },
+  {
+    "code": "09P034",
+    "name": "Phốt 25*47*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "2"
+  },
+  {
+    "code": "09P082",
+    "name": "Phốt 45*85*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "3"
+  },
+  {
+    "code": "09P033",
+    "name": "Phốt 25*45*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "2"
+  },
+  {
+    "code": "09P083",
+    "name": "Phốt 48*70*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "3"
+  },
+  {
+    "code": "09P032",
+    "name": "Phốt 25*45*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "27",
+    "binRow": "2"
+  },
+  {
+    "code": "09P084",
+    "name": "Phốt 49*68*9",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "27",
+    "binRow": "3"
+  },
+  {
+    "code": "09P026",
+    "name": "Phốt 22*36*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "28",
+    "binRow": "1"
+  },
+  {
+    "code": "09P031",
+    "name": "Phốt 25*41.25*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "28",
+    "binRow": "2"
+  },
+  {
+    "code": "09P085",
+    "name": "Phốt 50*65*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "28",
+    "binRow": "3"
+  },
+  {
+    "code": "09P027",
+    "name": "Phốt 22*40*10",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "29",
+    "binRow": "1"
+  },
+  {
+    "code": "09P030",
+    "name": "Phốt 25*40*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "29",
+    "binRow": "2"
+  },
+  {
+    "code": "09P086",
+    "name": "Phốt dầu 50*60*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "29",
+    "binRow": "3"
+  },
+  {
+    "code": "09P028",
+    "name": "Phốt 24*42*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "30",
+    "binRow": "1"
+  },
+  {
+    "code": "09P029",
+    "name": "Phốt 25*35*7",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "30",
+    "binRow": "2"
+  },
+  {
+    "code": "09P087",
+    "name": "Phốt 50*67*8",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "3",
+    "bin": "30",
+    "binRow": "3"
   }
 ]
