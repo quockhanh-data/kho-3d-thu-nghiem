@@ -3,7 +3,7 @@ import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=6';
-import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=v4-1';
+import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=v4-khay-a';
 import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=so0-1';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
@@ -11,7 +11,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=v3-complete-1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=v3-complete-1';
+import {taoKeHang} from './ke-hang.js?v=v4-khay-a';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';

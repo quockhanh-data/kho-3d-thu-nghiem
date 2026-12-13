@@ -1,3 +1,5 @@
+import {themKhayMo} from '../ke-hang.js?v=v4-khay-a';
+
 // V2: cột 1 ở ngoài cùng bên phải; cột 10 nằm sát bên trái trụ giữa.
 export function taoHopKeV({THREE,group,mat}){
  const body=mat('#edece4'),label=mat('#e4c568'),colors=['#b8bcb6','#a9c7d0','#d4b2b4','#a6c7bd','#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6','#d4b2b4','#a6c7bd','#b8bcb6','#a9c7d0','#b8bcb6','#d4b2b4','#a9c7d0','#a6c7bd','#a9c7d0','#d4b2b4','#b8bcb6'].map(c=>mat(c));
@@ -31,12 +33,16 @@ export function taoHopKeV({THREE,group,mat}){
  // V4: hai hàng. Số cột mỗi nửa là tạm tính theo bộ ảnh.
  const v4ColumnsPerHalf=11;
  const v4Pitch=3.82/v4ColumnsPerHalf;
+ const v4Blue=mat('#315bcb'),v4Pink=mat('#eaa19b'),v4Yellow=mat('#e6cc75');
  for(let col=1;col<=2*v4ColumnsPerHalf;col++)for(let row=1;row<=2;row++){
   const x=col<=v4ColumnsPerHalf?-3.91+(col-.5)*v4Pitch:.09+(col-v4ColumnsPerHalf-.5)*v4Pitch;
-  const y=.28+4*.57+.07+(2-row)*.145;
-  const box=new THREE.Mesh(new THREE.BoxGeometry(v4Pitch-.012,.13,.70),blue);
-  box.position.set(x,y,0);
-  box.userData.location={level:4,column:col,row};
-  group.add(box);
+  const base=.28+4*.57+.10+(2-row)*.225;
+  const location={level:4,column:col,row};
+  themKhayMo((material,w,h,d,px,py,pz)=>{
+   const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
+   part.position.set(px,py,pz);
+   part.userData.location=location;
+   group.add(part);
+  },{x,base,width:v4Pitch-.035,back:-.35,front:.35,body:v4Blue,label:col%2?v4Pink:v4Yellow});
  }
 }

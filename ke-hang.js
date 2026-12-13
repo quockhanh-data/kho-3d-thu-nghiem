@@ -1,3 +1,12 @@
+export function themKhayMo(addPart,{x,base,width,front,back,body,label}){
+ const middle=(back+front)/2,depth=Math.abs(front-back);
+ addPart(body,width,.035,depth,x,base,middle);
+ addPart(body,width,.18,.035,x,base+.09,back);
+ for(const side of [-1,1])addPart(body,.025,.18,depth,x+side*(width/2-.012),base+.09,middle);
+ addPart(body,width,.055,.035,x,base+.035,front);
+ if(label)addPart(label,width*.76,.023,.012,x,base+.052,front+Math.sign(front-back)*.022);
+}
+
 // Tạo khung kệ, tầng kệ và các khay nhựa.
 export function taoKeHang({THREE,scene,steel,beam,binMat,dark,boxMat,mat}) {
 const rackRegistry=[];
@@ -25,7 +34,7 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
       if(!opts.empty && !(opts.emptyGround && level===0)){
       const divider=new THREE.Mesh(new THREE.BoxGeometry(L-.18,.47,.09),dark);divider.position.set(0,y+.29,0);g.add(divider);
       const bw=colPitch-.035;
-      for(const face of [-1,1])for(let row=0;row<2;row++){const base=y+.10+row*.225;for(let i=0;i<totalCols;i++){if((opts.emptyFP1 && ((face===1 && (level===1 || level===2 || level===3)) || (face===-1 && (level===2 || level===3)) || level===4)) || (opts.customGP1 && ((face===-1 && (level===1||level===2||level===3)) || (face===1 && (level===1||level===2||level===3)) || level===4)))continue;const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);const makePart=(w,h,d,px,py,pz,color)=>addBatch(color,w,h,d,px,py,pz);const inner=face*.10,front=face*(D*.46),mid=(inner+front)/2,depth=Math.abs(front-inner);makePart(bw,.035,depth,bx,base,mid,binMat);makePart(bw,.18,.035,bx,base+.09,inner,binMat);for(const side of [-1,1])makePart(.025,.18,depth,bx+side*(bw/2-.012),base+.09,mid,binMat);makePart(bw,.055,.035,bx,base+.035,front,binMat);makePart(bw*.76,.023,.012,bx,base+.052,front+face*.022,(i%2?labelYellow:labelPink))}}
+      for(const face of [-1,1])for(let row=0;row<2;row++){const base=y+.10+row*.225;for(let i=0;i<totalCols;i++){if((opts.emptyFP1 && ((face===1 && (level===1 || level===2 || level===3)) || (face===-1 && (level===2 || level===3)) || level===4)) || (opts.customGP1 && ((face===-1 && (level===1||level===2||level===3)) || (face===1 && (level===1||level===2||level===3)) || level===4)))continue;const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);themKhayMo(addBatch,{x:bx,base,width:bw,front:face*(D*.46),back:face*.10,body:binMat,label:i%2?labelYellow:labelPink})}}
       }
     }else if(style==='simpleBins'){
       for(const row of [-1,1]){const n=Math.max(3,Math.round(bins/2));for(let i=0;i<n;i++){const bw=(L-.24)/n-.045;const bx=-L/2+.12+(i+.5)*(L-.24)/n;addBatch(binMat,bw,.34,D*.43,bx,y+.27,row*D*.245);addBatch(i%3===0?simpleYellow:simpleOrange,bw*.88,.035,.035,bx,y+.22,row*D*.46);addBatch(dark,bw*.78,.08,D*.30,bx,y+.37,row*D*.245)}}
