@@ -9,6 +9,7 @@ Mỗi file `ke-*.json` là danh sách vật tư của một kệ. Thêm kệ m�
 Các mũi tên chỉ hai ngăn liền kề theo chiều từ trái sang phải khi nhìn vào kệ. Cần một mốc số cột hoặc ảnh nối tới ngăn đã định vị để nhập `bin` và `binRow`.
 
 - Ảnh 18, 20, 22: `09P119` (75×100×12) → `09P120` (80×100×12) → `09P135` (130×170×15).
+- Ảnh đối chiếu mới xác nhận hàng dưới cột 9 là `09P158`, ngay bên trái `09P157` ở cột 10. Cột 8 hàng dưới chưa xác định mã.
 - Ảnh 19, 21, 23: `09P157` (50×60×7) → `09P120.1` (chịu nhiệt 80×100×10) → `09P121` (chịu nhiệt 85×100×9).
 - Ảnh 11: ngăn có nhãn 120×140×12 ở bên trái `09P161` (100×120×12). Danh mục khớp với `09P162` nếu đó là phốt ben, nhưng mã bị cắt khỏi ảnh.
 - Ảnh 12, 13, 15, 16, 17: lần lượt đọc được `09P116.2` (70×100×10), `09P160` (80×100×10), `09P159` (67×83×12), `09P118` (75×95×12), `09P158` (50×59×12).
