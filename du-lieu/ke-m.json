@@ -86,5 +86,123 @@
     "level": "1",
     "bin": "5",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0143",
+    "name": "Bộ nam châm báo đứt chỉ ngang máy RX6 xưởng 3 VYC-01134 (VYC-01134B), VYC-01420A",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0133",
+    "name": "Đai go dưới máy dệt RX6, 16 wire Z2U-02399B",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0325",
+    "name": "Dây go dưới, 16 wire Z2U-02399B",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0158",
+    "name": "Bát nhựa định vị vòng đỡ chỉ dọc Z2U-02498A",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ M DỆT",
+        "level": "2",
+        "bin": "5",
+        "binRow": "1"
+      },
+      {
+        "rack": "KỆ M DỆT",
+        "level": "2",
+        "bin": "5",
+        "binRow": "2"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-DE0309",
+    "name": "Đai go trên máy dệt RX6 (XBD), Z3U-02453B (Z3U-02385C)",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0324",
+    "name": "Dây go trên, 16 wire Z3U-02453B (Z3U-02367E)",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0168",
+    "name": "Bát nhựa định vị vòng đỡ chỉ dọc Z2U-02497",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0581",
+    "name": "Lò xo past thắng",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0159",
+    "name": "Bát nhựa định vị giữa vòng đỡ chỉ dọc Z2U-02488",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0109",
+    "name": "Past giữ puly dưới Z3I09928 (XBD)",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0110",
+    "name": "Con lăn dẫn go (XBD)",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0144",
+    "name": "Đĩa nhận tín hiệu encoder Z34-02312A",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0357",
+    "name": "Miếng kẹp khung thoi trên Z4U-02827",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2"
   }
 ]
