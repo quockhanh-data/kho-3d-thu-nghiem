@@ -1,4 +1,4 @@
-import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-nua-dau';
+import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
 import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=v3-complete-1';
 import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';

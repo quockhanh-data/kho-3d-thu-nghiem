@@ -403,6 +403,14 @@
     "rack": "KỆ M DỆT",
     "level": "4",
     "bin": "2",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ M DỆT",
+        "level": "4",
+        "bin": "3",
+        "binRow": "2"
+      }
+    ]
   }
 ]

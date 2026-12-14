@@ -44,10 +44,10 @@ export function taoHopKeM({THREE,group,mat}){
   addBin(3,col,2,x,base,pitch-.025,col===8||col===9);
  }
 
- for(let col=1;col<=3;col++){
+ for(let col=1;col<=4;col++){
   const x=group.userData.len/2-.09-(col-.5)*pitch;
   const base=.28+4*.57+.10;
-  addBin(4,col,2,x,base,pitch-.025,col<=2);
+  addBin(4,col,2,x,base,pitch-.025,col<=3);
  }
 
  function addBin(level,column,row,x,base,width,hasLabel){
