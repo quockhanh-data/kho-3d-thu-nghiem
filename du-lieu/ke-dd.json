@@ -174,5 +174,93 @@
     "level": "2",
     "bin": "12",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0245",
+    "name": "Thanh rập-2 (HOLDING-DOWN CLAMP 2) Z3A-05266B",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0246",
+    "name": "Thanh rập (BOW TRAVERSE) Z1A-04830B",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0247",
+    "name": "Cung carbon (CARBON BOW) Z2D-00380D",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0249",
+    "name": "Thanh nhựa rãnh dẫn hướng 1 (cụm chân đẩy bao) Z3C-05445A",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0250",
+    "name": "Thanh nhựa rãnh dẫn hướng 2 (cụm chân đẩy bao) Z3C-05446A",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0303",
+    "name": "Bạc trượt R162341420 (bộ đổi cuộn mảnh máy bế)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0304",
+    "name": "Cao su giảm chấn đục lỗ",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0363",
+    "name": "Rulo kéo đai của máy đóng đai tự động",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0364",
+    "name": "Van chỉnh áp khí nén FESTO MS-LS-1/4-D6-WR 527690",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0365",
+    "name": "Van chỉnh áp khí nén FESTO HEP-…D-MIDI 193251 J143",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0362",
+    "name": "Vải nhiệt có keo 205 mm (XBD)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1"
   }
 ]

@@ -13,24 +13,33 @@ export function taoHopKeDD({THREE,group,mat}){
    ? group.userData.len/2-endInset-(column-.5)*pitch
    : -centerInset-(column-outsideColumns-.5)*pitch;
   addBin(1,column,x,pitch,column!==8);
-  if(isOutsideBay)addBin(2,column,x,pitch,column!==6);
+  if(isOutsideBay){
+   addBin(2,column,x,pitch,column!==6);
+   addBin(3,column,x,pitch,true);
+  }
  }
 
  const insidePitch=bayWidth/6;
  for(let column=7;column<=11;column++){
   const x=-centerInset-(column-6.5)*insidePitch;
   addBin(2,column,x,insidePitch,column<=8);
+  if(column<11)addBin(3,column,x,insidePitch,true);
  }
  const rollX=-centerInset-5.5*insidePitch;
  const fabric=mat('#947058'),liner=mat('#d0ae87');
  addBin(2,12,rollX,insidePitch,true);
- addRoll(rollX+insidePitch*.23,.13,.29);
- addRoll(rollX-insidePitch*.23,.095,.17);
+ addRoll(2,12,rollX+insidePitch*.23,.13,.29);
+ addRoll(2,12,rollX-insidePitch*.23,.095,.17);
 
- function addRoll(x,radius,height){
-  const location={level:2,column:12,row:1};
+ const dd3FabricX=-centerInset-5*insidePitch;
+ addBin(3,11,dd3FabricX,2*insidePitch,true);
+ addRoll(3,11,dd3FabricX+.19,.16,.33);
+ addRoll(3,11,dd3FabricX-.19,.14,.25);
+
+ function addRoll(level,column,x,radius,height){
+  const location={level,column,row:1};
   const roll=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,height,32),fabric);
-  roll.position.set(x,.28+2*.57+.12+height/2,.22);
+  roll.position.set(x,.28+level*.57+.12+height/2,.22);
   roll.userData.location=location;
   group.add(roll);
 
