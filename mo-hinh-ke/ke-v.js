@@ -20,13 +20,13 @@ export function taoHopKeV({THREE,group,mat}){
  const shelves=[
   {level:2,columnsPerHalf:15,rows:3,rowPitch:.145,empty:emptyV2},
   {level:3,columnsPerHalf:15,rows:3,rowPitch:.145,empty:new Set()},
-  {level:4,columnsPerHalf:11,rows:2,rowPitch:.225,empty:new Set(["3-2","4-2","6-1","12-2","13-1","13-2","14-2","15-2","16-2","17-2","18-2","19-2","20-2","21-2","22-1","22-2"])},
+  {level:4,columnsPerHalf:12,rightColumns:11,rows:2,rowPitch:.225,empty:new Set(["3-2","4-2","6-1","9-2","13-2","14-1","15-2","16-2","17-2","18-2","19-2","20-2","21-2","22-2","23-1","23-2"])},
  ];
- for(const {level,columnsPerHalf,rows,rowPitch,empty} of shelves){
+ for(const {level,columnsPerHalf,rightColumns=columnsPerHalf,rows,rowPitch,empty} of shelves){
   const pitch=3.82/columnsPerHalf;
   const heightScale=rowPitch/.225;
-  for(let col=1;col<=2*columnsPerHalf;col++)for(let row=1;row<=rows;row++){
-   const x=col<=columnsPerHalf?-3.91+(col-.5)*pitch:.09+(col-columnsPerHalf-.5)*pitch;
+  for(let col=1;col<=columnsPerHalf+rightColumns;col++)for(let row=1;row<=rows;row++){
+   const x=col<=columnsPerHalf?-3.91+(col-.5)*pitch:.09+(col-columnsPerHalf-.5)*(3.82/rightColumns);
    const base=.28+level*.57+.10+(rows-row)*rowPitch;
    const location={level,column:col,row};
    const trayLabel=empty.has(col+'-'+row)?null:col%2?trayPink:trayYellow;
@@ -35,7 +35,7 @@ export function taoHopKeV({THREE,group,mat}){
     part.position.set(px,base+(py-base)*heightScale,pz);
     part.userData.location=location;
     group.add(part);
-   },{x,base,width:pitch-.035,back:-.35,front:.35,body:trayBlue,label:trayLabel});
+   },{x,base,width:3.82/(col<=columnsPerHalf?columnsPerHalf:rightColumns)-.035,back:-.35,front:.35,body:trayBlue,label:trayLabel});
   }
  }
 }
