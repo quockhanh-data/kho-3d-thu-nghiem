@@ -17,10 +17,9 @@ export function taoHopKeV({THREE,group,mat}){
  }
  const trayBlue=mat('#315bcb'),trayPink=mat('#eaa19b'),trayYellow=mat('#e6cc75');
  const emptyV2=new Set(["1-2","1-3","10-3","11-3","12-3","13-3","14-3","15-2","15-3","2-3","25-2","3-3","30-2","4-3","5-2","5-3","6-2","6-3","7-2","7-3","8-3","9-3"]);
- const emptyV3=new Set(["13-2","24-1","25-1","26-1","27-1"]);
  const shelves=[
   {level:2,columnsPerHalf:15,rows:3,rowPitch:.145,empty:emptyV2},
-  {level:3,columnsPerHalf:15,rows:3,rowPitch:.145,empty:emptyV3},
+  {level:3,columnsPerHalf:15,rows:3,rowPitch:.145,empty:new Set()},
   {level:4,columnsPerHalf:11,rows:2,rowPitch:.225,empty:new Set(["3-2","4-2","7-1","12-2","13-1","13-2","14-2","15-2","16-2","17-2","18-2","19-2","20-2","21-1","21-2","22-1","22-2"])},
  ];
  for(const {level,columnsPerHalf,rows,rowPitch,empty} of shelves){
