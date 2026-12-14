@@ -134,5 +134,45 @@
     "level": "2",
     "bin": "5",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0994",
+    "name": "Vệ sinh khuôn K11",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0993",
+    "name": "Vệ sinh bo mạch K11C",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0709",
+    "name": "Dầu chống rỉ RP7",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0156",
+    "name": "Vải nhiệt có keo 220 mm (XBD)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0143",
+    "name": "Vải nhiệt có keo 105 mm + 110 mm (XBD)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2"
   }
 ]
