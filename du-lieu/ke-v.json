@@ -2532,7 +2532,7 @@
     "name": "Phốt ben 67*83*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "7",
+    "bin": "8",
     "binRow": "2"
   },
   {
@@ -2540,7 +2540,7 @@
     "name": "Phốt ben 80*100*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "6",
+    "bin": "7",
     "binRow": "2"
   },
   {
@@ -2548,7 +2548,7 @@
     "name": "Phốt ben 100*120*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "5",
+    "bin": "6",
     "binRow": "2"
   },
   {
@@ -2712,11 +2712,19 @@
     "binRow": "2"
   },
   {
+    "code": "09P163",
+    "name": "Phốt (chưa xác nhận quy cách)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
     "code": "09P162",
     "name": "Phốt ben 120*140*12",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "4",
+    "bin": "5",
     "binRow": "2"
   }
 ]
