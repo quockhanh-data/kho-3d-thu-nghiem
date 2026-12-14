@@ -204,5 +204,45 @@
     "level": "2",
     "bin": "6",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0409",
+    "name": "Khung đỡ chỉ thắng cơ trên thoi (khung trượt chỉ) Z3F-00526",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0264",
+    "name": "Khung trượt chỉ Z3F-00522",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0216",
+    "name": "Đồng hồ đếm mét (đo mét) cơ",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0387",
+    "name": "Đai ốc bộ báo đứt chỉ 4KA-5441",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0042",
+    "name": "Thanh dẫn sợi (tay thoi Z4C-05346), cần rải chỉ – Ceramic insertion finger",
+    "rack": "KỆ M DỆT",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1"
   }
 ]

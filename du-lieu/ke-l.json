@@ -349,7 +349,15 @@
     "rack": "KỆ L DỆT",
     "level": "3",
     "bin": "7",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ M DỆT",
+        "level": "2",
+        "bin": "10",
+        "binRow": "2"
+      }
+    ]
   },
   {
     "code": "09TBP-KH0387",

@@ -19,6 +19,15 @@ export function taoHopKeM({THREE,group,mat}){
   }
  }
 
+ for(let col=7;col<=11;col++){
+  const x=-.09-(col-7+.5)*pitch;
+  for(let row=1;row<=2;row++){
+   const base=.28+2*.57+.10+(2-row)*.225;
+   const hasLabel=col<11&&(row===2||col===7||col===10);
+   addBin(2,col,row,x,base,pitch-.025,hasLabel);
+  }
+ }
+
  function addBin(level,column,row,x,base,width,hasLabel){
   const location={level,column,row};
   themKhayMo((material,w,h,d,px,py,pz)=>{
