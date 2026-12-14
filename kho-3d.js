@@ -48,7 +48,7 @@ function createFloorPixelTexture(){
 const mat=(c,r=.82)=>new THREE.MeshStandardMaterial({color:c,roughness:r});const floorMat=new THREE.MeshStandardMaterial({map:createFloorPixelTexture(),roughness:.85}),wallMat=mat('#e8dfcf'),steel=mat('#174f7a'),beam=mat('#2472a6'),binMat=mat('#315bcb'),dark=mat('#172d48'),boxMat=mat('#b99669'),deskMat=mat('#c99350');
 const floor=new THREE.Mesh(new THREE.BoxGeometry(15.4,.18,58.90),floorMat);floor.position.set(1,-.1,-15.95);floor.receiveShadow=true;scene.add(floor);
 // Ba khúc theo chiều dài kho, tách rõ bằng hai vạch ngang trên sàn như sơ đồ tay.
-const walls=new THREE.Group();walls.visible=false;scene.add(walls);
+const walls=new THREE.Group();scene.add(walls);
 const sectionLineMat=new THREE.MeshStandardMaterial({color:'#d5c3a4',roughness:.9});for(const z of [-29.80,5.35]){const parts=z<0?[[-1.775,9.85],[6.575,4.25]]:[[-5.75,1.9],[2.95,11.5]];for(const [x,w] of parts){const wallSeg=new THREE.Mesh(new THREE.BoxGeometry(w,4.0,.08),wallMat);wallSeg.position.set(x,2.0,z);wallSeg.castShadow=true;wallSeg.receiveShadow=true;walls.add(wallSeg)}}
 function wall(x,y,z,w,h,d){const m=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),wallMat);m.position.set(x,y,z);m.castShadow=true;m.receiveShadow=true;walls.add(m)}
 // End walls and side wall sections with realistic door gaps
@@ -239,9 +239,10 @@ let selectedItem=null,currentEditCode=null,activeTrip=null,multiSelectMode=false
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
 let filterTargetRacks=false, routeRackIds=new Set();
 function applyRackFilter(){
+  walls.visible=!filterTargetRacks;
   for(const rack of racks){const visible=!filterTargetRacks||routeRackIds.has(rack.id);rack.group.visible=visible;rack.tag.visible=visible}
   const button=$('tripFilter');button.classList.toggle('on',filterTargetRacks);button.setAttribute('aria-pressed',String(filterTargetRacks));
-  const label=filterTargetRacks?'Hiện tất cả kệ':'Chỉ hiện kệ đang tìm';button.setAttribute('aria-label',label);button.title=label;$('tripFilterLabel').textContent=filterTargetRacks?'Hiện tất cả':'Ẩn kệ khác';button.hidden=routeRackIds.size===0;
+  const label=filterTargetRacks?'Hiện tất cả kệ và tường':'Ẩn tường và các kệ ngoài lộ trình';button.setAttribute('aria-label',label);button.title=label;$('tripFilterLabel').textContent=filterTargetRacks?'Hiện tất cả':'Ẩn kệ khác và tường';button.hidden=routeRackIds.size===0;
 }
 function resetRackFilter(){filterTargetRacks=false;routeRackIds.clear();applyRackFilter()}
 $('tripFilter').onclick=()=>{filterTargetRacks=!filterTargetRacks;applyRackFilter()};
