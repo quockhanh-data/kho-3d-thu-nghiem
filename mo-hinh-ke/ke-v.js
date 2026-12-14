@@ -20,7 +20,7 @@ export function taoHopKeV({THREE,group,mat}){
  const shelves=[
   {level:2,columnsPerHalf:15,rows:3,rowPitch:.145,empty:emptyV2},
   {level:3,columnsPerHalf:15,rows:3,rowPitch:.145,empty:new Set()},
-  {level:4,columnsPerHalf:11,rows:2,rowPitch:.225,empty:new Set(["3-2","4-2","6-1","12-2","13-1","13-2","14-2","15-2","16-2","17-2","18-2","19-2","20-2","21-1","21-2","22-1","22-2"])},
+  {level:4,columnsPerHalf:11,rows:2,rowPitch:.225,empty:new Set(["3-2","4-2","6-1","12-2","13-1","13-2","14-2","15-2","16-2","17-2","18-2","19-2","20-2","21-2","22-1","22-2"])},
  ];
  for(const {level,columnsPerHalf,rows,rowPitch,empty} of shelves){
   const pitch=3.82/columnsPerHalf;

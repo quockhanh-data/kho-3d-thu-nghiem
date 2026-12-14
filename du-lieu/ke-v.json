@@ -2654,5 +2654,13 @@
     "level": "3",
     "bin": "13",
     "binRow": "2"
+  },
+  {
+    "code": "09P132",
+    "name": "Phốt 150*180*14",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "21",
+    "binRow": "1"
   }
 ]
