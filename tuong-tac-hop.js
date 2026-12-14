@@ -12,6 +12,7 @@ export function khoiTaoTuongTacHop({
   rackV,
   rackL,
   rackM,
+  rackDD,
   rackG,
   rackF,
   getItems,
@@ -99,6 +100,7 @@ export function khoiTaoTuongTacHop({
       ...rackV.children,
       ...rackL.children,
       ...rackM.children,
+      ...rackDD.children,
       ...rackG.children,
       ...rackF.children,
     ].filter(o => o.userData.location);
@@ -112,13 +114,14 @@ export function khoiTaoTuongTacHop({
     const isI = hit.object.parent === rackI;
     const isX = hit.object.parent === rackX;
     const isV = hit.object.parent === rackV;
+    const isDD = hit.object.parent === rackDD;
     const isM = hit.object.parent === rackM;
     const isL = hit.object.parent === rackL;
     const isF = hit.object.parent === rackF;
     const isG = hit.object.parent === rackG;
     const isSmall = hit.object.parent === smallRack;
-    const row = (isK || isE || isI || isX || isV || isL || isM || isG || isF) ? pos.row : 5 - pos.row;
-    const targetRack = isE ? 'E01' : isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isM ? 'M01' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : 'A01';
+    const row = (isK || isE || isI || isX || isV || isL || isM || isDD || isG || isF) ? pos.row : 5 - pos.row;
+    const targetRack = isE ? 'E01' : isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isM ? 'M01' : isDD ? 'KDD' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : 'A01';
 
     const matches = getItems().filter(i => (
       (rackId(i.rack) === targetRack
@@ -152,6 +155,8 @@ export function khoiTaoTuongTacHop({
           ? `KỆ F THIẾT BỊ ĐIỆN · F${pos.face || "P"}${pos.level}`
         : isG
           ? `KỆ G BẾ BAO · G${pos.face || "P"}${pos.level}`
+        : isDD
+          ? `KỆ Đ BẾ BAO · Đ${pos.level}`
         : isM
           ? `KỆ M DỆT · M${pos.level}`
         : isL

@@ -1,0 +1,82 @@
+[
+  {
+    "code": "09TBP-BE0275",
+    "name": "Trục PU kim xăm lỗ (COUNTER ROLLER) - Z2W-11044A",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0281",
+    "name": "Bộ điện trở nhiệt của máy đóng đai tự động - FA-0409-U.9",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0286",
+    "name": "Trục băng tải trước cụm dán đầu - đáy",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0287",
+    "name": "Lô băng tải ra bao máy bế",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0294",
+    "name": "Trục lắp kim xăm lỗ máy bế bao (PIN RING-AXLE) - Z2R-09828",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0165",
+    "name": "Lô cao su (PU) rãnh trước dao cắt thân Z1W-10006D",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0164",
+    "name": "Động cơ servo 3000 vòng/phút",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0162",
+    "name": "Bánh răng lô kéo mảnh miếng dán đầu & đáy Z3T-03508 - GEAR WHEEL Z-30 M-3.5",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0153",
+    "name": "Dao cắt miếng dán đầu, đáy 200×50×6 (FLUSH CUT KNIFE) Z3T-03422A",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0152",
+    "name": "Dao cắt miếng dán van 375×50×6 (FLUSH CUT KNIFE) Z3T-03461",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1"
+  }
+]
