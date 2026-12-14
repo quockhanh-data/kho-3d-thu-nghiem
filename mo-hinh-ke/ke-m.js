@@ -38,6 +38,12 @@ export function taoHopKeM({THREE,group,mat}){
   }
  }
 
+ for(let col=7;col<=11;col++){
+  const x=-.09-(col-7+.5)*pitch;
+  const base=.28+3*.57+.10;
+  addBin(3,col,2,x,base,pitch-.025,col===8||col===9);
+ }
+
  function addBin(level,column,row,x,base,width,hasLabel){
   const location={level,column,row};
   themKhayMo((material,w,h,d,px,py,pz)=>{

@@ -1821,7 +1821,21 @@
     "rack": "KỆ K THIẾT BỊ ĐIỆN",
     "level": "0",
     "bin": "2",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ M DỆT",
+        "level": "3",
+        "bin": "8",
+        "binRow": "2"
+      },
+      {
+        "rack": "KỆ M DỆT",
+        "level": "3",
+        "bin": "9",
+        "binRow": "2"
+      }
+    ]
   },
   {
     "code": "09TBP-DE0225",
