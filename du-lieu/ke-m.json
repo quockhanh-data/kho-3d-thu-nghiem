@@ -388,5 +388,21 @@
     "level": "3",
     "bin": "6",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0428",
+    "name": "Nỉ châm dầu giải nhiệt khổ 50",
+    "rack": "KỆ M DỆT",
+    "level": "4",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0433",
+    "name": "Cốt ru lô đai go / trục con lăn dẫn go, AXLE Z4R-00011C",
+    "rack": "KỆ M DỆT",
+    "level": "4",
+    "bin": "2",
+    "binRow": "2"
   }
 ]
