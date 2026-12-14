@@ -2678,5 +2678,13 @@
     "level": "4",
     "bin": "14",
     "binRow": "2"
+  },
+  {
+    "code": "09P162",
+    "name": "Phốt ben 120*140*12",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2"
   }
 ]
