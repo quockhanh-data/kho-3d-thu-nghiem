@@ -78,5 +78,61 @@
     "level": "1",
     "bin": "11",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0306",
+    "name": "Đai treo thắng cơ của cuộn mảnh miếng dán van 350×1420×3 mm (BRAKE TAPE 350 × 1420 OPEN) Z3T-03785C",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0307",
+    "name": "Đai treo thắng cơ của cuộn mảnh miếng dán đầu đáy 180×1425×3 mm (BRAKE TAPE 180 × 1425 OPEN) Z3T-03576C",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0314",
+    "name": "Bộ Motor Servo cụm dán đầu đáy (MOTOR TRANSMISSION UNIT) VYC-00896",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0357",
+    "name": "Trục đỡ để lắp bộ cánh carbon Z4R-12307A",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0434",
+    "name": "Thanh nhựa trượt xích từ Z3C-05481A (CHAIN GUIDE AT THE TOP 1)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0435",
+    "name": "Thanh nhựa trượt xích từ Z3C-04975A (CHAIN GUIDE LOWER 2)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0282",
+    "name": "Thanh nhựa rãnh dẫn hướng (cụm dao cắt thân) Z3U-02515B",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1"
   }
 ]
