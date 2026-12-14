@@ -1,4 +1,4 @@
-import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=dd1';
+import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=dd1-tru-giua';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
 import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=v3-complete-1';
@@ -70,7 +70,7 @@ const doubleBinsRacks=[
   rack(-1.875,-22.30,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
   rack(-1.875,-25.70,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11})
 ];
-const rackDD=rack(-1.875,-28.90,8.05,1.05,'x',14,{style:'frame',levels:5,roof:true,rail:false});
+const rackDD=rack(-1.875,-28.90,8.05,1.05,'x',14,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
 // Nửa dưới Khúc 2 (từ vách ngăn Khúc 1 tới bàn máy tính):
 // Trái: B07 -> KỆ V PHỐT, BU LÔNG (khung 5 tầng giống KỆ U) kéo từ KỆ R tới mí đầu KỆ O; kế bên là KỆ X BU LÔNG (6 tầng, thấp hơn KỆ V).
 const rackV=rack(-5.35,1.10,8.0,1.10,'z',10,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});

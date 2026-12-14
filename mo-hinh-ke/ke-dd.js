@@ -3,9 +3,15 @@ import {themKhayMo} from '../ke-hang.js?v=v4-khay-a';
 export function taoHopKeDD({THREE,group,mat}){
  const body=mat('#315bcb'), label=mat('#e6cc75');
  const columns=11;
- const pitch=(group.userData.len-.24)/columns;
+ const outsideColumns=6;
+ const endInset=.12,centerInset=.09;
+ const bayWidth=group.userData.len/2-endInset-centerInset;
  for(let column=1;column<=columns;column++){
-  const x=(6-column)*pitch;
+  const isOutsideBay=column<=outsideColumns;
+  const pitch=bayWidth/(isOutsideBay?outsideColumns:columns-outsideColumns);
+  const x=isOutsideBay
+   ? group.userData.len/2-endInset-(column-.5)*pitch
+   : -centerInset-(column-outsideColumns-.5)*pitch;
   const location={level:1,column,row:1};
   themKhayMo((material,w,h,d,px,py,pz)=>{
    const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
