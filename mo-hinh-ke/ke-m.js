@@ -28,6 +28,16 @@ export function taoHopKeM({THREE,group,mat}){
   }
  }
 
+ for(let col=1;col<=6;col++){
+  const width=col===1?smallPitch:m2Pitch;
+  const left=col===1?0:smallPitch+(col-2)*m2Pitch;
+  const x=group.userData.len/2-.09-left-width/2;
+  for(let row=col===1?2:1;row<=2;row++){
+   const base=.28+3*.57+.10+(2-row)*.225;
+   addBin(3,col,row,x,base,width-.025,true);
+  }
+ }
+
  function addBin(level,column,row,x,base,width,hasLabel){
   const location={level,column,row};
   themKhayMo((material,w,h,d,px,py,pz)=>{

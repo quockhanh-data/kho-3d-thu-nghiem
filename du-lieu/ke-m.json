@@ -211,7 +211,15 @@
     "rack": "KỆ M DỆT",
     "level": "2",
     "bin": "7",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ M DỆT",
+        "level": "3",
+        "bin": "5",
+        "binRow": "2"
+      }
+    ]
   },
   {
     "code": "09TBP-DE0264",
@@ -235,7 +243,15 @@
     "rack": "KỆ M DỆT",
     "level": "2",
     "bin": "9",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ M DỆT",
+        "level": "3",
+        "bin": "4",
+        "binRow": "2"
+      }
+    ]
   },
   {
     "code": "09TBP-DE0042",
@@ -244,5 +260,133 @@
     "level": "2",
     "bin": "10",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0572",
+    "name": "Long đền bánh xe đẩy thoi Z4I-13264, sealing washer D41",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09DE0005",
+    "name": "Khung đối trọng thắng cơ máy RX 6.1 Pro Z3I-14029, frame 2.5 mm",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0215",
+    "name": "Màn hình biến tần LS 4 kW",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0373",
+    "name": "Khung đối trọng thắng cơ thoi máy dệt RX6, Z3I-12904 / Z3I-12222A",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-DE0520",
+    "name": "Dây kết nối sensor M8 × 1, 6 m, 3 cực AENZ-01015",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0150",
+    "name": "Dây tín hiệu nối sensor M12 × 1 AENZ-01019 / ENZ-1019",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0386",
+    "name": "Bu lông lục giác bộ báo đứt chỉ",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH1547",
+    "name": "Dây kết nối tín hiệu M12 × 1 AENZ-01012",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0371",
+    "name": "Cuộn coil của bộ châm silicon máy dệt RX6",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH0162",
+    "name": "Đồng hồ nhiệt Fuji PXR5-TCY1-8W000-A",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1210",
+    "name": "Đồng hồ nhiệt (XBD)",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1212",
+    "name": "Đồng hồ nhiệt 0–400 độ",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1222",
+    "name": "Đồng hồ nhiệt (TQ)",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1224",
+    "name": "Đồng hồ nhiệt độ dệt 400 °C",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0203",
+    "name": "Đồng hồ nhiệt (dao xẻ mành máy dệt)",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-DE0103",
+    "name": "Nam châm phi 15 × 5 máy dệt (XBD)",
+    "rack": "KỆ M DỆT",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2"
   }
 ]
