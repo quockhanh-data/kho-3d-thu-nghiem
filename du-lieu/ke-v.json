@@ -1219,7 +1219,7 @@
     "code": "09P116.1",
     "name": "Phốt 70*110*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
-    "level": "2",
+    "level": "4",
     "bin": "6",
     "binRow": "1"
   },
@@ -2436,7 +2436,7 @@
     "name": "Phốt 70*100*10",
     "rack": "KỆ V PHỐT, BU LÔNG",
     "level": "4",
-    "bin": "6",
+    "bin": "7",
     "binRow": "1"
   },
   {
