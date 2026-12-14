@@ -144,7 +144,7 @@ export function khoiTaoTuongTacHop({
     head.className = 'box-details-head';
 
     const heading = document.createElement('strong');
-    const unitLabel = pos.kind === 'roll' ? 'Cuộn vải' : (isI || (isK && pos.level === 0)) ? 'Khay' : (isK && pos.level === 4) ? 'Ô' : 'Hộp';
+    const unitLabel = (isDD && pos.level === 2 && pos.column === 12) ? 'Khay' : (isI || (isK && pos.level === 0)) ? 'Khay' : (isK && pos.level === 4) ? 'Ô' : 'Hộp';
     const rackLabel = isE
       ? `KỆ E THIẾT BỊ ĐIỆN · E${pos.level}`
       : isK
