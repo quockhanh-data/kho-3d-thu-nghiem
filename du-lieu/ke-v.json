@@ -1176,6 +1176,30 @@
     "binRow": "1"
   },
   {
+    "code": "09TBP-BL260",
+    "name": "Lục giác chìm M5*17",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "0",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BL261",
+    "name": "Lục giác chìm M5*19",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "0",
+    "bin": "19",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-BL262",
+    "name": "Lục giác chìm (âm) M5*5 ANSG-03014 (HEADLESS SCREW)",
+    "rack": "KỆ V PHỐT, BU LÔNG",
+    "level": "0",
+    "bin": "19",
+    "binRow": "4"
+  },
+  {
     "code": "09P113",
     "name": "Phốt 68*83*10 chịu nhiệt máy nén khí kobleco",
     "rack": "KỆ V PHỐT, BU LÔNG",

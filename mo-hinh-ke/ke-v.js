@@ -13,7 +13,7 @@ export function taoHopKeV({THREE,group,mat}){
  for(let col=1;col<=19;col++)for(let row=1;row<=4;row++){
   const pitch=col<=10?3.82/10:3.82/9,x=col<=10?3.91-(col-.5)*pitch:-.09-(col-10-.5)*pitch,y=.28+.11+(4-row)*.105,w=pitch-.015;
   const box=new THREE.Mesh(new THREE.BoxGeometry(w,.10,.70),row===1?v1Colors[col-1]:body);box.position.set(x,y,0);box.userData.location={level:0,column:col,row};group.add(box);
-  if(col<19||row===1){const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.68,.022,.012),label);tag.position.set(x,y+.025,.356);group.add(tag);}
+  const tag=new THREE.Mesh(new THREE.BoxGeometry(w*.68,.022,.012),label);tag.position.set(x,y+.025,.356);group.add(tag);
  }
  const trayBlue=mat('#315bcb'),trayPink=mat('#eaa19b'),trayYellow=mat('#e6cc75');
  const emptyV2=new Set(["6-1","1-2","1-3","10-3","11-3","12-3","13-3","14-3","15-2","15-3","2-3","25-2","3-3","30-2","4-3","5-2","5-3","6-2","6-3","7-2","7-3","8-3","9-3"]);
