@@ -105,11 +105,19 @@
   },
   {
     "code": "09TBP-BE0357",
-    "name": "Trục đỡ để lắp bộ cánh carbon Z4R-12307A",
+    "name": "Trục đỡ đế lắp bộ cánh carbon Z4R-12307A AXLE",
     "rack": "KỆ Đ BẾ BAO",
     "level": "2",
     "bin": "4",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ Đ BẾ BAO",
+        "level": "4",
+        "bin": "2",
+        "binRow": "1"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0434",
@@ -262,5 +270,181 @@
     "level": "3",
     "bin": "11",
     "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0358",
+    "name": "Trục đỡ đế lắp bộ cánh carbon Z4R-12074B AXLE",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0277",
+    "name": "Đầu van xả khí VACUUM SUCTION NOZZLE INSERT VN APXD-01028 cụm giác hút",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "1",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0283",
+    "name": "Lò xo máng dẫn đai của máy đóng đai tự động FA-0808-00 R.H. Bandway Flap Spring",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "2",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0355",
+    "name": "Cốt trục Puly cánh carbon Z3R-10942-SHAFT",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0284",
+    "name": "Lò xo máng dẫn đai của máy đóng đai tự động FA-0810-00 L.H. Lower Spring (weak)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "3",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0348",
+    "name": "Past nhựa xả khí cụm mở miệng bao phải - Z4U-02818 DEFLECTOR_DS",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0285",
+    "name": "Bánh xe đai 15x100 (máy bế)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0347",
+    "name": "Past nhựa xả khí cụm mở miệng bao trái - Z4U-02819A DEFLECTOR_OS",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0288",
+    "name": "Ổ đỡ trục băng tải ra bao máy bế",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0344",
+    "name": "Cốt dao cắt đầu (dao trên)  Z2R-09631A",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0295",
+    "name": "Đai ốc gai của trục kim xăm lỗ máy bế bao (SHAFT NUT KM15 M75 X 2) AVWM-01034",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0343",
+    "name": "Bánh răng nghiêng cụm dao cắt đầu (dao trên) GEAR WHEEL Z=53_M=3 Z3T-03474",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0296",
+    "name": "Bạc định vị hình côn của trục kim xăm lỗ máy bế bao (CONE CLAMPING ELEMENT) Z4O-02869A",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0342",
+    "name": "Long đền D22.5/D10.5/3.5 pha…",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0297",
+    "name": "Bạc định vị hình côn của trục kim xăm lỗ máy bế bao (CONE CLAMPING ELEMENT) Z4O-02868B",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0341",
+    "name": "Long đền D22.5/D9/3.5 Z4R-10125 pha gang-SPACER WASHER D22,5/D9/3,5",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0298",
+    "name": "Phốt 32×45×7",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0337",
+    "name": "Van thủy lực bộ lên cuộn",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0299",
+    "name": "Khớp nối nước nóng ADFI-01497",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0335",
+    "name": "Then chốt A14 x 6 x 50 bánh răng dao dưới",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0336",
+    "name": "Then chốt A14 x 9 x 280 dao cắt",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0300",
+    "name": "Lò xo kéo D28.8 x 359 wire 3.2 bộ ru lô bù mành ATFZ-01055",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "11",
+    "binRow": "2"
   }
 ]

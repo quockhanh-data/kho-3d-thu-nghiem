@@ -36,6 +36,14 @@ export function taoHopKeDD({THREE,group,mat}){
  addRoll(3,11,dd3FabricX+.19,.16,.33);
  addRoll(3,11,dd3FabricX-.19,.14,.25);
 
+ const dd4Columns=11;
+ const dd4Pitch=bayWidth/dd4Columns;
+ for(let column=1;column<=dd4Columns;column++){
+  const x=group.userData.len/2-endInset-(column-.5)*dd4Pitch;
+  addBin(4,column,x,dd4Pitch,true,1,.225);
+  addBin(4,column,x,dd4Pitch,true,2);
+ }
+
  function addRoll(level,column,x,radius,height){
   const location={level,column,row:1};
   const roll=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,height,32),fabric);
@@ -56,14 +64,14 @@ export function taoHopKeDD({THREE,group,mat}){
   group.add(core);
  }
 
- function addBin(level,column,x,pitch,hasLabel){
-  const location={level,column,row:1};
+ function addBin(level,column,x,pitch,hasLabel,row=1,heightOffset=0){
+  const location={level,column,row};
   themKhayMo((material,w,h,d,px,py,pz)=>{
    const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
    part.position.set(px,py,pz);
    part.userData.location=location;
    group.add(part);
-  },{x,base:.28+level*.57+.10,width:pitch-.025,front:.49,back:-.40,body,label:hasLabel?label:null});
+  },{x,base:.28+level*.57+.10+heightOffset,width:pitch-.025,front:.49,back:-.40,body,label:hasLabel?label:null});
  }
 }
 
