@@ -1063,7 +1063,7 @@
   },
   {
     "code": "09TBP-BE0169",
-    "name": "Đầu cốt lô PU kéo bao (trục phía motor), máy bế bao Z3R-10788C FLANGED_2",
+    "name": "Đầu cốt trục lô PU rãnh (phía Motor kéo) Z3R-10788C FLANGED_2 - (lô trên)",
     "rack": "KỆ D BẾ BAO",
     "level": "4",
     "bin": "3",
@@ -1072,7 +1072,7 @@
   },
   {
     "code": "09TBP-BE0170",
-    "name": "Bánh xe (lô) cao su ép dẫn miếng dán (05782)",
+    "name": "Bánh xe (lô) PU ép dẫn miếng dán (Z3C-05782)",
     "rack": "KỆ D BẾ BAO",
     "level": "4",
     "bin": "4",
@@ -1081,7 +1081,7 @@
   },
   {
     "code": "09TBP-BE0172",
-    "name": "Trục băng tải ra bao sau dán đầu đáy",
+    "name": "Trục băng tải ra bao sau dán đầu đáy Z3R-10152A SHAFT máy 1",
     "rack": "KỆ D BẾ BAO",
     "level": "4",
     "bin": "5",
@@ -1099,7 +1099,7 @@
   },
   {
     "code": "09TBP-BE0181",
-    "name": "Bánh xe nhôm băng tải 3 phần máy bế",
+    "name": "Bánh xe nhôm băng tải 3 phân máy bế",
     "rack": "KỆ D BẾ BAO",
     "level": "4",
     "bin": "7",
