@@ -362,19 +362,37 @@
   },
   {
     "code": "09TBP-BE0249",
-    "name": "Thanh nhựa rãnh dẫn hướng 1 (cụm chân đẩy bao) Z3C-05445A",
+    "name": "Thanh nhựa dẫn hướng 1 (cụm chân đẩy bao) GUIDANCE 1 - Z3C-05445A",
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "4",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "3",
+        "bin": "9",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0250",
-    "name": "Thanh nhựa rãnh dẫn hướng 2 (cụm chân đẩy bao) Z3C-05446A",
+    "name": "Thanh nhựa dẫn hướng 2 (cụm chân đẩy bao) GUIDANCE_2 - Z3C-05446A",
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "5",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "3",
+        "bin": "10",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0303",

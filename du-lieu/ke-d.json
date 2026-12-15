@@ -1537,5 +1537,122 @@
     "bin": "8",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE0221",
+    "name": "Bánh xe nhôm tải bao Z4A-04964 (71x42x37)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0220",
+    "name": "Bánh xe nhôm tải bao Z4A-04968 (50x42x40)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0219",
+    "name": "Bánh xe nhôm tải bao Z4A-04967 (148x55x40)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0251",
+    "name": "Lò xo trục bánh xe kéo miếng dán (EXTENSION SPRING OU D17,5 X 94 WIRE D2,5) ATFZ-01054",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0218",
+    "name": "ĐẦU CỐT LÔ PU KÉO BAO-máy bế bao - Z3R-10787A - FLANGED_3 đầu trục lô PU rãnh (lô trên) ngắn",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0253",
+    "name": "Bộ chỉnh kim xăm (POSITION INDICATOR) ABHR-01039",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0217",
+    "name": "Trục rãnh thổi khí nóng Z3R-10723 (ROTARY_VALVE)-máy bế 3.1+3.2+4.1",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0254",
+    "name": "Sợi cáp tay lắp giác hút chân không (OPENER WIRE_ASSEMBLED) Z4C-05324",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0216",
+    "name": "Thanh khử từ trên AIVI-01087 IONISING ROD active l=650mm 24VDC ONISING BAR BOTTOM POSITION [Nhãn khay: Motor Servo I=5 VYC-01322; cần đối chiếu]",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0255",
+    "name": "Bạc Elíp, giá lắp cánh carbon (SLIDING BLOCK) Z4U-02655B",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0211",
+    "name": "PULLEY TRƠN DẪN HƯỚNG - Z4A-05731",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0256",
+    "name": "Bạc tròn, lắp trục cánh carbon (FLOW CASE) Z4U-02656B",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0208",
+    "name": "Cuộn cảm của bộ đục lỗ (ATMG-01018) SIMPLE STROKE-INDUCTOR FN 20N, 505N, 24VDC, 5% ED",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
   }
 ]
