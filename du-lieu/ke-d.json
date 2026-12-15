@@ -33,7 +33,16 @@
     "level": "1",
     "bin": "3",
     "binRow": "1",
-    "face": "P"
+    "face": "P",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "5",
+        "face": "P",
+        "bin": "",
+        "binRow": ""
+      }
+    ]
   },
   {
     "code": "09TBP-BE0003",
@@ -285,7 +294,16 @@
     "level": "2",
     "bin": "3",
     "binRow": "2",
-    "face": "P"
+    "face": "P",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "5",
+        "face": "P",
+        "bin": "",
+        "binRow": ""
+      }
+    ]
   },
   {
     "code": "09TBP-BE0104",
@@ -817,5 +835,23 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0248",
+    "name": "Dây đai thép chuyển bao 20*1*18550mm (STEEL BAND) Z4W-10212",
+    "rack": "KỆ D BẾ BAO",
+    "level": "5",
+    "face": "P",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09TBP-BE0311",
+    "name": "Ống bố chịu nhiệt, quạt hút khí đầu dao cắt máy bế (SUCTION-PRESSURE HOSE IND38 X AUD47) ADSL-01329",
+    "rack": "KỆ D BẾ BAO",
+    "level": "5",
+    "face": "P",
+    "bin": "",
+    "binRow": ""
   }
 ]

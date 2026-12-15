@@ -1,5 +1,5 @@
-import {themKhayMo} from './ke-hang.js?v=dd5-thanh-nhua';
-import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=dd5-thanh-nhua';
+import {themKhayMo} from './ke-hang.js?v=dp5-nua-sau';
+import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=dp5-nua-sau';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
 import {taoHopFP2,taoHopFP3,taoHopFT1,taoHopFT2,taoHopFT3} from './mo-hinh-ke/ke-f.js?v=v3-complete-1';
@@ -14,7 +14,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=dp1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=dd5-thanh-nhua';
+import {taoKeHang} from './ke-hang.js?v=dp5-nua-sau';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -148,6 +148,19 @@ for(let column=9;column<=16;column++)for(let row=1;row<=2;row++){
   part.userData.location=location;
   rackD.add(part);
  },{x,base:.28+3*.57+.10+(2-row)*.225,width:dp1InnerPitch-.025,front:-.67,back:-.08,body:dp1Body,label:null});
+}
+// Các nhãn DP5 tại nửa phía trong, sau trụ giữa; khoảng cách minh họa theo thứ tự ảnh.
+const dp5Codes=['09TBP-BE0248','09TBP-BE0311','09TBP-BE0069','09TBP-BE0076'];
+for(let i=0;i<dp5Codes.length;i++){
+ const code=dp5Codes[i],x=-.65-i*.88;
+ const part=new THREE.Mesh(new THREE.BoxGeometry(.78,.07,.16),mat('#c7d0d1'));
+ part.position.set(x,3.22,-.32);part.userData.itemCode=code;rackD.add(part);
+ if(typeof document==='undefined')continue;
+ const c=document.createElement('canvas');c.width=512;c.height=96;const ctx=c.getContext('2d');
+ ctx.fillStyle='#fff6d8';ctx.fillRect(0,0,512,96);ctx.fillStyle='#172d48';
+ ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='bold 42px sans-serif';ctx.fillText(code,256,48);
+ const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
+ const label=new THREE.Sprite(new THREE.SpriteMaterial({map:tex}));label.position.set(x,3.12,-.76);label.scale.set(.82,.16,1);rackD.add(label);
 }
 const rackDD=rack(-1.875,-28.90,8.05,1.05,'x',14,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
 // Nửa dưới Khúc 2 (từ vách ngăn Khúc 1 tới bàn máy tính):
@@ -312,7 +325,7 @@ function makeRackTag(code,x,z,tagY=3.8){
   return sp;
 }
 const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const maxY=new THREE.Box3().setFromObject(g).max.y;const tag=makeRackTag(id,g.userData.x,g.userData.z,maxY+0.52);return{id,section,group:g,tag,...g.userData}});
-const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./du-lieu/danh-sach.json?v=dp1',{signal:controller.signal,cache:'no-cache'});if(!response.ok)throw new Error('Không tải được danh sách kệ');const files=await response.json();if(!Array.isArray(files)||files.some(f=>typeof f!=='string'||!/^ke-[a-z0-9-]+\.json$/.test(f))||new Set(files).size!==files.length)throw new Error('Danh sách kệ không hợp lệ');const groups=await Promise.all(files.map(async file=>{const r=await fetch('./du-lieu/'+file+'?v=dd5-thanh-nhua',{signal:controller.signal,cache:'no-cache'});if(!r.ok)throw new Error('Không tải được dữ liệu kệ');const data=await r.json();if(!Array.isArray(data))throw new Error('Dữ liệu kệ không hợp lệ');return data}));const data=groups.flat();if(new Set(data.map(i=>String(i.code||'').toLowerCase())).size!==data.length)throw new Error('Mã vật tư bị trùng');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};const changedRacks=new Set(['A01','C04','I01','L01','B07']);if(changedRacks.has(rackId(shared.rack))&&rackId(item.rack)===rackId(shared.rack)&&String(item.bin??'')===String(shared.bin??'')&&String(item.binRow??'')===String(shared.binRow??'')&&levelNumber(item.level)===levelNumber(shared.level)+1)merged.level=shared.level;for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;updateBinCodeMarkers();renderItems();$('addItem').disabled=false;}
+const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./du-lieu/danh-sach.json?v=dp1',{signal:controller.signal,cache:'no-cache'});if(!response.ok)throw new Error('Không tải được danh sách kệ');const files=await response.json();if(!Array.isArray(files)||files.some(f=>typeof f!=='string'||!/^ke-[a-z0-9-]+\.json$/.test(f))||new Set(files).size!==files.length)throw new Error('Danh sách kệ không hợp lệ');const groups=await Promise.all(files.map(async file=>{const r=await fetch('./du-lieu/'+file+'?v=dp5-nua-sau',{signal:controller.signal,cache:'no-cache'});if(!r.ok)throw new Error('Không tải được dữ liệu kệ');const data=await r.json();if(!Array.isArray(data))throw new Error('Dữ liệu kệ không hợp lệ');return data}));const data=groups.flat();if(new Set(data.map(i=>String(i.code||'').toLowerCase())).size!==data.length)throw new Error('Mã vật tư bị trùng');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};const changedRacks=new Set(['A01','C04','I01','L01','B07']);if(changedRacks.has(rackId(shared.rack))&&rackId(item.rack)===rackId(shared.rack)&&String(item.bin??'')===String(shared.bin??'')&&String(item.binRow??'')===String(shared.binRow??'')&&levelNumber(item.level)===levelNumber(shared.level)+1)merged.level=shared.level;for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;updateBinCodeMarkers();renderItems();$('addItem').disabled=false;}
 let selectedItem=null,currentEditCode=null,activeTrip=null,multiSelectMode=false;const pickCodes=[];let routeGroup=new THREE.Group();scene.add(routeGroup);
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
 let filterTargetRacks=false, routeRackIds=new Set();
@@ -912,6 +925,7 @@ function binLocationKey(level,column,row,face=''){
   return JSON.stringify([level,column,row,face]);
 }
 function findPickBox(r,item){
+  if(r.id==='KD1' && levelNumber(item.level)===5 && !item.bin) return r.group.children.find(o=>o.userData.itemCode===item.code)||null;
   if(r.id==='KDD' && levelNumber(item.level)===5 && !item.bin) return r.group.children.find(o=>o.userData.itemCode===item.code)||null;
   const col=Number(item.bin),level=levelNumber(item.level),row=level===4&&r.id==='C04'?item.binRow:Number(item.binRow);
   if(!col||!row||!Number.isFinite(level))return null;
