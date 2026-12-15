@@ -529,5 +529,149 @@
     "bin": "15",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0141",
+    "name": "Bộ gioăng ADN-32-P-A (673623)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0108",
+    "name": "Cáp chặn (Z4C - 05317D)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0140.1",
+    "name": "Điện trở tổ ong HEATING ELEMENT 115.214, 3 x 400V, 18kW, 900°C",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0109",
+    "name": "Bạc elip bằng nhựa chống mòn cụm dao cắt (Z4U - 02660A) GUIDE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0140",
+    "name": "Điện trở tổ ong type 38C, P= 15kW U= 3 x 400V 900°C (AIHR-01039)-HEATING ELEMENT",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0110",
+    "name": "Khung nhôm Lắp bộ dao cắt thân phải (Z3A-05412B) SIDE PLATE_1",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0139",
+    "name": "Dây đai 1.2*35*2110",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0111",
+    "name": "Khung nhôm Lắp bộ dao cắt thân trái (Z3A-05413B) SIDE PLATE_2",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0138",
+    "name": "Dây curoa răng 960-8MHTD -20 (AARZ-01304) TOOTH BELT 960-8MHTD-20",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0112",
+    "name": "Thanh nhựa dẫn hướng chân carbon định hình (Z3C-05424C) CHAIN SLIDING TRACK 365",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0137",
+    "name": "Dây đai TS1.5 - 30*960",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0113",
+    "name": "Miếng kẹp trên (AZFK - 01401)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0136",
+    "name": "Dây đai - AARF-01388 - FLAT BELT F-1 15*985",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0114",
+    "name": "Miếng kẹp dưới (AZFK - 01400)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0135",
+    "name": "Dây curoa răng cụm dán 15T5/1500 (AARZ-01140) TOOTH BELT 15T5/1500",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0115",
+    "name": "Quạt hút trên cụm miếng dán máy bế (ARVP-01073)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
   }
 ]
