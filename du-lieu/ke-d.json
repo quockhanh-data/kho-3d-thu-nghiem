@@ -673,5 +673,149 @@
     "bin": "8",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0134",
+    "name": "Dây curoa răng 25AT10 - L920 (AARZ-01291) TOOTH BELT 25 AT10/920",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0116",
+    "name": "Quạt thổi dưới cụm miếng dán máy bế (ARVP-01044)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0133",
+    "name": "Dây curoa POLY-V-BELT 1600 PJ 12 (AARK-01215)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0117",
+    "name": "Dây curoa răng 1800-8MGT3-30 (AARZ-01301) TOOTH BELT POWER GRIP GT3 1800-8MGT3-30",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0132",
+    "name": "Đầu nối nhôm Pit tông cụm thổi khí nóng (Z4I-11372A) JOINT HEAD_BALL BEARING",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0119",
+    "name": "Dây curoa răng (AARZ-01274 )-SPUR TOOTHED BELT 25 AT10/1260 - Cụm chân đẩy bao",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0131",
+    "name": "Dây đai F-1 35 x 2110 (AARF-01361)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0121",
+    "name": "Dây đai răng giác hút 5M-25x1420 Z=284 (AARZ-01281/AARZ-01386) (TOOTH BELT OMEGA 5MHP-25 X 1420 T=284)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0130",
+    "name": "Dây đai (AARF-01362) FLAT BELT F-1 35 X 1915",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0122",
+    "name": "Dây đai răng cụm cánh carbon (AARZ-01273) SPUR TOOTH BELT 25 AT10/1210",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0129",
+    "name": "Dây đai răng 2 mặt cụm cắt TP1040-8MGT-50; Z=130; B=50 (AARZ-01287) (Tooth belt power grip)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0123",
+    "name": "Dây đai răng GT3- 2400 - 8MGT3 Z=300 B=20 (AARZ-01286) TOOTH BELT POWER GRIP",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0127",
+    "name": "Băng tải FLAT BELT F-1 180x4037 ( AARF-01481 )",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0124",
+    "name": "Dây curoa răng cụm dao cắt thân AARZ-01277 SPUR TOOTH BELT 25 AT10/3000",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0126",
+    "name": "Dây đai F1 180 x 5440 (AARF-01364) băng tải FLAT BELT 180 x 5440",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0125",
+    "name": "Dây đai (băng tải) (AARF-01363) FLAT BELT F-1 250 x 1810",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
