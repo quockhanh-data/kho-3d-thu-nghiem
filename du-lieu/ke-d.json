@@ -934,5 +934,50 @@
     "bin": "12",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0151.1",
+    "name": "Dây đai F-1.5 x 15x1255 (FLAT BELT) AARF-01370",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0152SC",
+    "name": "Dao cắt miếng dán van 375*50*6 FLUSH CUT KNIFE Z3T-03461",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0155",
+    "name": "Hộp GT motor servo kéo miếng dán AAGP-00015 PLANETARY GEAR I=15 Mn=110Nm Mmax=176Nm",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0159",
+    "name": "Khóa sên xích từ AATV-01063",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0163",
+    "name": "Bánh răng cụm bánh xe kéo mành miếng dán đầu & đáy Z4T-03537A - GEAR WHEEL_Z-20_M-3.5",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
   }
 ]
