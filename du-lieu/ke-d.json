@@ -852,7 +852,16 @@
     "level": "5",
     "face": "P",
     "bin": "",
-    "binRow": ""
+    "binRow": "",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "7",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0142",
@@ -979,5 +988,23 @@
     "bin": "21",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0313",
+    "name": "Khung đựng bao dán PP",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0323.1",
+    "name": "Giảm chấn 6 cánh GS19",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
   }
 ]
