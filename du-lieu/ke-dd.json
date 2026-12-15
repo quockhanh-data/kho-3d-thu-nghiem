@@ -181,7 +181,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "2",
     "bin": "12",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "4",
+        "bin": "2",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0245",

@@ -853,5 +853,86 @@
     "face": "P",
     "bin": "",
     "binRow": ""
+  },
+  {
+    "code": "09TBP-BE0142",
+    "name": "Xy lanh khí ADN 32-30 - A - P - A (536273)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0144",
+    "name": "Van bơm khí trục Air shaft cụm xả mành (AZFK-01397) AIR DISTRIBUTOR f. PSW-F/ Zng. Pos. 06",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0145",
+    "name": "Ruột air shaft cụm xả mành bế bao (AZFK-01394) FLAT HosE f. PSW-F /Zng . pos. 02",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0146",
+    "name": "Nhíp thẹp kẹp trục Air shaft (AZFK-01402) CLAMPING SPRING Zng. pos. 09",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0147",
+    "name": "Miếng bảo vệ vải Air shaft AZFK-01395) GUARD BAND f . PSW-F/ Zng. pos. 10",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0148",
+    "name": "Vòng kim xăm lỗ 10.800 kim Z3T-03411A - NEEDLE SLEEVE ID76/145 10.800 needles",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0149",
+    "name": "Vòng kim xăm lỗ 31.200 kim Z3T-03358A - NEEDLE SLEEVE ID76/145 31.200 needles (Z3T-03358B)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0150",
+    "name": "Vòng kim xăm lỗ 21.600 kim Z3T-03412A - NEEDLE SLEEVE ID76/145 21.600 needles",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0151",
+    "name": "Dây đai F-1 15x1250 (FLAT BELT F-1 15 x 1250) AARF-01370",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
   }
 ]
