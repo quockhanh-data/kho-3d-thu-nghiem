@@ -47,6 +47,20 @@ export function taoHopKeDD({THREE,group,mat}){
   addBin(4,column,x,dd4Pitch,true,2);
  }
 
+ // Vật tư dài trên tầng Đ5; vị trí ngang chỉ mang tính minh họa.
+ const guides=[['09TBP-BE0340',1.65,-.10],['09TBP-BE0436',-1.65,.10]];
+ for(const [code,x,z] of guides){
+  const guide=new THREE.Mesh(new THREE.BoxGeometry(2.15,.055,.09),mat('#e2e9db'));
+  guide.position.set(x,3.24,z);guide.userData.itemCode=code;group.add(guide);
+  if(typeof document==='undefined')continue;
+  const canvas=document.createElement('canvas');canvas.width=512;canvas.height=96;
+  const ctx=canvas.getContext('2d');ctx.fillStyle='#fff6d8';ctx.fillRect(0,0,512,96);
+  ctx.fillStyle='#172d48';ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='bold 42px sans-serif';ctx.fillText(code,256,48);
+  const texture=new THREE.CanvasTexture(canvas);texture.colorSpace=THREE.SRGBColorSpace;
+  const label=new THREE.Sprite(new THREE.SpriteMaterial({map:texture}));
+  label.position.set(x,3.13,.57);label.scale.set(1.35,.25,1);group.add(label);
+ }
+
  function addRoll(level,column,x,radius,height){
   const location={level,column,row:1};
   const roll=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,height,32),fabric);

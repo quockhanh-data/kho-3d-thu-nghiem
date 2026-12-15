@@ -638,5 +638,17 @@
     "level": "4",
     "bin": "23",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0340",
+    "name": "Thanh nhựa dẫn hướng đai thép AHKP-01001 RAILING GUIDE 40 X 10 X 800 (30 X3)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "5"
+  },
+  {
+    "code": "09TBP-BE0436",
+    "name": "Thanh nhựa trượt xích từ Z3C-05887 CHAIN GUIDE_LOWER_3",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "5"
   }
 ]
