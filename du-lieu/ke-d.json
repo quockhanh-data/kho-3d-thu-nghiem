@@ -1249,5 +1249,86 @@
     "bin": "23",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE0276",
+    "name": "Nắp bịt (nhựa) đầu gắn giác hút chân không SEALING PLUG Z4U-02785",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0275SC",
+    "name": "Trục PU kim xăm lỗ (COUNTER ROLLER) - Z2W-11044A",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0278",
+    "name": "Đèn báo (DIODE (SIGNAL COLUMN) green, 24V AC/DC, LED) AEMO-01038",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0279",
+    "name": "Đèn báo (DIODE (SIGNAL COLUMN) red, 24V AC/DC, LED) AEMO-01039",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0274",
+    "name": "Đế dao cắt van (ZOC-04477G; Z0A-04819; VYC-01477E) KNIFE_CARRIER_VP",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0272",
+    "name": "Cánh bơm máy TemPro (máy gia nhiệt nước) IMPELLER F.PUMP T-401 50/60 HZ - AZFK-02064",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0270",
+    "name": "Lô bọc cao su (lô kéo miếng dán đầu đáy) máy bế bao",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0269.1",
+    "name": "Chân đẩy bao máy bế X4",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0269",
+    "name": "Chân đẩy bao máy bế - Z4C-05375 (XBD)-máy bế bao 2 (máy mới) CATCH Z4C-05375A",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
   }
 ]

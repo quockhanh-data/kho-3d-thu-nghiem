@@ -5,7 +5,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "1",
     "bin": "1",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "2",
+        "bin": "3",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0281",
@@ -17,19 +26,37 @@
   },
   {
     "code": "09TBP-BE0286",
-    "name": "Trục băng tải trước cụm dán đầu - đáy",
+    "name": "Trục băng tải trước cụm dán đầu - đáy (Z3R-11120A) máy 2+3",
     "rack": "KỆ Đ BẾ BAO",
     "level": "1",
     "bin": "3",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "2",
+        "bin": "6",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0287",
-    "name": "Lô băng tải ra bao máy bế",
+    "name": "Lô băng tải ra bao (lô kéo) Z3R-10153 DRIVE ROLLER ARCHED D74 X 275",
     "rack": "KỆ Đ BẾ BAO",
     "level": "1",
     "bin": "4",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "2",
+        "bin": "7",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0294",
@@ -200,11 +227,20 @@
   },
   {
     "code": "09TBP-BE0282",
-    "name": "Thanh nhựa rãnh dẫn hướng (cụm dao cắt thân) Z3U-02515B",
+    "name": "Thanh dẫn hướng (Z3U-02515B/Z3U-02515C) cụm dao cắt thân GUIDANCE",
     "rack": "KỆ Đ BẾ BAO",
     "level": "2",
     "bin": "5",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "2",
+        "bin": "4",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-KH0994",
@@ -375,7 +411,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "1",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "2",
+        "bin": "1",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0283",
@@ -415,7 +460,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "4",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "2",
+        "bin": "5",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0347",
@@ -431,7 +485,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "5",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "2",
+        "bin": "8",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0344",
