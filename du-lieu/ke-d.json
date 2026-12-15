@@ -1330,5 +1330,95 @@
     "bin": "8",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE0268",
+    "name": "Bát (Đế) gắn giác hút chân không (Z2U-02494) NOZZLE HOUSING SHORT",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0289",
+    "name": "Motor hộp số thay đổi khổ bao 0.25KW 50Hz 90.7/min ARDS-02130",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0267",
+    "name": "Bát (Đế) gắn giác hút chân không (Z2U-02495) NOZZLE HOUSING_LONG",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0290",
+    "name": "Xích RS10B-1 5/8\" X 3/8\" X 2428,875 LG Kéo băng tải dán đầu AATK-01177 SINGLE ROLLER CHAIN RS10B-1 5/8\" X 3/8\" X 2428,875 LG",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0265",
+    "name": "Tấm lắp chân định hình (SIDE PLATE) Z3D-00475A",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0263",
+    "name": "Khớp nối giảm chấn ROTEX GS24 (ROTEX CLUTCH COMPACT D16/D20) AAKW-01116",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0260",
+    "name": "Đầu nối pít tông (mắt trâu) (SWIVEL HEAD WITH INSIDE THREAD M8 X D8H7) APBK-01045",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0259",
+    "name": "Ống cách nhiệt điện trở tổ ong AIHZ-01022 PROTECTIVE TUBE D85/90 X 21 MM",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0258",
+    "name": "Vòng bi (GROOVED BALL BEARING D30/D62/16) ALRK-01044",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0257",
+    "name": "Đệm nhựa đầu đột lỗ (INSERT) Z4U-02432A",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
   }
 ]
