@@ -385,5 +385,140 @@
     "bin": "7",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0099",
+    "name": "Bộ chân đẩy bao",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0083",
+    "name": "Vòng bi D6/D19/6 (ALRK-01005 , LRK-1005) GROOVED BALL BEARING D6/D19/6",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0098",
+    "name": "Trục đỡ đế bộ chân đẩy bao (Z4R-12356C)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0084",
+    "name": "Cốt vòng bi (Z4R-12221) AXLE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0097",
+    "name": "Vít đầu côn định vị M5 x 10 (ANSE-01142, NSE-1142) COUNTERSUNK SCREW M5 X 10",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0085",
+    "name": "Chốt 8 ly (AARU-01003, ARU-1003) ROUND BELT D 8 MM",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0096",
+    "name": "Bạc nhựa tròn chống mòn (Z4U-02690A) FLOATING BUSH WITH SHOULDER",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0086",
+    "name": "Khối định vị trên (Z4K-08305B) BACKSTOP",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0095",
+    "name": "Ống dẫn (bạc lót) chân lấy bao (Z4T-05976; Z4T-05382) FLOATING BUSH D12 X D14 X 22",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0087",
+    "name": "Khối định vị dưới (Z4K-08826) có ngàm gài lò xo chân đẩy bao BACKSTOP_SPRING",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0094",
+    "name": "Đế chân đẩy bao (Z3A-05786A) BRACKET",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0088",
+    "name": "Bạc sắt tròn của bộ đế lắp chân đẩy bao (ALGL-01157) FLOATING BUSH W/SHOULDFER D10 X D12 X 7 - D18 X 1",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0092",
+    "name": "Lò xo đàn hồi chân đẩy bao D9 x 19 ( ATFD-01113 , TFD-1113) PRESSURE SPRING OU D9 X 19,0 WIRE D1",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0091",
+    "name": "Cốt định vị Z4R-12089 SPACER",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0090",
+    "name": "Vòng đệm (ANCP-01012, NCP-1012)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
