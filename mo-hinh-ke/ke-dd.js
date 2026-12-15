@@ -47,15 +47,17 @@ export function taoHopKeDD({THREE,group,mat}){
   addBin(4,column,x,dd4Pitch,true,2);
  }
 
- // Thanh dẫn hướng được mô phỏng dạng thanh có rãnh; tiết diện thực tế chưa xác minh.
- const guides=[['09TBP-BE0340',1.65,-.10],['09TBP-BE0436',-1.65,.10]];
- for(const [code,x,z] of guides){
-  const rail=new THREE.Mesh(new THREE.BoxGeometry(2.15,.055,.14),mat('#c8d1c7'));
-  rail.position.set(x,3.22,z);rail.userData.itemCode=code;group.add(rail);
+ // Tầng 5 là một mặt kệ liền; các thanh được đặt cùng nhau như vật tư để tạm.
+ const guides=[['09TBP-BE0340',-.18],['09TBP-BE0436',.02],['',.21]];
+ for(const [code,z] of guides){
+  const rail=new THREE.Mesh(new THREE.BoxGeometry(6.8,.055,.12),mat('#b8c5b8'));
+  rail.position.set(0,3.22,z);if(code)rail.userData.itemCode=code;group.add(rail);
   for(const side of [-1,1]){
-   const edge=new THREE.Mesh(new THREE.BoxGeometry(2.15,.035,.025),mat('#e6eee2'));
-   edge.position.set(x,3.265,z+side*.055);group.add(edge);
+   const edge=new THREE.Mesh(new THREE.BoxGeometry(6.8,.035,.022),mat('#e4ede3'));
+   edge.position.set(0,3.265,z+side*.049);group.add(edge);
   }
+ }
+ for(const x of [1.45,-1.45]){
   const mark=new THREE.Mesh(new THREE.BoxGeometry(.38,.024,.012),new THREE.MeshBasicMaterial({color:0xffd54a}));
   mark.position.set(x,3.16,.535);group.add(mark);
  }
