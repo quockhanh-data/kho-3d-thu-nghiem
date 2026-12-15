@@ -446,5 +446,197 @@
     "level": "4",
     "bin": "11",
     "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0334",
+    "name": "Puly đai răng kéo lô rãnh Z3R-10780 HTD-8M-44-50 cụm dao cắt thân",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0301",
+    "name": "Lò xo kéo D28.8 x 230.8 wire 3.2 ATFZ-01057 EXTENSION SPRING OU D28,8 X 230,8 WIRE D3,2",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0333",
+    "name": "Puly đai răng tăng đơ Z3T-04209 HTD-8M-24-20 (cụm đục lỗ )",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0302",
+    "name": "Lò xo kéo kim xăm lỗ ATFZ-01062 EXTENSION SPRING OU D15,5 X 70,8 WIRE D2,5",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0332",
+    "name": "Puly đai răng (cụm đục lỗ ) Z3T-04211 TOOTHED BELT WHEEL_HTD_8M_36_20",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0305",
+    "name": "Cánh quạt giải nhiệt motor phi 20 x 147",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "14",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0330",
+    "name": "Tấm bảo ôn chịu nhiệt AHDA-01046 (cụm thổi khí nóng) HEAT INSOLATING MAT 25",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0309",
+    "name": "Thanh xốp-dao cắt bao máy bế (VULCULLAN RG45 CELLUAR 10 X 10 X 670 -0/+1mm) ATBG-01115",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "15",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0329",
+    "name": "Tấm thép lỗ chịu nhiệt lọc rác cụm thổi khí nóng Z3I-08403B PROTECTIVE TUBE D85/90 X 21 MM",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "16",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0310",
+    "name": "Thanh xốp-dao cắt bao máy bế (VULCULLAN RG45 CELLUAR 10 X 10 X 642 -0/+1mm) ATBG-01124",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "16",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0328",
+    "name": "Roong chịu nhiệt gẳn bộ tổ ong thổi khí nóng Z4D-00615 FLANGE PACKING",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "17",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0312",
+    "name": "Van khí PN:525670 - Mã: GRXA-HG-1/4-QS-8 (nâng hạ cụm khí nóng) VFOF-LE-BAH-G14-Q8",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "17",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0327",
+    "name": "Puly đai răng cánh carbon Z3A-05593A DRIVEN GEAR SMALL",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "18",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0315",
+    "name": "Van solenoid (van khí) - Mã: VUVG-L14-M52-AT-G18-1P3 APVE-01192 (cụm thổi khí nóng )",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "18",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0326",
+    "name": "Đế gắn đầu dò nhiệt khí nóng Z3W…",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "19",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0317",
+    "name": "Puly đai răng kéo cụm chân đẩy bao Z4T-04395-TOOTHED BELT PULLEY-chủ động",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "19",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0325",
+    "name": "Rong chịu nhiệt gắn tổ ong AIKH-…",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0318",
+    "name": "Puly đai răng cụm chân đẩy bao Z4T-04396-TOOTHED BELT PULLEY 2 bị động",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "20",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0324",
+    "name": "Ống nối gắn tổ ong thổi khí nóng Z2W-12019 LEISTER SOCKET_WITH_FLANGE",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "21",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0319",
+    "name": "Đệm nhựa chữ C; lô hút miếng dán (Z3U-02540) - SEALING WASHER",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "21",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0323",
+    "name": "Khớp nối motor servo cụm giác hút ROTEX GS19 (AAKW-01131 ROTEX CLUTCH COMPACT D17/D19)",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "22",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0320",
+    "name": "Puly đai răng tải cánh carbon Z3A-05559B DRIVING WHEEL_SLIM_CLAMPED",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "22",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-BE0322",
+    "name": "Puly đai răng đôi cánh carbon Z3A-05594A DRIVEN GEAR WIDE",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "23",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-BE0321",
+    "name": "Puly đai răng đôi tải cánh carbon Z3A-05595A DRIVE_WHEEL_WIDE_CLAMPED",
+    "rack": "KỆ Đ BẾ BAO",
+    "level": "4",
+    "bin": "23",
+    "binRow": "2"
   }
 ]

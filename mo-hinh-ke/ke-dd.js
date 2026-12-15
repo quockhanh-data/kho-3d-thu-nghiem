@@ -36,10 +36,13 @@ export function taoHopKeDD({THREE,group,mat}){
  addRoll(3,11,dd3FabricX+.19,.16,.33);
  addRoll(3,11,dd3FabricX-.19,.14,.25);
 
- const dd4Columns=11;
- const dd4Pitch=bayWidth/dd4Columns;
- for(let column=1;column<=dd4Columns;column++){
-  const x=group.userData.len/2-endInset-(column-.5)*dd4Pitch;
+ const dd4OutsideColumns=11,dd4InsideColumns=12;
+ for(let column=1;column<=dd4OutsideColumns+dd4InsideColumns;column++){
+  const isOutsideBay=column<=dd4OutsideColumns;
+  const dd4Pitch=bayWidth/(isOutsideBay?dd4OutsideColumns:dd4InsideColumns);
+  const x=isOutsideBay
+   ? group.userData.len/2-endInset-(column-.5)*dd4Pitch
+   : -centerInset-(column-dd4OutsideColumns-.5)*dd4Pitch;
   addBin(4,column,x,dd4Pitch,true,1,.225);
   addBin(4,column,x,dd4Pitch,true,2);
  }
