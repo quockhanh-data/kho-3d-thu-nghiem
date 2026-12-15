@@ -1033,5 +1033,14 @@
     "bin": "16",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE0166",
+    "name": "Dây cáp gạt bao sau dao cắt thân (Z4C05317D, Z4C-05317C) WIRE CABLE CONVERT",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
   }
 ]
