@@ -1141,5 +1141,113 @@
     "bin": "11",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE0189",
+    "name": "Cối đục lỗ máy bế - Z4T-03665A CLIPPING BUSH",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0189SC",
+    "name": "Cối đục lỗ máy bế - Z4T-03665A CLIPPING BUSH",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0191",
+    "name": "Dây curoa 3VX-810",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0195",
+    "name": "Pit tông dao cắt x2",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0196",
+    "name": "Lò xo gài, chân đẩy bao (LEG SPRING RIGHT-HANDED AU D15x12,83 WIRE D2) ATFD-01188-lò xo bẩy",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0197",
+    "name": "Motor + HGT kim xăm - ARDS-02129 (HELICAL GEAR MOTOR 1,35kW 87Hz 221,8/min BG 80) G50BH110MVCK2C",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0199",
+    "name": "bánh răng cụm dán van (đầu dao dưới)-Z3T-03467 GEAR WHEEL_Z-48_M-3 . nghiêng trái",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0200",
+    "name": "Bánh răng cụm dán van (đầu dao cắt van trên)-Z3T-03470A GEAR WHEEL_M3-Z48 nghiêng phải",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0201",
+    "name": "Tay điều khiển kết nối trục rãnh thổi khí nóng cụm van - Z3R-09920A DRIVE SHAFT VALVE UNIT",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0202",
+    "name": "Tay điều khiển kết nối trục rãnh thối khí nóng cụm đầu; đáy - Z3R-09919A DRIVE SHAFT",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0203",
+    "name": "Cốt lô silicon miếng dán đầu đáy - SHAFT (máy bế bao)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0207",
+    "name": "Lò xo bộ đục lỗ (ATFD-01196) PRESSURE SPRING OU D25,6 X 51 WIRE 1,6",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
   }
 ]
