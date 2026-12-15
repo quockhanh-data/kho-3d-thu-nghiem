@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=dt3-day-du';
+import {themKhayMo} from './ke-hang.js?v=d-tang-0-trong';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=dt3-day-du';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -14,7 +14,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=dp1';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=dt3-day-du';
+import {taoKeHang} from './ke-hang.js?v=d-tang-0-trong';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -70,7 +70,7 @@ const doubleBinsRacks=[
   rack(-1.875,-15.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
   rack(-1.875,-18.90,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
   rack(-1.875,-22.30,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
-  rack(-1.875,-25.70,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,customDP1:true})
+  rack(-1.875,-25.70,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customDP1:true})
 ];
 const rackD=doubleBinsRacks[3];
 const dp1Pitch=(rackD.userData.len/2-.21)/8;
