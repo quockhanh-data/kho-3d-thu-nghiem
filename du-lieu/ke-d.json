@@ -843,7 +843,16 @@
     "level": "5",
     "face": "P",
     "bin": "",
-    "binRow": ""
+    "binRow": "",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "3",
+        "bin": "8",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0311",
@@ -1418,6 +1427,114 @@
     "rack": "KỆ D BẾ BAO",
     "level": "2",
     "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0235",
+    "name": "Bơm nước (Speck) máy tempro. n=2800 rpm, Hmax=35 m, Qmax= 40l/min AZFK-01724 (wet-pit pum)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "3",
+        "bin": "1",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-BE0230",
+    "name": "Trục lắp kim xăm bế bao (PIN RING-AXLE) Z2R-09828",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0236",
+    "name": "Ốc định vị chân đẩy bao AVBZ-01067 HINGE PINS - LOCK NUT TYPE WITH FLANGE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0229",
+    "name": "Trục lô kéo băng tải sau miếng dán đầu đáy (SHAFT) Z3R-11011",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0238",
+    "name": "Cốt bánh răng hộp giảm tốc motor kéo kim xăm lỗ",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0226",
+    "name": "Đầu dò áp nước máy Tempro",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0244",
+    "name": "Dây đai răng Gates 8M-30 X 760 (AARZ-01384) HTD-TOOTHED BELT",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0225",
+    "name": "Bánh xe pu dẫn mành trước đục lỗ máy bế ATPR-01135 ROLL 85 x 60 x 12",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0224",
+    "name": "Bánh xe nhôm tải bao Z4A-04966 (80x47x40)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0223",
+    "name": "Bánh xe nhôm tải bao Z4A-04953 (89x20x40) ROLL",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0222",
+    "name": "Bánh xe nhôm tải bao Z4A-04948 (72x42x40)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "3",
+    "bin": "8",
     "binRow": "1",
     "face": "T"
   }

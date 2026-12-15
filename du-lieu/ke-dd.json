@@ -311,11 +311,20 @@
   },
   {
     "code": "09TBP-BE0245",
-    "name": "Thanh rập-2 (HOLDING-DOWN CLAMP 2) Z3A-05266B",
+    "name": "Thanh rập giữ bao cụm cắt thân-2 (HOLDING-DOWN CLAMP_2) Z3A-05266B",
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "1",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "3",
+        "bin": "5",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0246",
@@ -323,15 +332,33 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "2",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "3",
+        "bin": "6",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0247",
-    "name": "Cung carbon (CARBON BOW) Z2D-00380D",
+    "name": "Cung CARBON (CARBON BOW) Z2D-00380D",
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "3",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "3",
+        "bin": "7",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0249",
