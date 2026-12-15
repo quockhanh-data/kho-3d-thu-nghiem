@@ -1,0 +1,200 @@
+[
+  {
+    "code": "09TBP-BE4.025",
+    "name": "Tay điều khiển trục rãnh thổi khí nóng cụm van Z2R-10475A DRIVE SHAFT",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.026",
+    "name": "Đầu cốt lô PU rãnh kéo bao phía motor Z3R-11919 FLANGED_TOP",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.024",
+    "name": "Tay điều khiển trục rãnh thổi khí nóng cụm đầu đáy Z2R-10586 DRIVE SHAFT VP",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.028",
+    "name": "Đầu cốt lô PU rãnh kéo bao Z3R-11920 FLANGED_BELOW",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.021",
+    "name": "Mặt bít dao cắt van DISTRIBUTOR_COVER_VP ISOVAL Z1U-02678",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.029",
+    "name": "Lô PU kéo mành cụm kim xăm lỗ Z2W-13816 FEED ROLL",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.019",
+    "name": "Dưỡng miệng thổi nhiệt dán NOZZLE_INSERT_95 Z4I-14237",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.029SC",
+    "name": "Lô PU kéo mành cụm kim xăm lỗ Z2W-13816 FEED ROLL",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.018",
+    "name": "Đai ốc M20 HEXAGON NUT ANUK-04012",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.041",
+    "name": "Khóa sên đơn AATV-01054 RS10B-1 5/8 x 3/8",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.016",
+    "name": "Zắc kết nối CONNECTING TERMINAL AIRU-01186",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.042",
+    "name": "Nối sên đơn AATV-01056 RS10B-1 5/8 x 3/8 mắt lẻ",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.015",
+    "name": "Thanh giằng CONNECTION SHEET 2 Z4I-08827A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.044",
+    "name": "Miệng thổi khí nóng Z2W-14350B HEATER NOZZLE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.014",
+    "name": "Thanh giằng CONNECTION SHEET Z4I-08826A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.045",
+    "name": "Thanh chia khí nóng 32W-14730B NOZZLE WEDGE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.012",
+    "name": "Van solenoid FESTO MHE4-MS1H-3/2G-1/4 24VDC APVE-01320",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.046",
+    "name": "Lô lỗ hút miếng dán đầu đáy Z1W-12269 VACUUM COOLING CYLINDER SX 18 M5",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.011",
+    "name": "Van solenoid FESTO MHE4-MS1H-3/20-1/4 24VDC APVE-01321",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.047",
+    "name": "Lô lỗ hút miếng dán van Z1W-12273 VACUUM COOLING CYLINDER",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.010",
+    "name": "Van khí FILLING VALVE FVT-H-3/8 AZSW-01083",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.048",
+    "name": "Thanh nhựa dẫn hướng xích từ Z2C-04827 CHAIN SLIDING TRACK",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  }
+]
