@@ -1,0 +1,101 @@
+[
+  {
+    "code": "09TBP-BE0070",
+    "name": "Khớp nối lò xo 38 (AAKW-01145) METAL BELLOW CLUTCH SIZE 38",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0001",
+    "name": "Giác hút chân không máy bế APXD-01039 VACUUM SUCKER SX SPECIAL-SI / APXD-01043",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0002",
+    "name": "Dao Luzt 5 cạnh (40.9*63*0.53) AHWM-01505 PENTAGON-METAL KNIFE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0069",
+    "name": "Thanh dập căng mành 10mm (Z1A-04831A) HOLDING DOWN CLAMP_TRAVERSE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0003",
+    "name": "Trục băng tải trước dán van Z3K-07520A HEXAGON ARBOR",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0068",
+    "name": "Vải nỉ chống ồn 450 x 5000 (AZFK-01679) SELF ADHESIVE FOIL 450 X 5000",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0067",
+    "name": "Khớp nối động pít tông thanh ép giữ cắt bao (Z4I-11373B) JOINT HEAD_RUBBER BEARING",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0066",
+    "name": "Ngàm nhựa gắn bộ cánh carbon (Z4T-04557B) CAM_F",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0065",
+    "name": "Bulong kẹp định vị bộ cánh carbon (Z4C-05193C) TOOTH_F",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0064",
+    "name": "Ngàm nhựa gắn bộ chân đẩy bao (Z4T-04559B) CAM_G",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0016",
+    "name": "Chân phụ đẩy bao máy bế / BELT CATCH - Z4D-00681A (XBD) / chân cacbon đẩy phụ",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  }
+]
