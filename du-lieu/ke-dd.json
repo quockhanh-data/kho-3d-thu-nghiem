@@ -121,7 +121,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "2",
     "bin": "1",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "12",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0307",
@@ -129,7 +138,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "2",
     "bin": "2",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "11",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0314",
@@ -300,7 +318,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "7",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "14",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0363",
@@ -516,7 +543,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "12",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "15",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0301",
@@ -524,7 +560,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "12",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "16",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0333",
@@ -532,7 +577,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "13",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "14",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0302",
@@ -540,7 +594,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "13",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "15",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0332",
@@ -548,7 +611,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "14",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "13",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0305",
@@ -556,7 +628,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "14",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "13",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0330",
@@ -564,7 +645,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "15",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "11",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0309",
@@ -572,7 +662,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "15",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "9",
+        "binRow": "1",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0329",
@@ -580,7 +679,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "16",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "10",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0310",
@@ -605,7 +713,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "17",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ D BẾ BAO",
+        "level": "1",
+        "bin": "9",
+        "binRow": "2",
+        "face": "T"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0312",

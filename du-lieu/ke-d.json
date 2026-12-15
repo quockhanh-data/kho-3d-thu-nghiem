@@ -1006,5 +1006,32 @@
     "bin": "6",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE0308",
+    "name": "Dây đai F-1 15 x 1000 (AARF-01369) FLAT BELT F-1 15 X 1000",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0331",
+    "name": "Puly đai răng lô rãnh Z3T-04876A ( Z3T-04224 ) TOOTHED PULLEY_HTD_8M_43_20",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0338",
+    "name": "Màn hình máy (starKON SX 120 19-00204-00039) VYC-01480A PANEL PC + DISPLAY",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
   }
 ]
