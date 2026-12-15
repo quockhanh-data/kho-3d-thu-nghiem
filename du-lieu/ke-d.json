@@ -97,5 +97,140 @@
     "bin": "8",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0063",
+    "name": "Bulong kẹp cụm chân đẩy bao (Z4C-05194C) TOOTH_G",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0017",
+    "name": "Chân phụ đẩy bao máy bế (chân Inox )",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0062",
+    "name": "Móc (Z4C-05209A)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0018",
+    "name": "Puly dây đai nhám (cụm chân đẩy bao) máy bế - Z4A-05557 BELT PULLEY",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0061",
+    "name": "Lô cao su dán van Z2C-04784C , Z2C-04784, Z2C-04784B IMPRESSION ROLLER FOR VALVE PATCH",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0019",
+    "name": "Puly tăng đơ - Z4A-05558 (XBD)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0058",
+    "name": "Cánh carbon gấp hông bao phải (Z3C-05621A/Z3C-05651B) RIGHT_WING FLUEGEL_RECHTS",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0057",
+    "name": "Cánh carbon gấp hông bao trái (Z3C-05620A/Z3C-05620B/Z3C-05650B) - LEFT_WING FLUEGEL_LINKS",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0021",
+    "name": "Chày đục lỗ CUTTING PUNCH - Z4W-10524 - Z4W-09932",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0056",
+    "name": "Bạc (bạc trục rãnh thổi khí nóng ALGL-01323)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0031",
+    "name": "Motor AC-SERVO MOTOR 8LSA35 3000 U/min, 2,10 Nm - ARST-01130 - động cơ servo",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0053",
+    "name": "Nam châm xích từ, gắn bulon (ATMG-01032) HEXAGON MAGNET - MAGNETIC CLAMP SW15 X 5 (THREADED PIN M5X8)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0031.1",
+    "name": "Bộ Motor Servo cụm dán valve+ đầu đáy (VYC-01323) MOTOR TRANSMISSION UNIT i = 15",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0033",
+    "name": "Motor AC-SERVO MOTOR 8LSA43 2200 U/min, 3,50 Nm - ARST-01153 - cụm giác hút",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0032",
+    "name": "Motor AC-SERVO MOTOR 8LSA34 3000 U/min, 1,40 Nm - ARST-01129 - động cơ SERVO",
+    "rack": "KỆ D BẾ BAO",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
   }
 ]
