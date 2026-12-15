@@ -196,5 +196,113 @@
     "bin": "11",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.009",
+    "name": "Vít ALLEN SCREW M10 X 20 ANSI-02236 (NSI-2236)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.008",
+    "name": "Vít ALLEN SCREW M10 X 30 ANSI-02255 (NSI-2255)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.007",
+    "name": "Thanh ray dịch khung máy RAIL Z3G-01043",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.006",
+    "name": "Thanh ray dịch khung máy RAIL Z3G-01044",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.003",
+    "name": "Dây đai thép chuyển bao STEEL BAND 20X1,2 Z4W-10522",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE4.002",
+    "name": "Vỏ inox điện trở tổ ong AIHR-01038 AIR HEATER",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE3.0008",
+    "name": "Khớp nối motor servo kéo miếng dán ROTEX GS28 AAKW-01203",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE3.0007",
+    "name": "Bộ ngàm tăng đơ dây đai thép MKSB-99030A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE3.0006",
+    "name": "Cách quạt motor bơm máy tempro AZFK-01990 FAN BLADE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE3.0005",
+    "name": "Vỏ ngoài của bánh xe PU (lô) cao su ép dẫn miếng dán Z4C-05447A DRAW_ROLLER_TOP",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE3.0002",
+    "name": "Kim xăm lỗ 100 x 27120 kim Z3T-04631A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE3.0001",
+    "name": "Kim xăm lỗ 145 x 40680 kim Z3T-04630A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
   }
 ]
