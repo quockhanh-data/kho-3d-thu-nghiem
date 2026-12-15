@@ -27,12 +27,12 @@ export function taoHopKeDD({THREE,group,mat}){
  }
  const rollX=-centerInset-5.5*insidePitch;
  const fabric=mat('#947058'),liner=mat('#d0ae87');
- addBin(2,12,rollX,insidePitch,true);
+ addShelfMarker(2,12,rollX,insidePitch);
  addRoll(2,12,rollX+insidePitch*.23,.13,.29);
  addRoll(2,12,rollX-insidePitch*.23,.095,.17);
 
  const dd3FabricX=-centerInset-5*insidePitch;
- addBin(3,11,dd3FabricX,2*insidePitch,true);
+ addShelfMarker(3,11,dd3FabricX,2*insidePitch);
  addRoll(3,11,dd3FabricX+.19,.16,.33);
  addRoll(3,11,dd3FabricX-.19,.14,.25);
 
@@ -60,6 +60,13 @@ export function taoHopKeDD({THREE,group,mat}){
  for(const x of [1.45,-1.45]){
   const mark=new THREE.Mesh(new THREE.BoxGeometry(.38,.024,.012),new THREE.MeshBasicMaterial({color:0xffd54a}));
   mark.position.set(x,3.16,.535);group.add(mark);
+ }
+
+ function addShelfMarker(level,column,x,width){
+  // Điểm gắn mã nằm ngay trên mép kệ, không tạo khay chứa.
+  const anchor=new THREE.Mesh(new THREE.BoxGeometry(width-.025,.035,.025),mat('#172d48'));
+  anchor.position.set(x,.28+level*.57+.07,.51);
+  anchor.userData.location={level,column,row:1};group.add(anchor);
  }
 
  function addRoll(level,column,x,radius,height){
