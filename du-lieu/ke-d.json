@@ -520,5 +520,14 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0089",
+    "name": "Vòng đệm (ANCP-01009, NCP-1009) Washer ANCP-01009 (NCP-1009) PS 5 X 10 X 1",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
   }
 ]
