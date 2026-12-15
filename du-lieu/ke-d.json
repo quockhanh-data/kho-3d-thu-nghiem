@@ -1042,5 +1042,104 @@
     "bin": "23",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0167",
+    "name": "Lô cao su dán đầu (Z3C-04857D) IMPRESSION ROLLER OS (1 rãnh)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0168",
+    "name": "Bánh xe PU D100 kéo mành cụm kim xăm lỗ Z4C-04846A/Z4C-04846B) PRESSURE ROLLER",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0169",
+    "name": "Đầu cốt lô PU kéo bao (trục phía motor), máy bế bao Z3R-10788C FLANGED_2",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0170",
+    "name": "Bánh xe (lô) cao su ép dẫn miếng dán (05782)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0172",
+    "name": "Trục băng tải ra bao sau dán đầu đáy",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0174",
+    "name": "Lô cao su dán đáy (Z3C-04903B) IMPRESSION ROLLER CP-DRIVE SIDE (không rãnh)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0181",
+    "name": "Bánh xe nhôm băng tải 3 phần máy bế",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0184",
+    "name": "Bulong kép gắn bộ dao cắt thân (Z4C-05192C) TOOTH",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0185",
+    "name": "Motor ARDS-01796",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0186",
+    "name": "Khóa sên sên đơn 40 (RS08B-1 STRAIGHT 1/2\" X 5/16\" - AATV-01050 LOCKING LINK )",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BE0188",
+    "name": "Bạc cốt trục rảnh khí nóng gắn khớp nối lò xo Z4O-03448 SPACER SLEEVE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
   }
 ]
