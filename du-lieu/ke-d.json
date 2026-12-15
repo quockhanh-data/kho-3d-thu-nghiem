@@ -232,5 +232,158 @@
     "bin": "17",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0107",
+    "name": "Vỏ xi lanh 2 lỗ (Z3K-07413) BRACKET",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0074",
+    "name": "Má thắng hơi (AABL-01021) BRAKE PAD F. DISK BRAKE RE.CX.250.03.35.O/V.220.50 (AABL-01068 BRAKE LINING Typ CX.4254209300-NT)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0106",
+    "name": "Vỏ xi lanh 1 lỗ (Z4K-08365) BRACKET",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0075",
+    "name": "Van mở khí nóng bằng thép( Z2K-06671D )",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0105",
+    "name": "Bạc bi dẫn hướng- PLASTIC BALL CAGE dw=12, d1=17, L2=63, k=2,5 (ALLS-01107)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0076",
+    "name": "Thanh trượt+bạc đạn trượt (ALLS-01151) LINEAR GUIDE COMLPETE ARC25MN-S2Z-V1-N-750L-15-15",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0104",
+    "name": "Bạc xy lanh (ALLS-01106) CLOSED GUIDE BUSH dw=12, d1=17, L1=115, dB=22",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0077",
+    "name": "Phao máy gia nhiệt nước (tempro) AZFK-01902, AZFK-02386 FLOAT",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0103",
+    "name": "Ty dẫn hướng B, D12 x 225 - GUIDE SHAFT_TAPPER D12 X 225 (Z4R-12731B)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0078",
+    "name": "Khung nhôm lắp dao cắt thân (Z3A-05528B) KNIFE HOLDER",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0102",
+    "name": "Ty dẫn hướng A, D12 x 225 - GUIDE SHAFT_2 D12 X 225 (Z4R-12732A)",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0079",
+    "name": "Đế lắp dao cắt bằng nhôm (Z4C-05195A) CLAMPING PLATE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0101",
+    "name": "Bulong lục giác đầu chìm M6*12 (ANSI-02010, NSI-2010) ALLEN SCREW M6 X 12",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0080",
+    "name": "Khung lắp chân đẩy bao phải (Z3I-11076B) END PLATE",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0100",
+    "name": "Vòng đệm M6 (ANCS-05002, NCS-5002) WASHER M6 (09TBP-KH0074) long đền 6?",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0082",
+    "name": "Móc chuyển hướng (Z4I-12330) DEFLECTOR",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0081",
+    "name": "Khung lắp chân đẩy bao trái (Z3I-11077B) END PLATE 2",
+    "rack": "KỆ D BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
   }
 ]
