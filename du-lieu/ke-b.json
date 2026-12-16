@@ -1726,5 +1726,140 @@
     "bin": "11",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09SO100",
+    "name": "Gối trượt cốt pulley tăng đơ Z3W-10820C CLAMPING SLED",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO076",
+    "name": "Dao băm phế (tĩnh) STATOR KNIFE Z3S-00071B",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO075",
+    "name": "Dao băm phế (động) ROTOR KNIFE Z3S-00070A",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO074",
+    "name": "Bánh răng nghiêng phải Z56 hộp giảm tốc 15HP tỷ số truyền 1/60 (máy sấy nhựa)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO073",
+    "name": "Bánh răng nghiêng phải Z17 hộp giảm tốc 15HP tỷ số truyền 1/60 (máy sấy nhựa)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-SO0126",
+    "name": "Điện trở nhiệt phi 18.9 * 200",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO072",
+    "name": "Bánh răng nghiêng phải Z43 hộp giảm tốc 15HP tỷ số truyền 1/60 (máy sấy nhựa)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO130",
+    "name": "Van khóa nước (đồng) phi 27 APVA-01025 (PVA-1025) cụm lưới lọc",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-SO0172",
+    "name": "Đế cắm bo điện TERMINAL BLOCK TB12 X20, 12 pole, push-in technic AIVS-",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO069",
+    "name": "Đầu nối khớp nối đồng cụm",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO068",
+    "name": "Trục ống lắp đũa nhiệt đáy lưới lọc",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO067",
+    "name": "Sin cao su Z4D-00183A cụm van cơ bồn hút liệu trên",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO066",
+    "name": "Đầu nối (đồng) pít tông cụm gravitec Z4B-00525 (4BA-0525)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO065",
+    "name": "Bộ báo áp khí nén APVZ-01391 COUPLING 60V AC/DC l= 2,5m ANGULATE",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO064",
+    "name": "Đai gắn bộ van xả (bộ gravtec) AHDG-01073",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
   }
 ]
