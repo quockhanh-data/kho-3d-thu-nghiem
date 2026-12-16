@@ -574,5 +574,203 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09SO3.001",
+    "name": "Bát lắp cánh bướm sứ rải chỉ (Tape guide support) Z3C-05226C thread guide slide 1060358S",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.050",
+    "name": "Màn hình điều khiển máy tạo sợi starEX 1500 ES AIVV-01108 power panel PP520",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.002",
+    "name": "Má thắng máy thâu chỉ Z4U-01809A brake lining",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.048",
+    "name": "Đai ốc chụp máy cuốn chỉ THORN M10 x 1 Z4K-06030A",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.003",
+    "name": "Nắp chụp bạc đạn con lăn ép máy thâu chỉ tạo sợi XBD Z4Q-00351A support",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.047",
+    "name": "Tay thắng cuộn chỉ Z2A-03870J; 3UD-1846 brake actuating lever",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.004",
+    "name": "Bạc chặn trục ép cuộn chỉ",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.046",
+    "name": "Trục ép (ống lăn đè sợi) máy thâu chỉ TS XBD pressure roller Z4Z-04399C (Z4Q-00350)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.006",
+    "name": "Đầu cốt bạc đạn gắn trục ép cuộn chỉ",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.045",
+    "name": "Lò xo cần thắng AUD11,25 x 29,5 D1,25 pressure spring Z4F-00485A",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.007",
+    "name": "Rotor Z4T-03481 dạng nam châm vĩnh cửu của motor rải chỉ",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.044",
+    "name": "Trục nối động ren trái lô V2 (trục khớp xoay ren trái lô V2) tạo sợi XBD",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.008",
+    "name": "Má thắng đồng Z4B-00721 BREMSSEGMENT 1050461S",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.043",
+    "name": "Bộ trục lăn của máy thâu chỉ (trục lăn và gối bạc đạn) pressure roller VYC-00589B",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.009",
+    "name": "Cung rải chỉ 1053670S Z3W-09837A bow",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.042",
+    "name": "Lò xo tay nhả thắng torsion spring OD21,5 x 33,5 wire D2,25 Z4F-00488 (4FA-0488)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.010",
+    "name": "Con lăn dẫn chỉ bù lực căng sợi xưởng 3",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.041",
+    "name": "Bánh răng nhựa máy thâu Z=19 M=1,75 gear wheel Z4U-02216 (4UA-2216) 1053675S",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.011",
+    "name": "Chốt giữ nắp máy hộp quấn chỉ 1035904S AZZI-01800 ABFS-01011",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.040",
+    "name": "Khớp nối xoay đầu nóng bằng đồng ADFI-01539 (XBD)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.012",
+    "name": "Đĩa ngàm thắng cuộn chỉ GLOCKE",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.039",
+    "name": "Trục sin máy thâu chỉ tạo sợi VYC-00612A turn thread shaft with lubricating nipple 1061361",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
   }
 ]
