@@ -250,5 +250,212 @@
     "bin": "8",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD044",
+    "name": "Bạc đạn 6007 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD263",
+    "name": "Bạc đạn UC 206",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD045",
+    "name": "Bạc đạn 6008 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD046",
+    "name": "Bạc đạn 6008 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD047",
+    "name": "Bạc đạn 6008 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD264",
+    "name": "Bạc đạn UC 207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD265",
+    "name": "Bạc đạn YET 207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD048",
+    "name": "Bạc đạn 6009 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD049",
+    "name": "Bạc đạn 6009-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD050",
+    "name": "Bạc đạn 6009-ZZ/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD051",
+    "name": "Bạc đạn 6010-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD052",
+    "name": "Bạc đạn 6010 SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD266",
+    "name": "Bạc đạn UC 208 2F",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD053",
+    "name": "Bạc đạn 6011-ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD054",
+    "name": "Bạc đạn 6012 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD055",
+    "name": "Bạc đạn 6012 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD267",
+    "name": "Bạc đạn UC 209",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD056",
+    "name": "Bạc đạn 6013 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD057",
+    "name": "Bạc đạn 6013 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD268",
+    "name": "Bạc đạn UC 210",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD059",
+    "name": "Bạc đạn 6014 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD060",
+    "name": "Bạc đạn 6014 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD270",
+    "name": "bạc đạn UC 211 SKF (YAR 211)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
   }
 ]
