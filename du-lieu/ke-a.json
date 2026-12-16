@@ -3,7 +3,7 @@
     "code": "09TBP-BD022",
     "name": "Bạc đạn 6000 2RS",
     "rack": "KỆ A BẠC ĐẠN",
-    "level": "1",
+    "level": "2",
     "bin": "1",
     "binRow": "1",
     "face": "T"
@@ -12,7 +12,7 @@
     "code": "09TBP-BD023",
     "name": "Bạc đạn 6000 zz",
     "rack": "KỆ A BẠC ĐẠN",
-    "level": "1",
+    "level": "2",
     "bin": "1",
     "binRow": "1",
     "face": "T"
@@ -21,8 +21,233 @@
     "code": "09TBP-BD024",
     "name": "Bạc đạn 6000-2Z/C3",
     "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD254",
+    "name": "Cốt (nòng) bạc đạn (vồng bi) đũa RNA 6909 máy in REMAK",
+    "rack": "KỆ A BẠC ĐẠN",
     "level": "1",
     "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD025",
+    "name": "Bạc đạn 6001-2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD026",
+    "name": "Bạc đạn 6001 zz (skf)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD027",
+    "name": "Bạc đạn 6001 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD255",
+    "name": "Bạc đạn kim RNA-NA 6910-máy in FOR DAH",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD028",
+    "name": "Bạc đạn 6002 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD029",
+    "name": "Bạc đạn 6002 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD030",
+    "name": "Bạc đạn 6002 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD256",
+    "name": "Bạc cốt trong bạc đạn NK50/25 máy in REMAK (trục air shaft thâu cuộn)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD031",
+    "name": "Bạc đạn 6003 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD032",
+    "name": "Bạc đạn 6003 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD033",
+    "name": "Bạc đạn 6003-2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD257",
+    "name": "Bạc đạn HK 2520 (Bạc đũa môtơ)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD034",
+    "name": "Bạc đạn 6004 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD035",
+    "name": "Bạc đạn 6004 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD036",
+    "name": "Bạc đạn 6004 2z/c3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD259",
+    "name": "Bạc đạn Air shaft A00528/Z400237 NK 50x25 Bearing",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD037",
+    "name": "Bạc đạn 6005 zz SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD038",
+    "name": "Bạc đạn 6005 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD040",
+    "name": "Bạc đạn 6005 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD260",
+    "name": "Bạc đạn HK 4020 (Đũa)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD041",
+    "name": "Bạc đạn 6006 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD261",
+    "name": "Bạc đạn UC 204",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD042",
+    "name": "Bạc đạn 6006 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD262",
+    "name": "Bạc đạn UC 205",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "8",
     "binRow": "1",
     "face": "T"
   }

@@ -31,7 +31,17 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
     const rail=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.08),beam);rail.position.set(0,y+.07,D/2);if(rackRegistry.length!==0&&opts.rail!==false)g.add(rail);
     if(style==='doubleBins'){
       const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail);
-      if(!opts.empty && !(opts.emptyGround && level===0)){
+      if(opts.singleRow){
+        for(const face of [-1,1])for(let i=0;i<totalCols;i++){
+          const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);
+          const location={level:level+1,column:i+1,row:1,face:face===1?'T':'P'};
+          themKhayMo((material,w,h,d,px,py,pz)=>{
+            const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
+            part.position.set(px,py,pz);part.userData.location=location;g.add(part);
+          },{x:bx,base:y+.10,width:colPitch-.035,front:face*D*.46,back:face*.10,body:binMat,label:null});
+        }
+      }
+      if(!opts.singleRow && !opts.empty && !(opts.emptyGround && level===0)){
       const divider=new THREE.Mesh(new THREE.BoxGeometry(L-.18,.47,.09),dark);divider.position.set(0,y+.29,0);g.add(divider);
       const bw=colPitch-.035;
       for(const face of [-1,1])for(let row=0;row<2;row++){const base=y+.10+row*.225;for(let i=0;i<totalCols;i++){if((opts.customBP1 && (level===4 || (face===-1 && (level===1 || level===2 || level===3)) || (face===1 && (level===1 || level===2 || level===3)))) || (opts.customCT3 && (level===4 || level===3 || (level===2) || (level===1 && (face===-1 || face===1)))) || (opts.customDP1 && ((face===-1 && (level===1 || level===2 || level===3 || level===4)) || (face===1 && (level===1 || level===2 || level===3 || level===4)))) || (opts.emptyFP1 && ((face===1 && (level===1 || level===2 || level===3)) || (face===-1 && (level===2 || level===3)) || level===4)) || (opts.customGP1 && ((face===-1 && (level===1||level===2||level===3)) || (face===1 && (level===1||level===2||level===3)) || level===4)))continue;const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);themKhayMo(addBatch,{x:bx,base,width:bw,front:face*(D*.46),back:face*.10,body:binMat,label:i%2?labelYellow:labelPink})}}
