@@ -1564,5 +1564,167 @@
     "bin": "16",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09SO089",
+    "name": "Vòng điện trở nhiệt D218 x 51mm, P=1650W, U=440V (RING HEATER CERAMIC) AIHD-01093",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO088",
+    "name": "Vòng điện trở nhiệt D218 x 51mm, P=1100W, U=440V (RING HEATER CERAMIC) AIHD-01123",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO090",
+    "name": "Vòng điện trở nhiệt D355 x 51mm P=2500W 440V (RING HEATER CERAMIC) AIHD-01325",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO087",
+    "name": "Điện trở nhiệt máy sấy nhựa tạo sợi 3000W - 160x1000 - 380Vac",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO086",
+    "name": "Vòng điện trở nhiệt D120 x 66mm P=1300W U=440V (RING HEATER CERAMIC) AIHD-01124",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO091",
+    "name": "Vòng điện trở gia nhiệt phi 925 x 10ly - 400V/3800W (lò ủ)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO092",
+    "name": "Rong gắn ống COOPER GASKET NW300/2MM (DRS-1097)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO084",
+    "name": "Vòng điện trở nhiệt D355x66 mm, P=3300W, U=440V (RING HEATER CERAMIC) AIHD-01141",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO095",
+    "name": "Rong silicon - comb profile cụm V0 ATBG-01097",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO083",
+    "name": "Vòng điện trở nhiệt D198x96 mm P=3750W U=440V (RING HEATER CERAMIC) AIHD-01276",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO082",
+    "name": "Đũa nhiệt D10 x 100mm 550W 440V (HIGH-POWER HEATING ELEMENT) AIHS-01141",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO081",
+    "name": "Đũa nhiệt D12,5 x 195mm 500W 440V (HIGH-POWER HEATING ELEMENT) AIHS-01060",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO080",
+    "name": "Đũa nhiệt D16 x 115mm 850W 400V (HIGH-POWER HEATING ELEMENT) AIHS-01156",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO085",
+    "name": "Vòng điện trở nhiệt D218 x 51mm P=1100W, U=440V (RING HEATER CERAMIC) AIHD-01073",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO079",
+    "name": "Vòng gia nhiệt gốm D120 x 96mm, P=1850W, U=440V (RING HEATER CERAMIC)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO078",
+    "name": "Đũa nhiệt D16 x 245mm 750W 440V (HIGH-POWER HEATING ELEMENT) AIHS-01187",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO099",
+    "name": "Đĩa xích 60-3B Z=50 (máy sấy x4)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO076SC",
+    "name": "Dao băm phế (tĩnh) STATOR KNIFE Z3S-00071B",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
   }
 ]
