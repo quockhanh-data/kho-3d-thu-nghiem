@@ -286,5 +286,149 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09SO4.001",
+    "name": "Lò xo thắng 1070133 compression spring AZZI-02217",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.033",
+    "name": "Thanh nỉ chắn bụi hộp quấn 1070780 (seal) - FELT GASKET 300MM ANTISTATIC AZZG-00043",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.002",
+    "name": "Pít tông (Xi lanh) điều khiển lực căng máy quấn 98.04-0276 cylinder AZZI-01777",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.032",
+    "name": "Pít tông cần thắng 1061662 - PISTON MANDREL UNLOCKING AZZI-01828",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.003",
+    "name": "Bạc bi (máy thâu chỉ TS4.1) 98.01-0617.04 ball/Bi cần thắng hộp quấn AZZI-01072",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.031",
+    "name": "Khớp nối xilanh (pít tông điều khiển lực căng) 1067092 - FORK JOINT AZZI-02133",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.004",
+    "name": "Ngàm giữ lõi, quấn chỉ - Thread catcher cover AZZI-02283 REPLACEMENT PART FOR 1066439",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.030",
+    "name": "Thanh nhựa dẫn hướng (gắn nam châm) 1064724 - MEASUREMENT BAR THREAD GUIDE CARRIAGE AZZG-00011",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.005",
+    "name": "Bát gắn má thắng 1053518S breaking line",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.029",
+    "name": "Thanh nhựa chống mòn bát cánh bướm 1064621 - AZZG-00008 slide rod",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.006",
+    "name": "Con lăn ép chỉ (máy thâu chỉ TS4.1) 1067089 - AZZI-02082 bail roller",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.028",
+    "name": "Lò xo xoắn (tay mở thắng) 1050442S - torsion spring Z4F-00488",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.007",
+    "name": "Con lăn dẫn chỉ cần bù lực căng 1067192 (AZZI-01998) Reel",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.027",
+    "name": "Tấm đế lắp máy quấn chỉ 1061805 base plate",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.008",
+    "name": "Ngàm xỏ súng cắt chỉ thay cuộn (1066714 feed hopper)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.026",
+    "name": "Lò xo nén (lẫy ngàm nâng hộp quấn) 1051435S - AZZI-01597 compression spring",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
   }
 ]
