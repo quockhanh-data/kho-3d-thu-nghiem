@@ -1123,5 +1123,149 @@
     "bin": "8",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09SO024",
+    "name": "Bulong hai đầu ren M27 x 382 thép, stretching screw Z4R-09910B",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO008",
+    "name": "Cánh bướm rải chỉ tạo sợi xưởng 4, 4mm yarn guide 1064925 AZZI-01932, diameter inside 4mm (1.8-4mm)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO025",
+    "name": "Vòng đệm nhôm D38 x 14 x D50 Z4A-03107 miệng khuôn",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO007",
+    "name": "Bùi nhùi nhám vệ sinh miệng khuôn AHWR-01033",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO026",
+    "name": "Vòng đệm nhôm D80 x 11 x D98 Z4A-03573 cổ miệng khuôn",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO006",
+    "name": "Bùi nhùi đồng AHWR-01054 copper wool 130 mm wide",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO027",
+    "name": "Vòng đệm nhôm D75 Z4A-06136 cụm meltpump",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO005",
+    "name": "Sứ đỡ chỉ 2TA-1462 XBD Z2T-01462 ceramic thread-hook",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO028",
+    "name": "Vòng đệm nhôm Z4A-03248 (4AA-3248) cụm gravitec",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO004",
+    "name": "Lưỡi dao lam chia sợi Lux 43 x 22,2 x 0,15 AZEX-01152",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO029",
+    "name": "Long đền thép D27,5/5 Z4R-08594 (4RA-8594)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO003",
+    "name": "Khối lắp bulong chỉnh miệng khuôn dài, loại 3 lỗ AZEX-01123 ZEX-1123, 84 x 30",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO030",
+    "name": "Đai ốc M27 x 2 ANUK-04098",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO002",
+    "name": "Khối lắp bulong chỉnh miệng khuôn ngắn, loại 2 lỗ AZEX-01122 ZEX-1122",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO031",
+    "name": "Lục giác M20 x 75 ANSI-02381 (NSI-2381)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO001",
+    "name": "Bulong lục giác chỉnh miệng khuôn tạo sợi AZEX-09023 M12x1x100",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
   }
 ]
