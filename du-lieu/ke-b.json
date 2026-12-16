@@ -142,5 +142,149 @@
     "bin": "8",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09SO4.042",
+    "name": "Nắp bạc đạn + bu lông (nắp đuôi motor máy quấn chỉ) 1061803 bearing bracket",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.057",
+    "name": "Bạc đồng tròn nhỏ Z4B-01206A BEARING SLEEVE SMALL DIAMETER",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.043",
+    "name": "Bộ lọc khí 98.04-0238.3 air preparation unit",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.056",
+    "name": "Bạc đồng tròn nhỏ Z4B-01207A BEARING SLEEVE SMALL SLOT",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.044",
+    "name": "Khớp nối xoay ADFI-01794 ROTARY CONNECTION G 2\"(BSP) RIGHT",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.055",
+    "name": "Tay cầm ABBU-01006 BOW-TYPE HANDLE",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.045",
+    "name": "Rong chịu nhiệt khớp nối ống dầu nóng máy sợi 4.1 (ADAF-01031) KLINGER-OILIT-SEALING D43 X D82 X 2",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.054",
+    "name": "Bạc đồng tròn Z3B-00833A BEARING SLEEVE DIAMETER WITH NUT",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.046",
+    "name": "Bạc trượt (bộ đổi dao TĐ) LINEAR GUIDE COMPLETE LBG-20F L296 ALLS-01148",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.053",
+    "name": "Bạc đồng tròn Z3B-00831A BEARING SLEEVE SLOT WITH NUT",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.047",
+    "name": "Thanh trượt (bộ đổi dao TĐ) GUIDE TRACK L=300 MM - ALLS-01234",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.052",
+    "name": "Tấm chắn đầu dao END PLATE BS",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.048",
+    "name": "Bạc trượt (bộ đổi dao TĐ) GUIDING WAGON four rowed ball circular unit - ALLS-01226",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.051",
+    "name": "Tấm chắn đầu dao Z4I-11652A END PLATE AS",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.049",
+    "name": "Xilanh khí D32 X 10 (bộ đổi dao TĐ) APCD-01545 - SHORT STROKE CYLINDER D32 X 10",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.050",
+    "name": "Cán dao chia sợi Z1A-04861 BEAM FOR CUTTING BEAM",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
