@@ -502,5 +502,203 @@
     "bin": "11",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0498",
+    "name": "Đầu định vị Puly PJ12 AVSS-01166 TAPER-LOCK - CLAMPING BUSH Nr. 1610 ID 25",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0451",
+    "name": "Lò xo kéo bộ bù mành trước dao cắt thân ATFZ-01058 EXTENSION SPRING OU D17,5 X 94 WIRE D2,5",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0499",
+    "name": "Thanh ray nhựa đỡ dẫn hướng dây đai răng 1260 Z3C-05409A BELT GUIDE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0450",
+    "name": "Dây đai dẹt 960*30*1.2",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0500",
+    "name": "Thanh dẫn hướng - GUIDE ROD - Z3W-10327A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0449",
+    "name": "Trục chính băng tải trước dán van Z3R-10712 DRIVE SHAFT",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0501",
+    "name": "Thanh dẫn hướng - GUIDE ROD - Z3W-10328A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0448",
+    "name": "Long đền cụm chân carbon Z4U-02696 WASHER",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0502",
+    "name": "Thanh định hình bao trái sau van BAR - Z2W-10278",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0447",
+    "name": "Lò xo lô pu keo bao trước dao cắt thân ATFZ-01089 EXTENSION SPRING OU D22,4 X 94,6 WIRE D3,2",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0503",
+    "name": "Thanh định hình bao phải sau van BAR1 - Z2W-11291",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0445",
+    "name": "Sensor áp suất (máy tempro cũ) AZFK-01878 PRESSURE SENSOR -1/+24 BAR",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0504",
+    "name": "Thanh dẫn hướng_3 - GUIDE_ROD_DS_3 - Z2W-10968A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0444",
+    "name": "Máy gia nhiệt nước TEMPRO MKSC-099125A MODIFICATION TEMPERATURE CONTROL",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0505",
+    "name": "Thanh dẫn hướng_4 - GUIDE_ROD_DS_4 - Z2W-10969A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0443",
+    "name": "Past nhựa giữ dây cáp cánh tay carbon Z4U-02786 ENLACEMENT_PART",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0506",
+    "name": "Thanh dẫn hướng_3 - GUIDE_ROD_OS_3 - Z2W-11144C",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0442",
+    "name": "Cánh tay mở miệng bao carbon Z3D-00493A CARBON ARM MASSIVE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0507",
+    "name": "Thanh dẫn hướng_4 - GUIDE ROD OS 4 - Z2W-10966A",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0441",
+    "name": "Past nhôm bắt cánh tay mở miệng bao carbon phải Z3U-02574A BEARING SHOULDER_BS",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0440",
+    "name": "Past nhựa bắt cánh tay mở miệng bao carbon trái Z3U-02573A BEARING SHOULDER_AS",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0439",
+    "name": "Tay zên nhôm cụm mở miệng bao Z4A-05836 FORK",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
   }
 ]
