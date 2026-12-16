@@ -988,5 +988,140 @@
     "bin": "23",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09SO016",
+    "name": "Cao su chắn nhiệt - Zoang nhiệt lò ủ AZBA-01587, silicone sealing strip 1 pc. with 6 meters",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO017",
+    "name": "Cần lắp sứ dẫn chỉ giàn thâu - Máy tạo sợi Z3V-05639",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO014",
+    "name": "Thanh cao su gạt nước màng phim ATBG-01113, clamping range 1-1,5, 12, dài 1758 mm",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO018",
+    "name": "Súng hút chỉ tạo sợi 98.04-0042 VYC-00127B",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO013",
+    "name": "Lưới lọc tạo sợi tinh XBD, L=10m, B=157mm, MESH 260/40, AZEX-01185",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO019",
+    "name": "Dây đai dẹt V3 tạo sợi 80 x 3950 AARF-01400",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO0123",
+    "name": "Lô cong trải màng Z3A-03281A",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO020",
+    "name": "Dây curoa 8PL 1333 tạo sợi AARK-01182",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO012",
+    "name": "Lưới lọc tạo sợi thô XBD, L=10m, B=157mm, MESH 152/30, AZEX-01184",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO021",
+    "name": "Dây curoa 14PL 1371 tạo sợi AARK-01181",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO011",
+    "name": "Bạc chắn nước lô cao su V0 ATNR-01054, 45 x 100 LSTO",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO022",
+    "name": "Dây đai dẹt sampla T4R/39 dày 4mm W120*L3950",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO010",
+    "name": "Tấm chắn đầu miệng khuôn Z4A-04511 4AA-4511",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO023",
+    "name": "Dây đai dẹt V2 tạo sợi 120 x 3950 AARF-01399",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO009",
+    "name": "Xà phòng chuyên dụng vệ sinh miệng khuôn DIE SOAP",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
   }
 ]
