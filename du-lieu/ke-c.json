@@ -700,5 +700,149 @@
     "bin": "23",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0418SC",
+    "name": "Lô rãnh Z2W-12041A PRESSURE ROLLER - Z2W-13407A phi 120, độ cứng 65-70",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0418",
+    "name": "Lô rãnh Z2W-12041A PRESSURE ROLLER - Z2W-13407A phi 120, độ cứng 65-70",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0419",
+    "name": "Chốt then cốt trục lô dao cắt van Z4I-08383 FEATHER KEY 14*6*50",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0417",
+    "name": "Van solenoid 1 đầu (BE3) APVE-01209 5-PORT/2-WAY VALVE WITH BOBBIN VUVG-L14-M52-AT-G18-1R8L",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0420",
+    "name": "Chốt then cốt trục lô dao cắt van AVPF-05028 FEATHER KEY 14*9*280",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0415",
+    "name": "Vòng kim xăm lỗ máy bế bao X4 13560 kim Z3T-04632A NEEDLE SLEEVE 13560 needles NADELHUELSE ID76/145",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0421",
+    "name": "Đầu col định vị Z3R-09861A CENTER CONE ZENTRIERKONUS",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0414",
+    "name": "Hộp số motor servo cánh carbon mở miệng bao AAGP-00013 PLANETARY GEAR I=10 Mn=15Nm Mmax=24Nm",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0422",
+    "name": "Van xả áp cụm đổi cuộn AZFK-01562 CONTROL VALVE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0413",
+    "name": "Van solenoid 577 607 - 0670",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0425",
+    "name": "Roong chịu nhiệt cụm điện trở thổi gió (tổ ong) AIHZ-01023 SEAL COMPLETE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0412",
+    "name": "Chuông điện 24VDC AEZH-01007 SOUNDER (Alarm horn)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0428",
+    "name": "Puly đai răng (cụm giác hút chân không) Z3A-05453A TOOTHED BELT WHEEL_HTD_5M_28",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0411",
+    "name": "Thanh định hình mở miệng dài Z1W-10824E PRE-CREASING STRIP OS",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0429",
+    "name": "Puly đai răng 25AT10/920 Z3T-04850 BELT PULLEY ZAHNRIEMENRAD_AT10_Z28",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0410",
+    "name": "Thanh định hình mở miệng ngắn Z1W-10808C BORDER OS",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
   }
 ]
