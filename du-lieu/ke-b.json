@@ -1003,8 +1003,8 @@
     "name": "Cần lắp sứ dẫn chỉ giàn thâu - Máy tạo sợi Z3V-05639",
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
-    "bin": "1",
-    "binRow": "2",
+    "bin": "2",
+    "binRow": "1",
     "face": "T"
   },
   {
@@ -1013,7 +1013,7 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "2",
-    "binRow": "1",
+    "binRow": "2",
     "face": "T"
   },
   {
@@ -1021,8 +1021,8 @@
     "name": "Súng hút chỉ tạo sợi 98.04-0042 VYC-00127B",
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
-    "bin": "2",
-    "binRow": "2",
+    "bin": "3",
+    "binRow": "1",
     "face": "T"
   },
   {
@@ -1031,7 +1031,7 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "3",
-    "binRow": "1",
+    "binRow": "2",
     "face": "T"
   },
   {
@@ -1039,8 +1039,8 @@
     "name": "Dây đai dẹt V3 tạo sợi 80 x 3950 AARF-01400",
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
-    "bin": "3",
-    "binRow": "2",
+    "bin": "4",
+    "binRow": "1",
     "face": "T"
   },
   {
@@ -1049,7 +1049,7 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "4",
-    "binRow": "1",
+    "binRow": "2",
     "face": "T"
   },
   {
@@ -1057,8 +1057,8 @@
     "name": "Dây curoa 8PL 1333 tạo sợi AARK-01182",
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
-    "bin": "4",
-    "binRow": "2",
+    "bin": "5",
+    "binRow": "1",
     "face": "T"
   },
   {
@@ -1067,7 +1067,7 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "5",
-    "binRow": "1",
+    "binRow": "2",
     "face": "T"
   },
   {
@@ -1075,8 +1075,8 @@
     "name": "Dây curoa 14PL 1371 tạo sợi AARK-01181",
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
-    "bin": "5",
-    "binRow": "2",
+    "bin": "6",
+    "binRow": "1",
     "face": "T"
   },
   {
@@ -1085,7 +1085,7 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "6",
-    "binRow": "1",
+    "binRow": "2",
     "face": "T"
   },
   {
@@ -1093,8 +1093,8 @@
     "name": "Dây đai dẹt sampla T4R/39 dày 4mm W120*L3950",
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
-    "bin": "6",
-    "binRow": "2",
+    "bin": "7",
+    "binRow": "1",
     "face": "T"
   },
   {
@@ -1103,7 +1103,7 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "7",
-    "binRow": "1",
+    "binRow": "2",
     "face": "T"
   },
   {
@@ -1111,8 +1111,8 @@
     "name": "Dây đai dẹt V2 tạo sợi 120 x 3950 AARF-01399",
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
-    "bin": "7",
-    "binRow": "2",
+    "bin": "8",
+    "binRow": "1",
     "face": "T"
   },
   {
@@ -1121,7 +1121,7 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "8",
-    "binRow": "1",
+    "binRow": "2",
     "face": "T"
   },
   {
@@ -1265,6 +1265,15 @@
     "rack": "KỆ B TẠO SỢI",
     "level": "1",
     "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO015",
+    "name": "Chưa rõ tên vật tư",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "1",
     "binRow": "2",
     "face": "T"
   }
