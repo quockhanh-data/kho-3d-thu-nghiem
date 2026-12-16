@@ -224,7 +224,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "2",
     "bin": "5",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "2",
+        "bin": "13",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0435",
@@ -232,7 +241,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "2",
     "bin": "5",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "2",
+        "bin": "14",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0282",
@@ -1099,6 +1117,15 @@
     "code": "09TBP-BE0436",
     "name": "Thanh nhựa trượt xích từ Z3C-05887 CHAIN GUIDE_LOWER_3",
     "rack": "KỆ Đ BẾ BAO",
-    "level": "5"
+    "level": "5",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "2",
+        "bin": "15",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   }
 ]

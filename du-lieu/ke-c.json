@@ -844,5 +844,113 @@
     "bin": "8",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0430",
+    "name": "Puly đai răng Z3T-04232 BELT PULLEY ZAHNRIEMENRAD_AT10_Z-22",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0407",
+    "name": "Đế gắn pít tông mở miệng khí nóng Z3A-05592C CLAMP",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0431",
+    "name": "Pully curoa răng Z3T-04221 TOOTHED BELT WHEEL HTD_8M_44_50",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0405",
+    "name": "Puly dây đai 1600 PJ 12 - Z3A-05546 PULLEY DA 62.5",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0432",
+    "name": "Pulley răng lược PJ12 Z3T-04348A RIPPED V-BELT PULLEY_PJ12 D 93.3 / B 32",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0402",
+    "name": "Đệm rong nhựa chữ nhật lô lỗ hút miếng dán Z4U-02822",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0401",
+    "name": "Bạc cao su AZFK-01885 RUBBER BUSH DA 22/ DI 10/L16",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0400",
+    "name": "Phe ngoài phi 10 AVSR-01002 LOCKING RING A10",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0399",
+    "name": "Cao su giảm chấn cụm bù mành ATFW-01076 PARABLE BUFFER D35x40 (M8x23)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0385",
+    "name": "Trục đỡ (ty dẫn hướng) đế gắn bộ dao cắt thân (Z4R-12356C) BOLT Z4R-12356B",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0437",
+    "name": "Khớp nối nước nóng ADFI-01498 ROTARY CONNECTION G3/4\"",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0384",
+    "name": "Dây curoa nhám chân đẩy bao (AARF-01533; AARK-01234)-CONVEYOR BELT T/NPW 30 X 945-POLY-V-BELT 12 PJ 945",
+    "rack": "KỆ C BẾ BAO",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
