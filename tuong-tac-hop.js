@@ -14,6 +14,7 @@ export function khoiTaoTuongTacHop({
   rackM,
   rackDD,
   rackD,
+  rackC,
   rackG,
   rackF,
   getItems,
@@ -103,6 +104,7 @@ export function khoiTaoTuongTacHop({
       ...rackM.children,
       ...rackDD.children,
       ...rackD.children,
+      ...rackC.children,
       ...rackG.children,
       ...rackF.children,
     ].filter(o => o.userData.location);
@@ -118,23 +120,24 @@ export function khoiTaoTuongTacHop({
     const isV = hit.object.parent === rackV;
     const isDD = hit.object.parent === rackDD;
     const isD = hit.object.parent === rackD;
+    const isC = hit.object.parent === rackC;
     const isM = hit.object.parent === rackM;
     const isL = hit.object.parent === rackL;
     const isF = hit.object.parent === rackF;
     const isG = hit.object.parent === rackG;
     const isSmall = hit.object.parent === smallRack;
-    const row = (isK || isE || isI || isX || isV || isL || isM || isDD || isD || isG || isF) ? pos.row : 5 - pos.row;
-    const targetRack = isE ? 'E01' : isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isM ? 'M01' : isDD ? 'KDD' : isD ? 'KD1' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : 'A01';
+    const row = (isK || isE || isI || isX || isV || isL || isM || isDD || isD || isC || isG || isF) ? pos.row : 5 - pos.row;
+    const targetRack = isE ? 'E01' : isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isM ? 'M01' : isDD ? 'KDD' : isD ? 'KD1' : isC ? 'KC1' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : 'A01';
 
     const matches = getItems().filter(i => (
       (rackId(i.rack) === targetRack
-        && (!(isG || isF || isD) || !pos.face || String(i.face || "P").toUpperCase() === pos.face)
+        && (!(isG || isF || isD || isC) || !pos.face || String(i.face || "P").toUpperCase() === pos.face)
         && levelNumber(i.level) === pos.level
         && Number(i.bin) === pos.column
         && (isK && pos.level === 4 ? i.binRow === row : Number(i.binRow) === row))
       || (!isSmall && Array.isArray(i.extraLocations) && i.extraLocations.some(l => (
         rackId(l.rack) === targetRack
-        && (!(isG || isF || isD) || !pos.face || String(l.face || "P").toUpperCase() === pos.face)
+        && (!(isG || isF || isD || isC) || !pos.face || String(l.face || "P").toUpperCase() === pos.face)
         && levelNumber(l.level) === pos.level
         && Number(l.bin) === pos.column
         && Number(l.binRow) === row
@@ -158,8 +161,10 @@ export function khoiTaoTuongTacHop({
           ? `KỆ F THIẾT BỊ ĐIỆN · F${pos.face || "P"}${pos.level}`
         : isG
           ? `KỆ G BẾ BAO · G${pos.face || "P"}${pos.level}`
+        : isC
+          ? `KỆ C BẾ BAO · C${pos.face || "P"}${pos.level}`
         : isD
-          ? `KỆ D BẾ BAO · DP${pos.level}`
+          ? `KỆ D BẾ BAO · D${pos.face || "P"}${pos.level}`
         : isDD
           ? `KỆ Đ BẾ BAO · Đ${pos.level}`
         : isM
@@ -218,7 +223,7 @@ export function khoiTaoTuongTacHop({
         routeBtn.textContent = 'Chỉ đường';
         routeBtn.addEventListener('click', () => {
           setOpen(false);
-          onShowItem({ ...item, rack: targetRack, level: pos.level, bin: String(pos.column), binRow: String(row) });
+          onShowItem({ ...item, rack: targetRack, level: pos.level, bin: String(pos.column), binRow: String(row), face: pos.face || item.face });
         });
         actions.append(routeBtn);
 
