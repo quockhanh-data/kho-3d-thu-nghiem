@@ -1276,5 +1276,149 @@
     "bin": "1",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09SO048",
+    "name": "Motor điều chỉnh nhiệt độ nước ADVT-01040 SERVO MOTOR 230V 3,5VA 50/60Hz 0,85kN",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO047",
+    "name": "Van đảo chiều motor hút liệu bộ gravitec 24VDC (change-over valve GHM8.2 (G2) 24V DC) ARVP-01078",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO049",
+    "name": "Rong gắn ống COOPER GASKET NW250/2MM ADRS-01028",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO046",
+    "name": "Cao su giảm chấn M10 x 55 (80) ATFW-01004 (cánh cửa cụm godet)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO050",
+    "name": "Giắc nối nhanh khí nén (âm) ren ngoài 21, dương đuôi chuột 8mm (ADSV-01003)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO045",
+    "name": "Van cơ solenoid 5-port/2-way valve SERIE ST (G 1/8) (APVM-01047)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO051",
+    "name": "Sin chịu nhiệt G1/4 (lắp ống nước giải nhiệt cụm lưới) SEALING RING (G1/4) APZV-01037",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO044",
+    "name": "Van điều tiết nhiệt độ nước màng phim DN40/PN 16/IN(G 1 1/2) ADVT-01039 (DVT-1039)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO052",
+    "name": "Đuôi chuột IND13-OUD21 APZV-01052 (PZV-1052) REN 21/13",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO043",
+    "name": "Van góc 2000A Burkert 00178676 APVE-01225 2/2 WAY VALVE - Y-VALVE (1/2\") (SỢI TRÁNG)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO053",
+    "name": "Miệng dẫn lưới lọc tự động (FUSE CARTRIDGE 150) Z3K-06700",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO042",
+    "name": "Van góc solenoi điều khiển nước 2000A Burkert 00178684 APVE-01224 2/2 WAY VALVE - Y-VALVG G1\" (SỢI+TRÁNG)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO054",
+    "name": "Long đền 22 x 30 x 2 cụm meltpump ANCD-01159",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO041",
+    "name": "Khóa mở nắp an toàn AEEK-01072 SAFETY SWITCH MECHANICAL, with locking device spring tension, PSEN me 1S/1AS",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO055",
+    "name": "Dây rong chì (PACKING BOX PACKAGE 5 X 5) ATBG-01058",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO040",
+    "name": "Van solenoid 5-port/2-way valve VUVG-B14-M52 AZT-F-1P3 APVE-01178",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
   }
 ]
