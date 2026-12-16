@@ -215,6 +215,13 @@
         "level": "4",
         "bin": "2",
         "binRow": "1"
+      },
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "5",
+        "binRow": "2",
+        "face": "P"
       }
     ]
   },
@@ -451,7 +458,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "9",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "2",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0365",
@@ -459,7 +475,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "10",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "3",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0362",
@@ -467,7 +492,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "3",
     "bin": "11",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "1",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0358",
@@ -475,7 +509,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "1",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "4",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0277",
@@ -508,7 +551,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "3",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "6",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0284",
@@ -524,7 +576,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "4",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "8",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0285",

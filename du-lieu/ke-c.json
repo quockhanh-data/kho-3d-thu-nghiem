@@ -952,5 +952,86 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0361",
+    "name": "Bát bắt motor chỉnh biên AZHM-01774 FASTENING SET FOR EKR 500",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0360",
+    "name": "Cốt trục chính hộp giảm tốc motor kim xăm + bộ bù mành",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0359",
+    "name": "Trục băng tải trước cụm dán đầu đáy Z2R-09892 máy 1",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0366",
+    "name": "Co hơi chịu nhiệt FESTO 13.1/10 NPQH-D-G14-Q8-P10",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0367",
+    "name": "Co hơi chịu nhiệt (ngắn) FESTO 13.1/10 NPQH-L-G14-Q10-P10",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0368",
+    "name": "Motor hộp giảm tốc băng tải sau dán đầu đáy ARDS-02128 HELICAL GEAR MOTOR 0.25KW 50Hz 401,4/min BG63",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0369",
+    "name": "Dây đai răng HTD3 315 3M 20 (chỉnh biên cụm xả mành)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0353",
+    "name": "Đồng hồ báo áp khí nén APUW-01028 PRESSURE SENSOR",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0370",
+    "name": "Lô băng tải trước cụm dán đầu đáy pipe Z3O-02839",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
   }
 ]
