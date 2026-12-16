@@ -1,0 +1,29 @@
+[
+  {
+    "code": "09TBP-BD022",
+    "name": "Bạc đạn 6000 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD023",
+    "name": "Bạc đạn 6000 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD024",
+    "name": "Bạc đạn 6000-2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  }
+]
