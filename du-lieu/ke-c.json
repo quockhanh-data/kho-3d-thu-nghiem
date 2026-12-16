@@ -304,5 +304,203 @@
     "bin": "23",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BE0470",
+    "name": "Xy lanh thủy lực bộ đổi cuộn AWCD-01084 HYDRAULIC CYLINDER ZBB50/25-BU50/25-50/30-400-688",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0469",
+    "name": "Bơm thủy lực bộ đổi cuộn AWPH-01006 HAND PUMP WITH TANK AND LEVER 10 CCM, 2L TANK LEVEL",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0472",
+    "name": "Ống cao su máy test khí phi 47 x 51 x 1000 (độ cứng 35-40)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0468",
+    "name": "Lô nhám kéo mành cụm kim xăm lỗ Z2C-04783B FEED ROLL D120 X 796",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0473",
+    "name": "Xích ống con lăn (sên) 10B-1R",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0466",
+    "name": "Motor hộp số chỉnh biên miếng dán (atuator 0.012kW) ELEKTROMOTORISCH. STELLANTRIEB AZHM-01829",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0476",
+    "name": "Điện trở gia nhiệt máy Tempro plus 400V/9KW AZFK-02216 HEATING ELEMENT",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0465",
+    "name": "Vòng bạc giữ tay chỉnh ép lô rãnh cụm cắt thân ALGL-01136 (D20 X D23 X 11,5 - D30 X 1,5)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0477",
+    "name": "Lò xo nén OU D28.6 X109 WIRE D3.6 (ATFD-01191) - tăng đơ bánh dẫn đai thép bế 2, bế 3",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0464",
+    "name": "Bạc cao su L20/D18 giữ pitong gắn thanh nhôm ép giữ mành cắt thân (AZBZ-01093)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0488",
+    "name": "Ống đệm D30 X D34 X 40 ALGL-01112 FLOATING BUSH",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0463",
+    "name": "Thanh dài carbon gắn cánh bướm Z3D-00487A (Chạy loại bao lớn) TRAVERSE_CONICAL_LONG",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0489",
+    "name": "Ống đệm D25 X D28 X 16,5 - D35 X 1,5 ALGL-01197 FLOATING BUSH W/SHOULDER",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0462",
+    "name": "Thanh ngắn carbon gắn cánh bướm Z3D-00477C TRAVERSE_CONICAL",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0493",
+    "name": "Đĩa xích 40 Z20 băng tải ra bao Z4T-05483 - DRIVE WHEEL_1/2-5/16\"",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0461",
+    "name": "Motor hộp số chỉnh biên cuộn mành (atuator 0.03kW) AZHM-01690 ELEKTROMOTORISCH. STELLANTRIEB",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0495",
+    "name": "Tấm tiền gia nhiệt nước (PREHEATING SHEET) Z1W-10667C, Z1W-10667B, Z1W-10667C",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0456",
+    "name": "Giắc sứ kết nối điện trở tổ ong 15KW",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0496",
+    "name": "Khung giữa tấm tiền gia nhiệt Z1C-04809A PREHEATING SHEET BRACKET",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0453SC",
+    "name": "Dao cắt miếng dán đầu, đáy 200*50*6 FLUSH CUT KNIFE Z3T-03422A-lắp bulong M10",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0497",
+    "name": "Tấm trượt tiền gia nhiệt valve Z3I-11158 SLIDING PLATE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0453",
+    "name": "Dao cắt miếng dán đầu, đáy 200*50*6 FLUSH CUT KNIFE Z3T-03422A-lắp bulong M10",
+    "rack": "KỆ C BẾ BAO",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
   }
 ]
