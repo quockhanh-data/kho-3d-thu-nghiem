@@ -1,0 +1,146 @@
+[
+  {
+    "code": "09SO4.034",
+    "name": "Hộp truyền động từ tính 1069130 linearmotor, kpl. (AZZG-00028)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.066",
+    "name": "Nút nhựa CAP PLUG ATVS-01120",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.035",
+    "name": "Lò xo nén (giữ hộp quấn) AZZI-01431 - compression spring 1038303S",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.065",
+    "name": "Miếng đệm dao 3mm - SPACER OPTIMIZED 3 MM / Z4U-02912 - tạo sợi 4.1",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.036",
+    "name": "Rong chịu nhiệt motor bơm dầu (bộ gia nhiệt dầu godet) DN50 SUAGS, DN32 DRUCKSEITIG AZHM-02107",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.063",
+    "name": "Miếng đệm dao 1,25mm - SPACER OPTIMIZED 1.25 MM / Z4U-02910 - tạo sợi 4.1",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.037",
+    "name": "Co hơi ren 5/4 - (APZV-01386)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.062",
+    "name": "Miếng đệm dao 5mm - SPACER OPTIMIZED 5 MM / Z4U-02908 - tạo sợi 4.1",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.038",
+    "name": "Bộ đệm khớp nối Repair set 2\" - OIL ADFI-01834",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.061",
+    "name": "Miếng đệm dao 4,5mm - SPACER OPTIMIZED 4.5 MM / Z4U-02907 - tạo sợi 4.1",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.039",
+    "name": "Khớp nối xoay ROTARY CONNECTION G 2\"(BSP) RIGHT ADFI-01792",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.060",
+    "name": "Miếng đệm dao 4mm - SPACER OPTIMIZED 4 MM / Z4U-02906 - tạo sợi 4.1",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.040",
+    "name": "Trục thâu chỉ + roto (máy quấn chỉ) 1061868 motor shaft",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.059",
+    "name": "Miếng đệm dao 3,5mm - SPACER OPTIMIZED 3.5 MM / Z4U-02905 - tạo sợi 4.1",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.041",
+    "name": "STATOR (motor máy quấn chỉ) 1067077 Stator",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.058",
+    "name": "Pít tông (đổi dao TĐ) SHORT STROKE CYLINDER D20 X 20 - APCD-01535 - ADVC-20-20-I-P-A",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  }
+]
