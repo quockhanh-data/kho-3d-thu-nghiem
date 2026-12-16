@@ -772,5 +772,212 @@
     "bin": "11",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09SO3.013",
+    "name": "Cánh bướm rải sợi AZZI-01900 thread guide 4mm 1067143",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.037",
+    "name": "Motor quấn chỉ Z3C-05209",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.015",
+    "name": "Cánh bướm rải sợi 2,5 ly thread guide diameter inside 2,5mm",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.036",
+    "name": "Motor rải chỉ 48W x 1P Z4T-04425 stator + rotor drive complete 98.07-1164",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.016",
+    "name": "Bạc con trượt D11.9 x 4 Z4R-07436D guide ring 1050446S",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.035",
+    "name": "Motor 48W x 1P (roto không lồng sóc) Z3C-05209",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.017",
+    "name": "Con trượt chữ T Schiffchen / weight Z3S-00138D 1062508",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.034",
+    "name": "Miếng đệm dao 5mm spacer tạo sợi 3.1 Z4U-01499",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.018",
+    "name": "Bánh răng nhựa máy thâu Z=19 M=1,75 gear wheel Z4U-02073D 1050424S",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.033",
+    "name": "Miếng đệm dao 4,5mm spacer tạo sợi 3.1",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.019",
+    "name": "Con lăn ép máy thâu chỉ tạo sợi XBD Z4Z-04399C pressure roller",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.032",
+    "name": "Miếng đệm dao 3,5mm spacer tạo sợi 3.1 Z4U-01496",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.020",
+    "name": "Bánh răng nhựa máy thâu Z=23 M=1,75 gear wheel Z4U-02045D",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.031",
+    "name": "Miếng đệm dao 4mm spacer tạo sợi 3.1 Z4U-01497",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.021",
+    "name": "Móc ngàm thắng cuộn chỉ nhựa Z2U-01728D hoặc ZUE-1728",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.030",
+    "name": "Miếng đệm dao 3mm spacer tạo sợi 3.1 Z4U-01495",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.022",
+    "name": "Trục dẫn bát cánh bướm guide rod Z4R-11332",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.029",
+    "name": "Miếng đệm dao 1,25mm spacer tạo sợi 3.1 Z4U-01504",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.023",
+    "name": "Ngàm cắt chỉ thread guide case Z3A-04297E",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.028",
+    "name": "Mặt bít trước giữ motor thâu cuộn Z2G-01027",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.024",
+    "name": "Nắp trong máy thâu chỉ inside cover Z4C-05044 Z2C-04697A",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.027",
+    "name": "Nắp hộp quấn chỉ 059795S Z2I-08424A covering",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO3.025",
+    "name": "Nắp ngoài máy thâu chỉ outside cover VYC-00606 (Z2C-04699E)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
   }
 ]
