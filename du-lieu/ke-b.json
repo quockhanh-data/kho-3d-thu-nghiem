@@ -430,5 +430,149 @@
     "bin": "8",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09SO4.010",
+    "name": "Cánh bướm rải chỉ 3-7mm Yarn guide AZZI-02191 (Uni 3,0 - 7,0) mm 1064929 X4",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.025",
+    "name": "Con lăn dẫn chỉ 1061684 yarn roll - VYC-00659A (THREAD ROLL D19)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.011",
+    "name": "Bát cánh bướm nam châm (bộ) 1063186 (AZZG-00040) yarn guide carriage, cpl.",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.024",
+    "name": "Trục bánh xe bát cánh bướm rải chỉ - axle 1070692 - AZZG-00015 (STEEL PIN ROLLER BEARING)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.012",
+    "name": "Sứ treo chỉ 1053697S sintered ceramics yarn hook",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.023",
+    "name": "Van chỉnh áp khí nén (máy thâu chỉ TS4.1) 1065462 - AZZI-01894 proportional valve",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.013",
+    "name": "Van solenoid SYJM-5G-M5-Q 0.15-07MPa (1062400.1) AZZI-01753 directional control valve",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.022",
+    "name": "Sin Pít tông thắng cuộn 98.01-0308.LA (O-RNING) O - AZZI-01820 SEALING PISTON - REPLACEMENT PART FOR 98.01-0308.LA",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.014",
+    "name": "Bánh xe bát cánh bướm rải chỉ 1070691 carrying wheel - AZZG-00038 (AZZG-00040) GUIDE WHEEL WITH BALL BEARING FOR AZZG-00001 INCL. STEEL PIN",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.021",
+    "name": "Bát gắn má thắng 1066408 brake pad",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.015",
+    "name": "Roong Pít tông thắng cuộn 1062711 seal AZZI-01788",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.020",
+    "name": "Nắp chắn bụi con lăn dẫn chỉ 1061588 plug",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.016",
+    "name": "Ngàm cắt chỉ YARN CATCHING DEVICE STAINLESS STEEL AZZI-02211 - thread guide case 1066441",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.019",
+    "name": "Lưỡi Dao cắt chỉ 1066595.1 blade - Z4T-05814A - KNIFE EASYDOFFING linTAPE 200LX ED",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.017",
+    "name": "Tay mở thắng nâng hạ hộp cuốn Z3U-01846C BRAKE LEVER FOR SEGMENT 1050441S",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09SO4.018",
+    "name": "Bộ cần thắng hộp quấn chỉ 1066362 bail brake AZZI-02179",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
