@@ -610,7 +610,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "5",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "9",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0288",
@@ -635,7 +644,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "6",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "12",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0295",
@@ -660,7 +678,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "7",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "13",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0296",
@@ -710,7 +737,16 @@
     "rack": "KỆ Đ BẾ BAO",
     "level": "4",
     "bin": "9",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "14",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0298",
@@ -1172,7 +1208,16 @@
     "code": "09TBP-BE0340",
     "name": "Thanh nhựa dẫn hướng đai thép AHKP-01001 RAILING GUIDE 40 X 10 X 800 (30 X3)",
     "rack": "KỆ Đ BẾ BAO",
-    "level": "5"
+    "level": "5",
+    "extraLocations": [
+      {
+        "rack": "KỆ C BẾ BAO",
+        "level": "1",
+        "bin": "15",
+        "binRow": "2",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0436",

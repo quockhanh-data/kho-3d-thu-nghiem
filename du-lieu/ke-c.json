@@ -1033,5 +1033,104 @@
     "bin": "8",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BE0371",
+    "name": "Xy lanh cao su (ép kim xăm lỗ) APCE-01020 BELLOW CYLINDER D165 X 65",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0372",
+    "name": "Van solenoi APVE-01063 5/2 WEGE-MAGNETVENTIL M. SPULE (G 1/4)24DC (loại lớn) - Van solenoid 577 607 - 0670",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0346",
+    "name": "Bộ motor hộp GT chân đẩy bao VYC-01321 MOTOR TRANSMISSION UNIT i = 10 (PLANETARY GEAR I=10 Mn=15Nm)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0374",
+    "name": "Nối ống hơi cụm giác hút APZV-01701 QUICH CONNECTOR HOSE IND4-IN(G 1/8)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0345",
+    "name": "Motor servo cánh carbon mở miệng bao ARST-01203 AC-SERVO MOTOR 8LSA34 3000 rpm, 1,40Nm",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0375",
+    "name": "Đệm mút 62 x 30 x 5 AHDF-01048 WOOL FELT",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0376",
+    "name": "Bộ van solenoi cấp nước APVE-01124 (PVE-1124) 2-PORT/2-WAY VALVE (G 1/2) 24VDC",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0380",
+    "name": "Bát ngàm nhựa gắn bộ dao cắt thân Z4T-04555B",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0382",
+    "name": "Bu lông trục trơn gắn tay zên cụm giác hút Z4R-12961/Z4R-12961B BEARING BOLT",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0383",
+    "name": "Cốt trục gắn tay zên cụm giác hút Z4R-12917 BEARING BOLT",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BE0339",
+    "name": "Hộp số truyền động của motor servo chính I=7.816 Mmax=360Nm AAGS-01344 HELICAL GEAR I = 7,816 Mmax = 360Nm",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
