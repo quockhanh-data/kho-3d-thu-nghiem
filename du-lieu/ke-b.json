@@ -1420,5 +1420,149 @@
     "bin": "8",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09SO056",
+    "name": "Vòng đệm bộ trộn meltpump Z4R-07183 ADAPTER RING FOR MIXER D75",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO039",
+    "name": "Vòng đệm cao su Z4U-02814 gắn bộ pít tông van hút liệu gravitec",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO057",
+    "name": "Cao su giảm chấn D10 x 30 van xoay gravitec AHDG-01193 ROUND CORD D10 Length 30 mm",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO038",
+    "name": "Lò xo hình sao ATFT-01050 12.7x5.3x0.3",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO058",
+    "name": "Vòng lưới chắn hạt nhựa cho lọc bụi gravitec (ATGR-01024 WIRE CLOTH WIRE D0,56)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO037",
+    "name": "Lò xo trục thâu D29 x 63 (PRESSURE SPRING) Z4F-00510 (4FA-0510)/lò xo nén; đóng mở trục giữ ống lõi (BoBin)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO059",
+    "name": "Gioăng đệm lắp bộ lọc bụi gravitec (ADRS-01028 COOPER GASKET NW250 / 2 MM)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO036",
+    "name": "Lò xo giữ lõi chỉ (RINGFEDER D0,5/D3,5 X 80 SPRING) Z4F-00049 (4FE-00049)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO060",
+    "name": "Đáy bồn hút liệu gravitec Z2A-09050D SUCTION-CONTAINER TANK-BOTTOM",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO035",
+    "name": "Vòng cone định vị lô V AVSS-01117 TOLLOL CONE-CLAMPING ELEMENT 100X114/ GESCHLITZT",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO061",
+    "name": "Sin đáy bồn hút liệu gravitec Z4D-00183A SEALING RING",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO034",
+    "name": "Cốt trục lô ép cuộn chỉ",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO062",
+    "name": "Van nón đáy bồn hút liệu gravitec (Z4U-01563 CONE)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO033",
+    "name": "Chốt xẻ rãnh (chốt chẻ) phi 4*38 Z4T-02556A (Z4T-02556B) COLLET SPANNHUELSE D4*38",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO063",
+    "name": "Lò xo cao su bộ trộn GRAVITEC (ATFW-01068 RUBBER HOLLOW SPRING TYP: TO 30/25B - D25X30)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09SO032",
+    "name": "Lục giác M12 X 40 (ALLEN SCREW M12 X 40) ANSI-02469 (NSI-2469)",
+    "rack": "KỆ B TẠO SỢI",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
   }
 ]
