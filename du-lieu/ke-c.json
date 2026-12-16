@@ -1132,5 +1132,41 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09SO4.067",
+    "name": "Đèn báo giàn thầu",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO3.053",
+    "name": "Đầu chặn máng dao Z3V-00917B END PLATE",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO3.051",
+    "name": "Màn hình bộ trộn liệu GRAVITEC (MEDY-90001; AIVV-01045 POWER PANEL - STARLINGER PP41, 5,7\" QVGA)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09SO3.052",
+    "name": "Máng dao chia sợi 1740 (Z3C-05045 BLADE CARRIER 1740)",
+    "rack": "KỆ C BẾ BAO",
+    "level": "1",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
   }
 ]
