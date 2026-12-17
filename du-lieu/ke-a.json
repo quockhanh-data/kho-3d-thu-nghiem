@@ -2679,7 +2679,7 @@
     "level": "4",
     "bin": "1",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD124",
@@ -2688,7 +2688,7 @@
     "level": "4",
     "bin": "1",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD122",
@@ -2697,7 +2697,7 @@
     "level": "4",
     "bin": "2",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD125",
@@ -2706,7 +2706,7 @@
     "level": "4",
     "bin": "2",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD021",
@@ -2715,7 +2715,7 @@
     "level": "4",
     "bin": "3",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD126",
@@ -2724,7 +2724,7 @@
     "level": "4",
     "bin": "3",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD020",
@@ -2733,7 +2733,7 @@
     "level": "4",
     "bin": "4",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD127",
@@ -2742,7 +2742,7 @@
     "level": "4",
     "bin": "4",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD019",
@@ -2751,7 +2751,7 @@
     "level": "4",
     "bin": "5",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD128",
@@ -2760,7 +2760,7 @@
     "level": "4",
     "bin": "5",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD018",
@@ -2769,7 +2769,7 @@
     "level": "4",
     "bin": "6",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD129",
@@ -2778,7 +2778,7 @@
     "level": "4",
     "bin": "6",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD017",
@@ -2787,7 +2787,7 @@
     "level": "4",
     "bin": "7",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD130",
@@ -2796,7 +2796,7 @@
     "level": "4",
     "bin": "7",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD016",
@@ -2805,7 +2805,7 @@
     "level": "4",
     "bin": "8",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD368",
@@ -2814,7 +2814,7 @@
     "level": "4",
     "bin": "8",
     "binRow": "2",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD015",
@@ -2823,7 +2823,7 @@
     "level": "4",
     "bin": "9",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD014",
@@ -2832,7 +2832,7 @@
     "level": "4",
     "bin": "10",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD013",
@@ -2841,7 +2841,7 @@
     "level": "4",
     "bin": "11",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD012",
@@ -2850,7 +2850,7 @@
     "level": "4",
     "bin": "12",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD011",
@@ -2859,7 +2859,7 @@
     "level": "4",
     "bin": "13",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD010",
@@ -2868,7 +2868,7 @@
     "level": "4",
     "bin": "14",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD009",
@@ -2877,7 +2877,7 @@
     "level": "4",
     "bin": "15",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD008",
@@ -2886,7 +2886,7 @@
     "level": "4",
     "bin": "16",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD007",
@@ -2895,7 +2895,7 @@
     "level": "4",
     "bin": "17",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD006",
@@ -2904,7 +2904,7 @@
     "level": "4",
     "bin": "18",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD005",
@@ -2913,7 +2913,7 @@
     "level": "4",
     "bin": "19",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD004",
@@ -2922,7 +2922,7 @@
     "level": "4",
     "bin": "20",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD003",
@@ -2931,7 +2931,7 @@
     "level": "4",
     "bin": "21",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD002",
@@ -2940,7 +2940,7 @@
     "level": "4",
     "bin": "22",
     "binRow": "1",
-    "face": "T"
+    "face": "P"
   },
   {
     "code": "09TBP-BD001",
@@ -2949,6 +2949,195 @@
     "level": "4",
     "bin": "23",
     "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD153",
+    "name": "Bạc đạn 2304-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD154",
+    "name": "Bạc đạn 2305",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD152",
+    "name": "Bạc đạn 22218",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD155",
+    "name": "Bạc đạn 30203",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD151",
+    "name": "Bạc đạn 22216",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD156",
+    "name": "Bạc đạn 30205J",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD150",
+    "name": "Bạc đạn 22213",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD157",
+    "name": "Bạc đạn 30206J",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD149",
+    "name": "Bạc đạn 22210",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD158",
+    "name": "Bạc đạn 30207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD159",
+    "name": "Bạc đạn 30208",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD148",
+    "name": "Bạc đạn 22209",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD160",
+    "name": "Bạc đạn 30209 J",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD147",
+    "name": "Bạc đạn 22207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD161",
+    "name": "Bạc đạn HR 30210J",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD146",
+    "name": "Bạc đạn 22205E",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD162",
+    "name": "Bạc đạn 30213",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD145",
+    "name": "Bạc đạn 22203",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD164",
+    "name": "Bạc đạn côn 30202",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD143",
+    "name": "Bạc đạn 2211+ măng xông",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD165",
+    "name": "Bạc đạn 30304",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "2",
     "face": "T"
   }
 ]
