@@ -655,5 +655,149 @@
     "bin": "20",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09XL088",
+    "name": "Pít tông (Xi lanh) bộ bù lực căng mành A00270/Z000432 - Festo 163341 DNC-40- 100-PPV-A",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL089",
+    "name": "Pít tông dao cắt cuộn  DGC-25-1000-G-PPV- A 532447 940  Pmax 10 bar (532447 B040)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL087",
+    "name": "Pít tông (Xilanh) bộ bù A00254/Z000850 Festo 530675 DNC-40-250-PPV-A",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL090",
+    "name": "Pít tông dao cắt cuộn MY1M25-1000 - MAX. PRESS 0.8MPa (xilanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL086",
+    "name": "Pít tông (xilanh) khí trục bánh xe ép A00215/Z000889  Festo 536324 ADN-50-25- I-P-A",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL091",
+    "name": "Pít tông (Xilanh) ngàm đổi cuộn A00339/01- 536288 Festo 01-536288 ADN-40-30-I-P-A- Q.stp (ren M6)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL085",
+    "name": "Pít tông  ADN-30-40-I-P-A-Q IN REMAK",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL092",
+    "name": "Pít tông khí festo ADN-50-60-A-P-A (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL084",
+    "name": "Pít tông (Xilanh) cụm dao A00341/Z000461 Festo 163403 DNC-63-50-PPV-A (1383580 E708))",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL093",
+    "name": "Pít tông ADN 16-50-1-P-A . 536341  F608 10bar (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL083",
+    "name": "Pít tông ADN-32-40- I-P-A-Q. stp (ngàm cấp cuộn)A00312",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL094",
+    "name": "Pít tông ADN-40-30-I-P-A-Q 536288-N536 (Ren M8)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL082",
+    "name": "Pít tông thân vuông SDA80x20 (máy in 15MP)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL095",
+    "name": "Pít tông FESTO DSBC - 63-125 PPVA - N3 (1383583 E608)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL081",
+    "name": "Pít tông DSNU 25x50-PPV-A . 19246 (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL096",
+    "name": "Pít tông FESTO DSBC - 63-80 PPVA - N3 (1383581)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
   }
 ]
