@@ -2671,5 +2671,176 @@
     "bin": "23",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BD123",
+    "name": "Bạc đạn 1205",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD124",
+    "name": "Bạc đạn 1206",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD122",
+    "name": "Vòng bi bạc đạn 1204",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD125",
+    "name": "Bạc đạn 1207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD021",
+    "name": "Bạc đạn 609-2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD126",
+    "name": "Bạc đạn 1208K",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD020",
+    "name": "Bạc đạn 609-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD127",
+    "name": "Bạc đạn INA 123242.04 (máy chia cuộn starlinger-X3)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD019",
+    "name": "Bạc đạn 609-2RS/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD128",
+    "name": "Bạc đạn 1308K",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD018",
+    "name": "Bạc đạn 609-ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD129",
+    "name": "Bạc đạn 16006 NSK",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD017",
+    "name": "Bạc đạn 608-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD130",
+    "name": "Bạc đạn 16100 2z",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD016",
+    "name": "Bạc đạn 608ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD368",
+    "name": "Bạc đạn kim HK 0509",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD015",
+    "name": "Bạc đạn 607 ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD014",
+    "name": "Bạc đạn 606-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD013",
+    "name": "Bạc đạn 606 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
   }
 ]
