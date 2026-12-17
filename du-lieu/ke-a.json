@@ -1492,5 +1492,221 @@
     "bin": "11",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD118",
+    "name": "Bạc đạn 6314 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD119",
+    "name": "Bạc đạn 6314 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD120",
+    "name": "Bạc đạn 6313-2Z/CSQ77/L237",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD117",
+    "name": "Bạc đạn 6312 ZZ/C4",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD121",
+    "name": "Bạc đạn 6315-2Z-C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD116",
+    "name": "Bạc đạn 6311 zz (SKF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD097",
+    "name": "Bạc đạn 62203-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD115",
+    "name": "Bạc đạn 6310 ZZ / 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD115.1",
+    "name": "Bạc đạn NACHI 6310-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD363",
+    "name": "Bạc đạn Mắt Trâu SA10TK - POS10R",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD113",
+    "name": "Bạc đạn 6309 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD113.1",
+    "name": "Bạc đạn 6309 zz/c3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD114",
+    "name": "Bạc đạn 6309 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD364",
+    "name": "Bạc đạn SG66 RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD110",
+    "name": "Bạc đạn 6308 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD111",
+    "name": "Bạc đạn 6308 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD112",
+    "name": "Bạc đạn 6308-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD367",
+    "name": "Bạc đạn chữ thập (bạc đạn chữ T)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD108",
+    "name": "Bạc đạn 6307 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD109",
+    "name": "Bạc đạn 6307 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD105",
+    "name": "Bạc đạn 6306 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD106",
+    "name": "Bạc đạn 6306-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD107",
+    "name": "Bạc đạn 6306-2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2008",
+    "name": "Măng xông (xiết côn) H311",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
   }
 ]

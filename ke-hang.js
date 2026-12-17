@@ -39,7 +39,7 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
           const pitch=span/(level===3&&i>=n?11:n);
           const bx=start+(i%n+.5)*pitch;
           for(const row of [1,2]){
-          const location={level,column:i+1,row,face:face===1?'T':'P'};
+          const location={level,column:level===1&&face===-1?16-i:i+1,row,face:face===1?'T':'P'};
           themKhayMo((material,w,h,d,px,py,pz)=>{
             const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
             part.position.set(px,py,pz);part.userData.location=location;g.add(part);
