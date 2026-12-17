@@ -1843,5 +1843,446 @@
     "bin": "16",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BD347",
+    "name": "Bạc đạn FYNT 55 F (FLANGE BEARING D55) ALFL-01132",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD064.1",
+    "name": "Bạc đạn 6200 zz SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD064",
+    "name": "Bạc đạn 6200 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD348",
+    "name": "Bạc đạn ME 12 GRAE60-NPP-B (ALFL-01079 FLANGE BEARING D60)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD066",
+    "name": "Bạc đạn 6201 2z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD065.1",
+    "name": "Bạc đạn 6201 zz SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD065",
+    "name": "Bạc đạn 6201 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "2",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD349",
+    "name": "Bạc đạn  INA PME60-XL-N (ME 12 GRAE60- NPP-B (ALFL-01079 FLANGE BEARING D60)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD067",
+    "name": "Bạc đạn 6202 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD068",
+    "name": "Bạc đạn 6202 2z/c3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD069",
+    "name": "Bạc đạn 6202 zz (SKF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD070",
+    "name": "Bạc đạn SKF 6202-2RSH/C3GJN (bạc đạn chịu nhiệt dưới 150 độ)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD350",
+    "name": "Bạc đạn HFB SI 100 (ALST-01064) PILLOW BLOCK BEARING RASE 100 (D100) (bên trái)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD071",
+    "name": "Bạc đạn 6203 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD072",
+    "name": "Bạc đạn 6203 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD072.1",
+    "name": "Bạc đạn 6203 ZZ SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD351",
+    "name": "Bạc đạn HFB SI 100 (ALST-01065) PILLOW BLOCK BEARING RASE 100 (D100) (bên phải)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD073",
+    "name": "Bạc đạn 6204 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD074",
+    "name": "Bạc đạn 6204-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD352",
+    "name": "Bạc đạn C 5918V (vòng bi puly tăng đơ V2, tạo sợi xưởng bao dán)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD075",
+    "name": "Bạc đạn 6205 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD076",
+    "name": "Bạc đạn 6205-ZZ skf",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD077",
+    "name": "Bạc đạn 6205 2z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD353",
+    "name": "Bạc đạn (vòng bi) đũa kim, trục máy thâu HK 3518RS - ALND-01041 NEEDLE BEARING",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD079",
+    "name": "Bạc đạn 6206 2z/c3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD354",
+    "name": "Bạc đạn lô cao su V3 (ALFL-01069 FLANGE BEARING D35) Gối GGLCTE07+ GRAE35-XL- NPR-B",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD081",
+    "name": "Bạc đạn 6207 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD082",
+    "name": "Bạc đạn 6207 2z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD355",
+    "name": "Bạc đạn cardan BBU-2842P (ATWG-01095 CARDAN - UNIVERSAL JOINT SHAFT Md= 5500Nm S=380MM, X=30MM)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD083",
+    "name": "Bạc đạn 6208 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD083.1",
+    "name": "Bạc đạn 6208 ZZ/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD356",
+    "name": "Bạc đạn cardan ATWG-01099 UNIVERSAL JOINT SHAFT",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD084",
+    "name": "Bạc đạn 6209 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD085",
+    "name": "Bạc đạn 6209 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD357",
+    "name": "Bạc đạn BBU2842P",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD087",
+    "name": "Bạc đạn 6210 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD358",
+    "name": "Bạc đạn HK 1210",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD088",
+    "name": "Bạc đạn 6211 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD089",
+    "name": "BẠC đạn 6211 C3 SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD359",
+    "name": "Bạc đạn EEB3 ZZ (R6Z)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD090",
+    "name": "Bạc đạn 6212 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD091",
+    "name": "Bạc đạn 6212-2RS NACHI",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD360",
+    "name": "Bạc đạn 40bd49",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD092",
+    "name": "Bạc đạn 6213 2RS/2ZC3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD361",
+    "name": "Bạc đạn mắt trâu F-M14x150U Đầu nối pít tông (xilanh)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD093",
+    "name": "Bạc đạn 6214 ZZ /2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD093.1",
+    "name": "Bạc đạn 6214 2z/c3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD362",
+    "name": "Bạc đạn mắt trâu F-M10x125U Đầu nối ren ngoài pít tông (xilanh)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD094",
+    "name": "Bạc đạn 6217 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
