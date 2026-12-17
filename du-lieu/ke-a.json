@@ -3139,5 +3139,203 @@
     "bin": "12",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD142",
+    "name": "Bạc đạn SKF BS2-2213-2CSK/VT143 (măng xông H 2313)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD166",
+    "name": "Bạc đạn 30306",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD141",
+    "name": "Bạc đạn 2213",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD167",
+    "name": "Bạc đạn 30309",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD140",
+    "name": "Bạc đạn 2209",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD168",
+    "name": "Bạc đạn 30310 J2/Q",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD138",
+    "name": "Bạc đạn 2206",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD169",
+    "name": "Bạc đạn 3206",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD137",
+    "name": "Bạc đạn 2205 2z/c3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD170",
+    "name": "Bạc đạn 32008 J",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD136",
+    "name": "Bạc đạn 2205 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD171",
+    "name": "Bạc đạn 32014",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD135",
+    "name": "Bạc đạn 2204 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD172",
+    "name": "Bạc đạn 3213",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD134",
+    "name": "Bạc đạn 2212",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD173",
+    "name": "Bạc đạn 32206",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD133",
+    "name": "Bạc đạn 2203 - 2rs",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD178",
+    "name": "Bạc đạn 32210",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD132",
+    "name": "Bạc đạn 2201",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD174",
+    "name": "Bạc đạn 32211J (Vòng bi)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD131",
+    "name": "Bạc đạn 214 EC",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD175",
+    "name": "Bạc đạn 32213",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
   }
 ]
