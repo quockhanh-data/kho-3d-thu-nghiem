@@ -1708,5 +1708,140 @@
     "bin": "8",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BD103",
+    "name": "Bạc đạn 6305 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD104",
+    "name": "Bạc đạn 6305 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD086",
+    "name": "Bạc đạn 6209 2z/c3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD102",
+    "name": "Bạc đạn 6304 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD102.1",
+    "name": "Bạc đạn chịu nhiệt (vòng bi chịu nhiệt) 6304 -2Z/C3GJN SKF Shielded High Temperature Deep Groove Ball Bearing 20x52x15mm",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD375",
+    "name": "Bạc đạn (vòng bi) INA GRAE35-XL-NPP-B",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD101",
+    "name": "Bạc đạn 6303 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD376",
+    "name": "Bạc đạn CSK 17-2K",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD100",
+    "name": "Bạc đạn 6302 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD377",
+    "name": "Bạc đạn NSK 126",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD099",
+    "name": "Bạc đạn 6301 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD378",
+    "name": "Bạc đạn HF 1216",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD098",
+    "name": "Bạc đạn 6300 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD096",
+    "name": "Bạc đạn 6219 2Z",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD095",
+    "name": "Bạc đạn 6218",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
   }
 ]
