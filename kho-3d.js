@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=nt1-first-23';
+import {themKhayMo} from './ke-hang.js?v=nt1-clear-correct-24';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=nt1-032';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=nt1-first-23';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=nt1-clear-correct-24';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=nt1-first-23';
+import {taoKeHang} from './ke-hang.js?v=nt1-clear-correct-24';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -469,7 +469,7 @@ doubleBinsRacks.push(
   rack(3.675,1.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
   rack(3.675,-2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
   rack(3.675,-5.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
-  rack(3.675,-8.95,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,emptyNT2Right:true,customNT1Right:true})
+  rack(3.675,-8.95,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customNT1Right:true})
 );
 // Kệ M DỆT và KỆ L DỆT sát tường phải, dùng khung kệ 5 tầng giống KỆ V.
 const rackM=rack(7.35,-13.45,6.2,1.05,'z',10,{style:'frame',levels:5,roof:true,rail:false,middlePost:true});
@@ -493,12 +493,6 @@ taoHopKeK({THREE,group:rackK,mat,drawerWhite,drawerLabel,binMat});
 taoKhayKeI({THREE,group:rackI,mat});
 taoHopE3({THREE,group:rackE,mat});
 taoHopE4({THREE,group:rackE,mat});
-// Tầng NT1, nửa từ giữa kệ đến tường: tám cột, hai hộp mỗi cột.
-const rackN=rackRegistry[15],nt1Start=-8.05/2+.15+12*((8.05-.30-.14)/23)+.14,nt1Pitch=(8.05/2-.15-nt1Start)/8;
-for(let i=0;i<8;i++)for(const row of [1,2]){
- const location={level:1,column:13+i,row};
- themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackN.add(part)}, {x:nt1Start+(i+.5)*nt1Pitch,base:.28+.57+.10+(2-row)*.225,width:nt1Pitch-.025,front:.667,back:.10,body:mat('#315bcb'),label:null});
-}
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
 // Thùng trang trí ở các tầng E0–E2; chưa gán vật tư.
 for(const [x,level,w,h,d] of [[-2.9,0,.70,.34,.62],[.2,1,.82,.38,.68],[2.8,2,.72,.35,.60]]){const carton=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),boxMat);carton.position.set(x,.28+level*.57+.05+h/2,0);carton.castShadow=true;carton.receiveShadow=true;rackE.add(carton)}
