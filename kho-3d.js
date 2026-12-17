@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=o-ground-clear-32';
+import {themKhayMo} from './ke-hang.js?v=ot1-unlabeled-33';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=np1-037';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=o-ground-clear-32';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=ot1-unlabeled-33';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=o-ground-clear-32';
+import {taoKeHang} from './ke-hang.js?v=ot1-unlabeled-33';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -468,7 +468,7 @@ rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
 doubleBinsRacks.push(
   rack(3.675,1.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
   rack(3.675,-2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
-  rack(3.675,-5.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true}),
+  rack(3.675,-5.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customOT1:true}),
   rack(3.675,-8.95,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customNT1Right:true,emptyNP1Front:true,customNT2Wall:true,customNP2Front:true})
 );
 // Kệ M DỆT và KỆ L DỆT sát tường phải, dùng khung kệ 5 tầng giống KỆ V.
@@ -524,6 +524,13 @@ for(let i=0;i<8;i++)for(const row of [1,2]){
 for(let i=0;i<8;i++)for(const row of [1,2]){
  const location={level:1,column:13+i,row,face:'P'};
  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackN.add(part)}, {x:nt1Start+(i+.5)*nt1Pitch,base:.28+.57+.10+(2-row)*.225,width:nt1Pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
+}
+// OT1: mỗi nửa có tám cột, mỗi cột hai hộp không nhãn.
+const rackO=rackRegistry[14];
+for(const half of [0,1])for(let i=0;i<8;i++)for(const row of [1,2]){
+ const location={level:1,column:(half?13:5)+i,row,face:'T'};
+ const start=half?nt1Start:nt2FrontStart,pitch=half?nt1Pitch:nt2FrontPitch;
+ themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackO.add(part)}, {x:start+(i+.5)*pitch,base:.28+.57+.10+(2-row)*.225,width:pitch-.025,front:-.667,back:-.10,body:nt1Body,label:null});
 }
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
 // Thùng trang trí ở các tầng E0–E2; chưa gán vật tư.
