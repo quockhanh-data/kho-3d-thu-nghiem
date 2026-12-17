@@ -142,5 +142,122 @@
     "bin": "20",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09XL064",
+    "name": "Pít tông SC63x60 Airtac (SC63X600)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL063",
+    "name": "Xilanh (pít tông) thủy lực 50x250",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL048",
+    "name": "Pít tông SDA 15x50B",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL062",
+    "name": "Pít tông SC63x115",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL047",
+    "name": "Pít tông 63x500 (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL046",
+    "name": "Pít tông AIRTAC BML25x25CA  25-J-X (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL060",
+    "name": "Pít tông AirTAC SC50x450S -CTZ2277A",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL045",
+    "name": "Pít tông khí 20*25 (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL059",
+    "name": "Pít tông SCJ 32x85-20H (AIRTAC)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL044",
+    "name": "Pít tông SC63x250 (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL058",
+    "name": "Pít tông SC50x150",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL057",
+    "name": "Pít tông SC80x70",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL042",
+    "name": "Pít tông SDAD 50x20B (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
   }
 ]
