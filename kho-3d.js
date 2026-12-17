@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=a-bac-dan-021';
+import {themKhayMo} from './ke-hang.js?v=at-top-down-4';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=a-bac-dan-021';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,16 +12,16 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=controls-2';
-import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=controls-2';
-import {taoKeHang} from './ke-hang.js?v=a-bac-dan-021';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=at-top-down-4';
+import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
+import {taoKeHang} from './ke-hang.js?v=at-top-down-4';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color('#eef2f5');scene.fog=new THREE.Fog('#eef2f5',45,95);
 const camera=new THREE.PerspectiveCamera(42,innerWidth/Math.max(1,innerHeight-54),.1,150);camera.position.set(20,24,28);
-const mobileGraphics=matchMedia('(pointer: coarse)').matches;const renderer=new THREE.WebGLRenderer({canvas,antialias:!mobileGraphics});renderer.setPixelRatio(Math.min(devicePixelRatio,mobileGraphics?1:1.25));renderer.shadowMap.enabled=!mobileGraphics;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
-const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,0,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.49;controls.enablePan=true;controls.screenSpacePanning=true;controls.minDistance=1.5;controls.maxDistance=85;controls.zoomToCursor=true;controls.mouseButtons.LEFT=THREE.MOUSE.PAN;controls.mouseButtons.RIGHT=THREE.MOUSE.ROTATE;controls.rotateSpeed=1.2;controls.touches.ONE=THREE.TOUCH.PAN;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
+const mobileGraphics=matchMedia('(pointer: coarse)').matches;const renderer=new THREE.WebGLRenderer({canvas,antialias:!mobileGraphics});renderer.setPixelRatio(Math.min(devicePixelRatio,mobileGraphics?1.25:2));renderer.shadowMap.enabled=!mobileGraphics;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
+const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,0,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.49;controls.enablePan=true;controls.screenSpacePanning=true;controls.minDistance=1.5;controls.maxDistance=85;controls.zoomToCursor=true;controls.mouseButtons.LEFT=THREE.MOUSE.ROTATE;controls.mouseButtons.RIGHT=THREE.MOUSE.PAN;controls.rotateSpeed=1.2;controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
 scene.add(new THREE.HemisphereLight(0xffffff,0x87937f,2));const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(-10,22,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);scene.add(sun);
 function createFloorPixelTexture(){
   const c=document.createElement('canvas');
@@ -67,7 +67,7 @@ taoHopKeU({THREE,demoDrawers,mat,drawerWhite,drawerColors,drawerLabel,drawerHand
 // KHÚC 2 · Kéo dài ra, chia làm 2 nửa với bàn máy tính làm trung tâm.
 // Nửa trên Khúc 2 (từ bàn hướng về kho lạnh): KỆ A, KỆ B, KỆ C, KỆ D lấy chuẩn 23 ô (8.05m: 12 trái + 11 phải) và KỆ Đ sát vách kho lạnh.
 const doubleBinsRacks=[
-  rack(-1.875,-15.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:4,singleRow:true}),
+  rack(-1.875,-15.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,levels:2,singleRow:true,topDownTiers:true,levelStep:1.14}),
   rack(-1.875,-18.90,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customBP1:true}),
   rack(-1.875,-22.30,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,customCT3:true,emptyGround:true}),
   rack(-1.875,-25.70,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customDP1:true})
@@ -520,13 +520,13 @@ function addDoubleRackLevelLabels(group,letter,endSign){
   const halfL=group.userData.len/2,halfD=group.userData.depth/2,geo=new THREE.PlaneGeometry(.31,.14);
   const sides=[['T',endSign],['P',-endSign]];
   for(const [sideCode,zSign] of sides){
-    for(let level=0;level<=(letter==='A'?2:5);level++){
+    for(const level of (letter==='A'?[1,2]:[0,1,2,3,4,5])){
       const c=document.createElement('canvas');c.width=200;c.height=96;const ctx=c.getContext('2d');
       ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,200,96);ctx.strokeStyle='#c9b078';ctx.lineWidth=4;ctx.strokeRect(2,2,196,92);
       ctx.fillStyle='#24333c';ctx.font='bold 58px system-ui';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(`${letter}${sideCode}${level}`,100,51);
       const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
       const matLabel=new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide});
-      const y=['F','G','H'].includes(letter)?.15+level*.57:.28+level*.57;
+      const y=letter==='A'?(level===1?1.42:.28):(['F','G','H'].includes(letter)?.15+level*.57:.28+level*.57);
       const endTag=new THREE.Mesh(geo,matLabel);
       endTag.position.set(endSign*(halfL+.062),y,zSign*(halfD-.17));
       endTag.rotation.y=endSign>0?Math.PI/2:-Math.PI/2;

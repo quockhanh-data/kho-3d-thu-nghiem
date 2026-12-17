@@ -34,11 +34,13 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
       if(opts.singleRow){
         for(const face of [-1,1])for(let i=0;i<totalCols;i++){
           const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);
-          const location={level:level+1,column:i+1,row:1,face:face===1?'T':'P'};
+          for(const row of (opts.topDownTiers?[1,2]:[1])){
+          const location={level:opts.topDownTiers?levels-level:level+1,column:i+1,row,face:face===1?'T':'P'};
           themKhayMo((material,w,h,d,px,py,pz)=>{
             const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
             part.position.set(px,py,pz);part.userData.location=location;g.add(part);
-          },{x:bx,base:y+.10,width:colPitch-.035,front:face*D*.46,back:face*.10,body:binMat,label:null});
+          },{x:bx,base:y+.10+(opts.topDownTiers&&row===1?.57:0),width:colPitch-.035,front:face*D*.46,back:face*.10,body:binMat,label:null});
+          }
         }
       }
       if(!opts.singleRow && !opts.empty && !(opts.emptyGround && level===0)){
