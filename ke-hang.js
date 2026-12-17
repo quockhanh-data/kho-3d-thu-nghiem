@@ -32,14 +32,17 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
     if(style==='doubleBins'){
       const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail);
       if(opts.customAT && (level===1||level===2)){
-        for(const face of [-1,1])for(let i=0;i<totalCols;i++){
-          const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);
+        for(const face of [-1,1])for(let i=0;i<16;i++){
+          const start=i<8?-L/2+.15:middleX+bayGap/2;
+          const span=i<8?middleX-bayGap/2-start:L/2-.15-start;
+          const pitch=span/8;
+          const bx=start+(i%8+.5)*pitch;
           for(const row of [1,2]){
           const location={level,column:i+1,row,face:face===1?'T':'P'};
           themKhayMo((material,w,h,d,px,py,pz)=>{
             const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
             part.position.set(px,py,pz);part.userData.location=location;g.add(part);
-          },{x:bx,base:y+.10+(row===1?.225:0),width:colPitch-.035,front:face*D*.46,back:face*.10,body:binMat,label:null});
+          },{x:bx,base:y+.10+(row===1?.225:0),width:pitch-.035,front:face*D*.46,back:face*.10,body:binMat,label:null});
           }
         }
       }
