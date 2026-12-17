@@ -394,5 +394,122 @@
     "bin": "5",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09XL001",
+    "name": "Pít tông đôi (xylanh) TCM16-70-S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL031",
+    "name": "Ben kẹp MHC2-20D (SMC), máy in tấm 3 màu - (pít tông) xi lanh khí kẹp bao đầu ra",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL002",
+    "name": "Pít tông (xylanh) AIRTAC ACQ40x25 29-K-X",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL030",
+    "name": "Pít tông SDA 50x15B máy in tấm 3 màu",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL003",
+    "name": "Pít tông (xylanh) AIRTAC SC50x400 16-H-Y",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL029",
+    "name": "Pít tông 63x100 (xi lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL004",
+    "name": "Pít tông (xylanh) AIRTAC SG 125x400 16-F-Y",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL028",
+    "name": "Pít tông SC40x15",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL005",
+    "name": "Pít tông (xylanh) AIRTAC ACQJ 25x40 -10SB 08-H-Y",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL006",
+    "name": "Pít tông (xylanh) AIRTAC SG 125x400 26-g-y",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL026",
+    "name": "Pít tông (xi lanh) trượt HLS16-40S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL025",
+    "name": "Pít tông (xilanh AirTAC) SC40x75",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL008",
+    "name": "Pít tông (xylanh) LSC50x125",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
   }
 ]
