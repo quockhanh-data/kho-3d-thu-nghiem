@@ -259,5 +259,140 @@
     "bin": "13",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09XL041",
+    "name": "Pít tông MAL20x25",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL055",
+    "name": "Pít tông MAL40X50-S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL040",
+    "name": "Pít tông TMSA 25x25 (TPM cylinder)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL054",
+    "name": "Pít tông SC40x100",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL039",
+    "name": "Pít tông AIRTAC MSI25x25R (LF015B)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL053",
+    "name": "Pít tông SO50x75S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL037",
+    "name": "Pít tông SDA40X25.B",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL052",
+    "name": "Pít tông SO50x50S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL036",
+    "name": "Pít tông AIRTAC MBL25x300SCA 14-C-X",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL051",
+    "name": "Pít tông CDJ2B 16-50 (maxpress:0.7PMa) dệt rX6.1",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL035",
+    "name": "Pít tông 2 đầu SCJ 32X85-20H (AIRTAC) (SC50X80)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL050",
+    "name": "Pít tông SC50x100",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL034",
+    "name": "Pít tông khí 20x25CA máy may jumbo (xy lanh khí)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL049",
+    "name": "Pít tông MAL25*50CA (xy lanh)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL033",
+    "name": "Pít tông (Xylanh) khí nén 2 ty Airtac TN25x25S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
   }
 ]
