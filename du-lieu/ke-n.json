@@ -1,0 +1,146 @@
+[
+  {
+    "code": "09XL072",
+    "name": "Pít tông FESTO ADN-32-30-A-P-A (536273) COMPACT CYLINDER D32 X 30 (APCD- 01454)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL073",
+    "name": "Pít tông vị trí ra bao (PNEUM. CYLINDER D20 X 250) APCD-01437",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL071",
+    "name": "Pít tông cụm dao cắt FESTO ADN-32-50-A-P- A COMPACT CYLINDER D32 X 50 (APCD- 01453)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL074",
+    "name": "Pít tông FESTO DSN-20-80-P APCD-01415 / APCD-01352",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL070",
+    "name": "Pít tông SC80X450",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL075",
+    "name": "Pít tông  D32 X 25- APCD-01486 - ADN-32- 25-A-P-A-20K8-S6",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL069",
+    "name": "Pít tông SC63x75",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL076",
+    "name": "Pít tông FESTO ADVC-80-15-I-A (188309 P708) (SHORT STROKE CYLINDER D80x15 APCD-01558)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL068",
+    "name": "Pít tông (xylanh) 160x80 (ren 36)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL077",
+    "name": "Pít tông (Xy lanh) cụm thổi khí nóng APCL- 01107 RODLESS CYLINDER DGC-40-400-G- PPV-A STROKE",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL067",
+    "name": "Pít tông SC 125x800",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL078",
+    "name": "Pít tông FESTO 25-400-P (32298 E808) PCD- 01451 PNEUM. CYLINDER D25 X 400",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL066",
+    "name": "Pít tông (AIRTAC) SDA32x35-GNT",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL079",
+    "name": "Pít tông cánh cửa ATFS-01159 GAS PRESSURE SPRING ,TYP16-2 016, D18,5 24075 300N 30/14",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09XL065",
+    "name": "Pít tông CM2E32-25",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09XL080",
+    "name": "Pít tông khí mở khí nóng (bế 4.2) APCD- 01611 (FESTO ADN-40-15-A-P-A-23K8)",
+    "rack": "KỆ N XY LANH",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  }
+]
