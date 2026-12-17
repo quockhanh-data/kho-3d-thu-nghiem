@@ -457,5 +457,149 @@
     "bin": "16",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD240",
+    "name": "Bạc đạn Kim (máy thâu chỉ TS4.1) 1053661S drawn cup",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD241",
+    "name": "Bạc đạn kim HK6032 : 60/68/32 - bạc kim lớn, của Air shaft tráng X2",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD239",
+    "name": "Bạc đạn kim NKIA 5908 (MÁY IN REMAK XBD)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD242",
+    "name": "Bạc đạn đũa HK 0812. 2RS / Bạc kim HK 0812 2RS (ALND-01067) NEEDLE SLEEVE HK 0812 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD238",
+    "name": "Bạc đạn kim NKJ 40/30 (Needle Roller Bearing) A00703/Z000809",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD243",
+    "name": "Bạc đạn đũa 5624098",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD237",
+    "name": "Bạc đạn NU 209",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD244",
+    "name": "bạc kim trục Air shaft 8 inch / BEARING F. WINDING SHAFT - D45/75/40 - Z4C-04325",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD236",
+    "name": "Bạc đạn NJ 209",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD245",
+    "name": "Bạc kim trục air shaft 8 INCH / BEARING F. WINDING SHAFT / Z4C-04205B - D50/80/40",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD235",
+    "name": "Bạc đạn CSA 204",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD246",
+    "name": "Bạc đạn Trục kim xăm lỗ D30/D62/18 (GROOVED BALL BEARING) ALRK-01209 (LRK-1209)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD234",
+    "name": "Bạc đạn 1 chiều CSK25-6205 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD247",
+    "name": "Bạc đạn kim HK5528: D55/D63/28 bạc đạn nhỏ của Air shaft tráng X2 (ALND-01035, LND-1035)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD232",
+    "name": "Bạc đạn 1 chiều HF3520",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD248",
+    "name": "Vòng ngoài bạc gối đỡ trục air shaft cụm thâu (Bạc đạn HK5528) - gia công",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
   }
 ]
