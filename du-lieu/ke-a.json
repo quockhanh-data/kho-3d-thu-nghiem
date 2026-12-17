@@ -763,5 +763,221 @@
     "bin": "16",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD199",
+    "name": "Bạc đạn 61905 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD200",
+    "name": "Bạc đạn 61910",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD198",
+    "name": "Bạc đạn 61902-ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD201",
+    "name": "Bạc đạn 62304 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD197",
+    "name": "Bạc đạn 61900-2Z SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD202",
+    "name": "Bạc đạn 62305 (ALRK-01354 - DEEP GROOVE BALL BEARING D25/D62/24)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD196",
+    "name": "Bạc đạn 61900-2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD203",
+    "name": "Bạc đạn 67048/10",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD195",
+    "name": "Bạc đạn 61820zz (6820zz)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD204",
+    "name": "Bạc đạn 67541/40 DIB",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD194",
+    "name": "Bạc đạn 61820",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD193",
+    "name": "Bạc đạn 618/9 (vòng bi)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD205",
+    "name": "Bạc đạn 6824zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD206",
+    "name": "Bạc đạn 696 zz (619/6)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD192",
+    "name": "Bạc đạn 5308(3308)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD207",
+    "name": "Bạc đạn 6900 2Z/C3",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD191",
+    "name": "Bạc đạn 5208 (3208)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD209",
+    "name": "Bạc đạn 6900 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD190",
+    "name": "Bạc đạn 5206Z",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD210",
+    "name": "Bạc đạn 6902",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD189",
+    "name": "Bạc đạn (Vòng bi chà tròn 51206 (30x52x16))",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD211",
+    "name": "Bạc đạn 6903 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD188",
+    "name": "Bạc đạn 51112",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD212",
+    "name": "Bạc đạn 6904 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
   }
 ]
