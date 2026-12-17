@@ -32,11 +32,11 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
     if(style==='doubleBins'){
       const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail);
       if(opts.customAT && (level===1||level===2||level===3)){
-        for(const face of (level===3?[1]:[-1,1]))for(let i=0;i<(level===3?24:16);i++){
+        for(const face of (level===3?[1]:[-1,1]))for(let i=0;i<(level===3?23:16);i++){
           const n=level===3?12:8;
           const start=i<n?-L/2+.15:middleX+bayGap/2;
           const span=i<n?middleX-bayGap/2-start:L/2-.15-start;
-          const pitch=span/n;
+          const pitch=span/(level===3&&i>=n?11:n);
           const bx=start+(i%n+.5)*pitch;
           for(const row of [1,2]){
           const location={level,column:i+1,row,face:face===1?'T':'P'};
