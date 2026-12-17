@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=nt1-clear-correct-24';
+import {themKhayMo} from './ke-hang.js?v=nt1-wall-items-25';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=nt1-032';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=nt1-clear-correct-24';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=nt1-wall-items-25';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=nt1-clear-correct-24';
+import {taoKeHang} from './ke-hang.js?v=nt1-wall-items-25';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -493,6 +493,12 @@ taoHopKeK({THREE,group:rackK,mat,drawerWhite,drawerLabel,binMat});
 taoKhayKeI({THREE,group:rackI,mat});
 taoHopE3({THREE,group:rackE,mat});
 taoHopE4({THREE,group:rackE,mat});
+// NT1: nửa đầu trống; nửa từ giữa đến tường có tám cột, hai hộp mỗi cột.
+const rackN=rackRegistry[15],nt1Start=-8.05/2+.15+12*((8.05-.30-.14)/23)+.14,nt1Pitch=(8.05/2-.15-nt1Start)/8,nt1Body=mat('#315bcb');
+for(let i=0;i<8;i++)for(const row of [1,2]){
+ const location={level:1,column:13+i,row,face:'T'};
+ themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackN.add(part)}, {x:nt1Start+(i+.5)*nt1Pitch,base:.28+.57+.10+(2-row)*.225,width:nt1Pitch-.025,front:-.667,back:-.10,body:nt1Body,label:null});
+}
 // Raise walls, A01, KỆ Đ, KỆ V, M, L, K, E, I and all doubleBins racks (matching KỆ E height).
 // Thùng trang trí ở các tầng E0–E2; chưa gán vật tư.
 for(const [x,level,w,h,d] of [[-2.9,0,.70,.34,.62],[.2,1,.82,.38,.68],[2.8,2,.72,.35,.60]]){const carton=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),boxMat);carton.position.set(x,.28+level*.57+.05+h/2,0);carton.castShadow=true;carton.receiveShadow=true;rackE.add(carton)}
@@ -1181,7 +1187,7 @@ function updateBinCodeMarkers(){
       if(!pos||oldLabel||!width||!depth)continue;
       const key=binLocationKey(pos.level,pos.column,pos.row,pos.face);
       if(markers.has(key))continue;
-      const direction=pos.face? (pos.face==='P'?-1:1) : negativeFront?-1:1;
+      const direction=pos.face? (rack.id==='N01'?(pos.face==='T'?-1:1):(pos.face==='P'?-1:1)) : negativeFront?-1:1;
       const marker=new THREE.Mesh(codeMarkerGeometry,codeMarkerMaterial);
       const y=height<=.04?part.position.y+.05:part.position.y-height/2+.06;
       marker.position.set(part.position.x,y,part.position.z+direction*(depth/2+.04));
@@ -1203,7 +1209,7 @@ function updateBinCodeMarkers(){
       if(!loc.bin||!loc.binRow||loc.level==null||loc.level==='')continue;
       const row=(id==='A01'||id==='X02')?5-Number(loc.binRow):
         id==='C04'&&level===4?loc.binRow:Number(loc.binRow);
-      const face=['B03','C02','C03','KD1','KC1','KB1'].includes(id)?String(loc.face||'P').toUpperCase():'';
+      const face=['B03','C02','C03','KD1','KC1','KB1','N01'].includes(id)?String(loc.face||'P').toUpperCase():'';
       const marker=codeMarkersByRack.get(id)?.get(binLocationKey(level,Number(loc.bin),row,face));
       if(marker)marker.visible=true;
     }
@@ -1218,7 +1224,7 @@ function findPickBox(r,item){
   const col=Number(item.bin),level=levelNumber(item.level),row=level===4&&r.id==='C04'?item.binRow:Number(item.binRow);
   if(!col||!row||!Number.isFinite(level))return null;
   const modelRow=(r.id==='A01'||r.id==='X02')?5-row:row;
-  return r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===modelRow&&(!['B03','C02','C03','KD1','KC1','KB1'].includes(r.id)||o.userData.location?.face===String(item.face||'P').toUpperCase()))||null;
+  return r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===modelRow&&(!['B03','C02','C03','KD1','KC1','KB1','N01'].includes(r.id)||o.userData.location?.face===String(item.face||'P').toUpperCase()))||null;
 }
 function addNumberedStop(n,point,color='#176b94',y=1.25,size=0.34){
   const c=document.createElement('canvas');c.width=128;c.height=128;const ctx=c.getContext('2d');
@@ -1734,7 +1740,7 @@ $('resetLocalData').onclick=()=>{
   toast('Đã khôi phục dữ liệu kho mặc định.');
 };
 
-khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,rackA:rackRegistry[3],smallRack,rackK,rackE,rackI,rackX,rackV,rackL,rackM,rackDD,rackD,rackC,rackB,rackG,rackF,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
+khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,rackA:rackRegistry[3],smallRack,rackK,rackE,rackI,rackX,rackV,rackL,rackM,rackDD,rackD,rackC,rackB,rackG,rackF,rackN,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
 function animate(){
   requestAnimationFrame(animate);
