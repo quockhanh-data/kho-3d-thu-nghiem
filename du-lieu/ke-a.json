@@ -2455,5 +2455,221 @@
     "bin": "11",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BD312",
+    "name": "Bạc đạn CF 16JNS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD335",
+    "name": "Bạc đạn R151231013 (FEM-E-S 32*5R*3,5- 4)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD313",
+    "name": "Bạc đạn CF16",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD334",
+    "name": "Bạc đạn (Vòng Bi Trượt LM10UU )",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD314",
+    "name": "Bạc đạn CKS 30T",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD333",
+    "name": "Bạc đạn LM30UU",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD315",
+    "name": "Bạc đạn chà ba mảnh 60*85",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD332",
+    "name": "Bạc đạn trượt LM25UU (d:25, D:40, L:59)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD316",
+    "name": "Bạc đạn H313",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD331",
+    "name": "Thanh trượt bạc đạn SBR-20 (thanh 3m)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD317",
+    "name": "Bạc đạn 1305/9 (đọc tạm từ nhãn)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD330",
+    "name": "Bạc đạn trượt SBR-20UU",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD318",
+    "name": "Bạc đạn KOY 16004",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD329",
+    "name": "Vòng bi bạc đạn LMK 20LUU",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD319",
+    "name": "Bạc đạn KR35-PP",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD328",
+    "name": "Bạc đạn LM20UU",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD320",
+    "name": "Bạc đạn HP 30*55*10",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD327",
+    "name": "Bạc đạn CF20-1BUUR (Cụm xả máy in TW xbd) Sợi 4.00",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD321",
+    "name": "Bạc đạn HK172322",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD326",
+    "name": "Bạc đạn TAFI - 506825 - IKO",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD322",
+    "name": "Bạc đạn HK 17/22",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD325",
+    "name": "Bạc đạn FLCTE 35",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD323",
+    "name": "Bạc đạn (tên trên nhãn bị mờ)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD324",
+    "name": "Bạc đạn RCJT Z35-XL",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
   }
 ]
