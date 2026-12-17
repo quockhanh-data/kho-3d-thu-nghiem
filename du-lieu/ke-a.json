@@ -2284,5 +2284,176 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BD301",
+    "name": "Bạc đạn NUP 211",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD346",
+    "name": "Bạc đạn 3GKN (bạc đạn cardan CH 1100 KOYOLB U J)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "1",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD302",
+    "name": "Bạc đạn NART35 VR",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "2",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD303",
+    "name": "Bạc đạn N 210",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD344",
+    "name": "Bạc đạn  ALFL-01087 (LFL-1087) FLANGE BEARING D30",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "3",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD304",
+    "name": "Bạc đạn NK 12/16",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD343",
+    "name": "Bạc đạn (ANGULAR BALL BEARING D30/D62/23,8 ALSK-01004)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "4",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD305",
+    "name": "Bạc đạn NU207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD342",
+    "name": "Bạc đạn GE35-XL-KRR-B",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD306",
+    "name": "Bạc đạn NF 208",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD341",
+    "name": "Bạc đạn NUTR15-X-A",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD307",
+    "name": "Bạc đạn NU 208",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD340",
+    "name": "Bạc đạn NATV15 (ALND-01048) SUPPORT ROLL NATV 15",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD308",
+    "name": "Bạc đạn NF 2205",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD339",
+    "name": "Bạc đạn (vòng bi) NK 55/25 ALND-01015 NEEDLE BEARING NK 55/25",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD309",
+    "name": "Bạc đạn NF 2205M",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD310",
+    "name": "Bạc đạn NJ 306",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD338",
+    "name": "Vòng trong bạc đạn NK 55/25 đầu dao cắt (INTERNAL RING) Z4R-10332",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BD311",
+    "name": "Bạc Đạn N 214",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
   }
 ]

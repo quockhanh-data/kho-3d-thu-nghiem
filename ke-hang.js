@@ -32,14 +32,14 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
     if(style==='doubleBins'){
       const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail);
       if(opts.customAT && (level===0||level===1||level===2||level===3)){
-        for(const face of ((level===0||level===3)?[1]:[-1,1]))for(let i=0;i<(level===0?12:level===3?23:16);i++){
-          const n=level===0?6:level===3?12:8;
+        for(const face of (level===0?[1]:[-1,1]))for(let i=0;i<(level===0?12:level===3?(face===-1?22:23):16);i++){
+          const n=level===0?6:level===3?(face===-1?11:12):8;
           const start=i<n?-L/2+.15:middleX+bayGap/2;
           const span=i<n?middleX-bayGap/2-start:L/2-.15-start;
           const pitch=span/(level===3&&i>=n?11:n);
           const bx=start+(i%n+.5)*pitch;
           for(const row of [1,2]){
-          const location={level,column:(level===1||level===2)&&face===-1?16-i:i+1,row,face:face===1?'T':'P'};
+          const location={level,column:level===3&&face===-1?22-i:(level===1||level===2)&&face===-1?16-i:i+1,row,face:face===1?'T':'P'};
           themKhayMo((material,w,h,d,px,py,pz)=>{
             const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
             part.position.set(px,py,pz);part.userData.location=location;g.add(part);
