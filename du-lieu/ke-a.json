@@ -601,5 +601,167 @@
     "bin": "8",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD231",
+    "name": "Bạc đạn 1 chiều (vòng bi) BW-13167  -  DC 5476 A(4C)-N   SINGLE WAY BEARING máy in FOR DAH",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD249",
+    "name": "Vòng trong của bạc đạn kim HK5528: IR IND45xD55xL22 (Air shaft máy tráng )",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD230",
+    "name": "Bạc đạn 1 chiều CSK 40-P-C5 (máy In remak)- có then A00669/Z000750",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD250",
+    "name": "Vòng trong của bạc đạn kim HK6032: IR 50x60x25 (Air shaft)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD251",
+    "name": "Vòng ngoài bạc đạn HK6032 bạc gối đở trục air shaft cụm thâu - gia công",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD229",
+    "name": "Bạc đạn 1 chiều CSK 35-P-C5 (máy In REMAK)-vòng bi một chiều có then A00667/Z000745",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD252",
+    "name": "Bạc Kim HK 3516 (máy in TW)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD253",
+    "name": "Bạc đạn RNA 6909-máy In REMAK",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD228",
+    "name": "Bạc đạn 1 chiều UKC 35 ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD080",
+    "name": "Bạc đạn INA RAE30-XL-NPP-FA106 (Kích thước = Bạc đạn 6206)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD227",
+    "name": "Bạc đạn 1 chiều (BB-30-K),(BB-30-2K)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD063",
+    "name": "Bạc đạn 6032 ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD226",
+    "name": "Bạc đạn 1 chiều CSK 30",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD058",
+    "name": "Bạc đạn 6020 - 2RS-SKF",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD225",
+    "name": "Bạc đạn 29420",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD062",
+    "name": "Bạc đạn 6017zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD224",
+    "name": "Bạc đạn 23120 CC/C3W33-SKF (BALL JOINT BEARING D100/D165/52) ALPR-01072 tạo sợi bao dán",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD061",
+    "name": "Bạc đạn 6015 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
   }
 ]
