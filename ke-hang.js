@@ -31,9 +31,9 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
     const rail=new THREE.Mesh(new THREE.BoxGeometry(L,.09,.08),beam);rail.position.set(0,y+.07,D/2);if(rackRegistry.length!==0&&opts.rail!==false)g.add(rail);
     if(style==='doubleBins'){
       const backRail=rail.clone();backRail.position.z=-D/2;g.add(backRail);
-      if(opts.customAT && (level===1||level===2||level===3)){
-        for(const face of (level===3?[1]:[-1,1]))for(let i=0;i<(level===3?23:16);i++){
-          const n=level===3?12:8;
+      if(opts.customAT && (level===0||level===1||level===2||level===3)){
+        for(const face of ((level===0||level===3)?[1]:[-1,1]))for(let i=0;i<(level===0?12:level===3?23:16);i++){
+          const n=level===0?6:level===3?12:8;
           const start=i<n?-L/2+.15:middleX+bayGap/2;
           const span=i<n?middleX-bayGap/2-start:L/2-.15-start;
           const pitch=span/(level===3&&i>=n?11:n);
@@ -50,7 +50,7 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
       if(!opts.singleRow && !opts.empty && !(opts.emptyGround && level===0)){
       const divider=new THREE.Mesh(new THREE.BoxGeometry(L-.18,.47,.09),dark);divider.position.set(0,y+.29,0);g.add(divider);
       const bw=colPitch-.035;
-      for(const face of [-1,1])for(let row=0;row<2;row++){const base=y+.10+row*.225;for(let i=0;i<totalCols;i++){if((opts.customAT && (level===1||level===2||(level===3&&face===1))) || (opts.customBP1 && (level===4 || (face===-1 && (level===1 || level===2 || level===3)) || (face===1 && (level===1 || level===2 || level===3)))) || (opts.customCT3 && (level===4 || level===3 || (level===2) || (level===1 && (face===-1 || face===1)))) || (opts.customDP1 && ((face===-1 && (level===1 || level===2 || level===3 || level===4)) || (face===1 && (level===1 || level===2 || level===3 || level===4)))) || (opts.emptyFP1 && ((face===1 && (level===1 || level===2 || level===3)) || (face===-1 && (level===2 || level===3)) || level===4)) || (opts.customGP1 && ((face===-1 && (level===1||level===2||level===3)) || (face===1 && (level===1||level===2||level===3)) || level===4)))continue;const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);themKhayMo(addBatch,{x:bx,base,width:bw,front:face*(D*.46),back:face*.10,body:binMat,label:i%2?labelYellow:labelPink})}}
+      for(const face of [-1,1])for(let row=0;row<2;row++){const base=y+.10+row*.225;for(let i=0;i<totalCols;i++){if((opts.customAT && (level===1||level===2||((level===3||level===0)&&face===1))) || (opts.customBP1 && (level===4 || (face===-1 && (level===1 || level===2 || level===3)) || (face===1 && (level===1 || level===2 || level===3)))) || (opts.customCT3 && (level===4 || level===3 || (level===2) || (level===1 && (face===-1 || face===1)))) || (opts.customDP1 && ((face===-1 && (level===1 || level===2 || level===3 || level===4)) || (face===1 && (level===1 || level===2 || level===3 || level===4)))) || (opts.emptyFP1 && ((face===1 && (level===1 || level===2 || level===3)) || (face===-1 && (level===2 || level===3)) || level===4)) || (opts.customGP1 && ((face===-1 && (level===1||level===2||level===3)) || (face===1 && (level===1||level===2||level===3)) || level===4)))continue;const bx=hasCustomSplit?(i<leftCols?-L/2+.15+(i+.5)*colPitch:middleX+bayGap/2+(i-leftCols+.5)*colPitch):(-L/2+.15+(i+.5)*colPitch);themKhayMo(addBatch,{x:bx,base,width:bw,front:face*(D*.46),back:face*.10,body:binMat,label:i%2?labelYellow:labelPink})}}
       }
     }else if(style==='simpleBins'){
       for(const row of [-1,1]){const n=Math.max(3,Math.round(bins/2));for(let i=0;i<n;i++){const bw=(L-.24)/n-.045;const bx=-L/2+.12+(i+.5)*(L-.24)/n;addBatch(binMat,bw,.34,D*.43,bx,y+.27,row*D*.245);addBatch(i%3===0?simpleYellow:simpleOrange,bw*.88,.035,.035,bx,y+.22,row*D*.46);addBatch(dark,bw*.78,.08,D*.30,bx,y+.37,row*D*.245)}}

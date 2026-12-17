@@ -1177,5 +1177,311 @@
     "bin": "23",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD291",
+    "name": "Bạc đạn UCFL 208",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD290",
+    "name": "Bạc đạn  UCF 206 (FYTB 30TF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "1",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD292",
+    "name": "Bạc đạn UCF 208",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD293",
+    "name": "Bạc đạn TU 507",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "1",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD289",
+    "name": "Bạc đạn gối đỡ UCFL 205",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD288",
+    "name": "Gối đỡ UCF 205",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "2",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD294",
+    "name": "Bạc đạn UCF 212 (FYJ 60 TF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD295",
+    "name": "Bạc đạn UCFC 208",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "2",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD287",
+    "name": "Bạc đạn gối đỡ UCFL 204",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD286",
+    "name": "Bạc đạn UCFL 203",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "3",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD296",
+    "name": "Bạc đạn UCFC 210 (FYC 50 TF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD297",
+    "name": "Bạc đạn UCFC 211",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "3",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD285",
+    "name": "Vòng bi bạc đạn gối đỡ UCP 505",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD284",
+    "name": "Bạc đạn UCT 208 (TU 40TF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "4",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD298",
+    "name": "Bạc đạn UCFC 212",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "4",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD283",
+    "name": "Bạc đạn gối đỡ UCT 207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD282",
+    "name": "Bạc đạn UCP SKF SYS507M (PILLOW BLOCK UNIT SY 35 FM) ALST-01051",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD300",
+    "name": "Bạc đạn UCFL 206",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD281",
+    "name": "Bạc đạn UCP 215",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD280",
+    "name": "Bạc đạn UCP 211",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD345",
+    "name": "Bạc đạn trục kim xăm (FLANGE  BEARING D35) RCJTZ35-XL",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD279",
+    "name": "Bạc đạn UCP 210",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD278",
+    "name": "Bạc đạn UCP 307",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD276",
+    "name": "Bạc đạn gối đỡ UCP 207",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD277",
+    "name": "Bạc đạn UCP 208",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD163",
+    "name": "Bạc đạn 30219 J",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD275",
+    "name": "Bạc đạn UCP 206 (SYJ 30 TF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD274",
+    "name": "Bạc đạn  UCP 205 (SYJ 25TF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD299",
+    "name": "Bạc đạn SYJ 35 TF (Bạc đạn YAR 207-2F + Gối đỡ SY 507 M)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD273",
+    "name": "Bạc đạn UCP 204",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD272",
+    "name": "Bạc đạn gối đỡ UCP203",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD336",
+    "name": "Bạc đạn trượt R162341420 (bộ đổi cuộn mành) ALLS-01077 GUIDING WAGON SLS SIZE 45",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD269",
+    "name": "Bạc đạn UC 507",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD337",
+    "name": "Bạc đạn bi tượt cụm giác hút ALLS-01209 fuehrungswagen GROESSE 25",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
   }
 ]
