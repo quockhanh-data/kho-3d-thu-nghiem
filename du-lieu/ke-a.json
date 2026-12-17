@@ -2842,5 +2842,113 @@
     "bin": "11",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD012",
+    "name": "Bạc đạn 6804 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD011",
+    "name": "Bạc đạn 6800 ZZ",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD010",
+    "name": "Bạc đạn 6802 RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD009",
+    "name": "Bạc đạn 689zz  (628/9SKF)",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD008",
+    "name": "Bạc đạn 688-2RS (vòng bi 688-2RS) - 8*16*5",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD007",
+    "name": "Bạc đạn 63800",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD006",
+    "name": "Bạc đạn 637 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD005",
+    "name": "Bạc đạn 628 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD004",
+    "name": "Bạc đạn 627 2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD003",
+    "name": "Bạc đạn 626 2Z",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD002",
+    "name": "Bạc đạn 625 zz",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-BD001",
+    "name": "Bạc đạn 624/2RS",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "4",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
   }
 ]
