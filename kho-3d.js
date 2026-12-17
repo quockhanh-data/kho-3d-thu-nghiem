@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=np1-wall-items-31';
+import {themKhayMo} from './ke-hang.js?v=o-ground-clear-32';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=np1-037';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=np1-wall-items-31';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=o-ground-clear-32';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=np1-wall-items-31';
+import {taoKeHang} from './ke-hang.js?v=o-ground-clear-32';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -468,7 +468,7 @@ rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
 doubleBinsRacks.push(
   rack(3.675,1.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
   rack(3.675,-2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
-  rack(3.675,-5.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
+  rack(3.675,-5.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true}),
   rack(3.675,-8.95,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customNT1Right:true,emptyNP1Front:true,customNT2Wall:true,customNP2Front:true})
 );
 // Kệ M DỆT và KỆ L DỆT sát tường phải, dùng khung kệ 5 tầng giống KỆ V.
