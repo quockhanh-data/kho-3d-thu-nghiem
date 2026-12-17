@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Tra cứu kho hàng 3D</title>
-  <link rel="stylesheet" href="./giao-dien.css?v=nut-mat-cua-1">
+  <link rel="stylesheet" href="./giao-dien.css?v=controls-2">
   <script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.165.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.165.0/examples/jsm/"}}</script>
 </head>
 <body>
@@ -168,16 +168,16 @@
         </div>
       </section>
 
-      <div class="touch-tools">
-        <button id="touchMove" type="button">✋ Di chuyển</button>
-        <button id="touchRotate" class="on" type="button">↻ Xoay</button>
+      <div class="touch-tools" aria-label="Điều khiển góc nhìn">
+        <button id="touchMove" class="on" type="button">✋ Di chuyển</button>
+        <button id="touchRotate" type="button">↻ Xoay</button>
         <button id="touchPlus" type="button" aria-label="Phóng to">＋</button>
-        <button id="touchMinus" type="button" aria-label="Thu nhỏ">－</button>
+        <button id="touchMinus" type="button" aria-label="Thu nhỏ">－</button><span class="control-hint">Kéo để di chuyển · Lăn để thu phóng · Nhấp hộp để xem</span>
       </div>
 
       <div class="toast" id="toast"></div>
     </main>
   </div>
-  <script type="module" src="./kho-3d.js?v=a-bac-dan-021"></script>
+  <script type="module" src="./kho-3d.js?v=controls-2"></script>
 </body>
 </html>

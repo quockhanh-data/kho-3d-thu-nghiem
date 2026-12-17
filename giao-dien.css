@@ -184,7 +184,9 @@ aside[hidden],.box-details[hidden],.results[hidden],.statline[hidden],#tabSearch
 .toast.show{display:block}
 .racktag{font-weight:700}
 
-.touch-tools{display:none}
+.touch-tools{display:flex;position:absolute;bottom:14px;left:14px;gap:6px;z-index:4;max-width:calc(100% - 28px)}
+.touch-tools button{background:rgba(255,255,255,.94);border-color:#cbdce8;box-shadow:0 2px 8px #17344b22}
+.touch-tools button.on{background:#0f6b94;color:white;border-color:#0f6b94}
 @media(pointer:coarse){
   .touch-tools{display:flex;position:absolute;top:12px;left:12px;gap:6px;z-index:4;max-width:calc(100% - 24px);overflow-x:auto}
   .touch-tools button{min-height:40px;background:rgba(255,255,255,0.92);backdrop-filter:blur(8px);padding:7px 11px;box-shadow:0 4px 12px rgba(15,36,55,0.12)}
@@ -241,3 +243,6 @@ aside[hidden],.box-details[hidden],.results[hidden],.statline[hidden],#tabSearch
 #tripFilter svg{grid-area:1/1}
 #tripFilter{position:relative}
 #tripFilter svg.eye-closed{position:absolute;left:10px}
+
+.control-hint{align-self:center;background:#ffffffed;border-radius:7px;padding:6px 9px;color:#334155;font-size:12px;pointer-events:none}
+@media(max-width:760px){.control-hint{display:none}}

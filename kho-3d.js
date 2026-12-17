@@ -12,16 +12,16 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=a-bac-dan-021';
-import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=controls-2';
+import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=controls-2';
 import {taoKeHang} from './ke-hang.js?v=a-bac-dan-021';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color('#eef2f5');scene.fog=new THREE.Fog('#eef2f5',45,95);
 const camera=new THREE.PerspectiveCamera(42,innerWidth/Math.max(1,innerHeight-54),.1,150);camera.position.set(20,24,28);
-const mobileGraphics=matchMedia('(pointer: coarse)').matches;const renderer=new THREE.WebGLRenderer({canvas,antialias:!mobileGraphics});renderer.setPixelRatio(Math.min(devicePixelRatio,mobileGraphics?1.25:2));renderer.shadowMap.enabled=!mobileGraphics;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
-const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,0,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.49;controls.enablePan=true;controls.screenSpacePanning=true;controls.minDistance=1.5;controls.maxDistance=85;controls.zoomToCursor=true;controls.mouseButtons.LEFT=THREE.MOUSE.ROTATE;controls.mouseButtons.RIGHT=THREE.MOUSE.PAN;controls.rotateSpeed=1.2;controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
+const mobileGraphics=matchMedia('(pointer: coarse)').matches;const renderer=new THREE.WebGLRenderer({canvas,antialias:!mobileGraphics});renderer.setPixelRatio(Math.min(devicePixelRatio,mobileGraphics?1:1.25));renderer.shadowMap.enabled=!mobileGraphics;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.shadowMap.autoUpdate=false;renderer.shadowMap.needsUpdate=true;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
+const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,0,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.49;controls.enablePan=true;controls.screenSpacePanning=true;controls.minDistance=1.5;controls.maxDistance=85;controls.zoomToCursor=true;controls.mouseButtons.LEFT=THREE.MOUSE.PAN;controls.mouseButtons.RIGHT=THREE.MOUSE.ROTATE;controls.rotateSpeed=1.2;controls.touches.ONE=THREE.TOUCH.PAN;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
 scene.add(new THREE.HemisphereLight(0xffffff,0x87937f,2));const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(-10,22,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);scene.add(sun);
 function createFloorPixelTexture(){
   const c=document.createElement('canvas');
@@ -1734,7 +1734,7 @@ $('resetLocalData').onclick=()=>{
   toast('Đã khôi phục dữ liệu kho mặc định.');
 };
 
-khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,smallRack,rackK,rackE,rackI,rackX,rackV,rackL,rackM,rackDD,rackD,rackC,rackB,rackG,rackF,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
+khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,rackA:rackRegistry[3],smallRack,rackK,rackE,rackI,rackX,rackV,rackL,rackM,rackDD,rackD,rackC,rackB,rackG,rackF,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
 function animate(){
   requestAnimationFrame(animate);
