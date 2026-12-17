@@ -1483,5 +1483,14 @@
     "bin": "12",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-BD271",
+    "name": "Bạc đạn UC 213",
+    "rack": "KỆ A BẠC ĐẠN",
+    "level": "0",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
   }
 ]
