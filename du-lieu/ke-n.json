@@ -511,5 +511,149 @@
     "bin": "12",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09XL024",
+    "name": "Xi lanh 40x100 thân vuông (pít tông)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL009",
+    "name": "Pít tông (xylanh) SC 125x400",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL023",
+    "name": "Xi lanh 32x25 thân tròn (pít tông)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL010",
+    "name": "Pít tông (xylanh) SDA 50x10",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL022",
+    "name": "Pít tông (xy lanh SC40*75)",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL011",
+    "name": "Pít tông (xylanh) SDA 50x10-B",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL021",
+    "name": "Pít tông (xylanh) AIRTAC SC63x50 12-K-Y",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL012",
+    "name": "Pít tông (xylanh) MA32x30-S-CA 0.7MPa",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL020",
+    "name": "Pít tông (xylanh) MA32x200-S-CA",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL013",
+    "name": "Pít tông (xylanh) TCM 16-70-S 0.7MPa",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL019",
+    "name": "Pít tông (xylanh) AIRTAC SC50x75 SCS 24-I- Y",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL014",
+    "name": "Pít tông (xylanh) CRB2BW30-180S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL018",
+    "name": "Pít tông (xylanh) MA 20x100-S-CA",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL015",
+    "name": "Pít tông (xylanh) TCL 25-50-S 0.7MPa",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09XL017",
+    "name": "Pít tông (xylanh) TCM 16-50-S",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09XL016",
+    "name": "Pít tông (xylanh) PB-16-40",
+    "rack": "KỆ N XY LANH",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
   }
 ]
