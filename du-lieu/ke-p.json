@@ -889,5 +889,149 @@
     "bin": "6",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-IN04.101",
+    "name": "Bánh răng nghiêng Z50 cụm lô in",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0088",
+    "name": "Bơm mực máy in XBD (bơm màng khí nén) Yamada DP-10BAT 1/2C - A01086/Z000860",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.102",
+    "name": "Cốt bánh răng nghiêng Z44 lô gốm",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0087",
+    "name": "Nhựa Plastic chắn mực (Ragle Sealed Fiber Plastic), của dao gạt mực máy in XBD-A00688/Z000786",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.103",
+    "name": "Motor chỉnh biên trước in (Web guiding system ASP-02 Motor)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0086",
+    "name": "Xốp chắn mực (Sponge Ragle Sealed), của dao gạt mực máy in XBD-Z400785/Z000786",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.105",
+    "name": "Cốt roto Motor bơm thủy lực 3 pha 5HP-3.7KW-220/380V-1420rpm",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0085",
+    "name": "Màn hình cụm thâu máy in ReMak: Monitor EL105C-3251-11 Embedded line HMI",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.109",
+    "name": "Bộ điều khiển tốc độ Liming Motor SCU-SB90W AC 220V 50HZ",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0083",
+    "name": "Màn hình chính máy in ReMak - P30GAP40300F3G0XXX-02S3C314000 (Embedded line HMI)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.110",
+    "name": "Bơm cơ thủy lực nâng cuộn mành JA- [phần nhãn bị che]",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0079",
+    "name": "Ruột cao su Air shaft 8 inch phi 140 x phi 155 x 850L - độ cứng 70",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.112",
+    "name": "Trục, lô kéo mành cụm in phi 160 x 1000 (mạ crom)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0072",
+    "name": "Dây đai 2mm (45*890)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.113",
+    "name": "Bộ vòi phun 14 - Delivery no... [phần nhãn bị che]",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0071",
+    "name": "Dây đai 2mm (45*2450)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
   }
 ]
