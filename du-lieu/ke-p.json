@@ -493,5 +493,131 @@
     "bin": "13",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR0218",
+    "name": "Thắng khí cụm xả (phanh đĩa khí nén) PNEUMATIC DISK BRAKE D250MM = BRAKE WASHER DIAMETER AABL-01055",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0219",
+    "name": "Chốt định vị (thắng khí) AABL-01019 (ABL-1019) FIXED ADAPTER F.AABL-01018 D35MM = BORE DIAMETER",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN1.001",
+    "name": "Bánh răng Z48, M4 (thắng từ)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0220",
+    "name": "Má thắng khí AABL-01066 BRAKE DISC RE.CX.250.03.35.0",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0222",
+    "name": "Dây tín hiệu sensor M8 x 3pole (AENZ-01018 COUPLING SOCKET STRAIGHT M8 x 1 l=5,0m 3-pole)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0235",
+    "name": "Cốt chính hộp giảm tốc (lô tráng)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0224",
+    "name": "Cốt chính hộp GT (lô tráng)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0234",
+    "name": "Giảm chấn GR38 khớp nối trục AAKW-01135 ROTEX COUPLING COMPACT D6,35/D6,35",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0226",
+    "name": "Bánh răng nghiêng Z18 (đầu cốt trục roto motor HGT lô lạnh)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0233",
+    "name": "Trục cuộn mành cụm thâu máy tráng xưởng 3 - (3 inch + 4 inch)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0227",
+    "name": "Bánh răng nghiêng Z82 G18 KH (HGT lô tráng)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0232",
+    "name": "Bánh răng nghiêng Z44 H19 (HGT lô tráng)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0228",
+    "name": "Bạc đỡ dao cắt biên tráng X1",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0231",
+    "name": "Lô tráng nhám 200 MESHES (CODE 732690)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
   }
 ]
