@@ -1,0 +1,281 @@
+[
+  {
+    "code": "09TBP-IN0055",
+    "name": "Đĩa xích 55RS x 12T",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0053",
+    "name": "Trục khí 8 inch cụm thâu - Air shaft 8\" in remak",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0056",
+    "name": "Trục in ống đồng 77*590mm",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0051",
+    "name": "Bánh răng Z40, m=4 (lô cham máy in 1.1)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0057",
+    "name": "Dao gạt mực  10*0.15*100 (máy in REMAK) - Dr Blade",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0050",
+    "name": "Bánh răng trụ răng thẳng M4-Z47",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0058",
+    "name": "Ống (vỏ silicon ) corona phi 140*146*1020 A01059/A00777 SiliconTube (in remak)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0049",
+    "name": "Nam Châm vĩnh cửu máy in",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0059",
+    "name": "Nhông hộp số dao cắt máy in M5, Z=38",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0048",
+    "name": "Trục bắt đĩa xích",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0060",
+    "name": "Điện trở nhiệt  270V - 800V chữ U",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0047",
+    "name": "Đĩa xích 50 -1R ,Z=18",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0061",
+    "name": "Motor 25HP máy in",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0046",
+    "name": "Đĩa xích 50 -1R ,Z=36",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0062",
+    "name": "Tấm Gia nhiệt máy in (Đũa nhiệt U 800 w)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0028",
+    "name": "Đĩa xích B50  Z= 34",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0045",
+    "name": "Băng tải 650x2330x2mm",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0029",
+    "name": "Bánh răng Z50 in",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0043",
+    "name": "Bánh răng phân luồng M4*225",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0030",
+    "name": "Bánh răng lô in M4*Z120",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0042",
+    "name": "Bánh răng thắng từ 1,2,3",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0031",
+    "name": "Tấm chặn dao máy in",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0040",
+    "name": "Bi cao su bơm màng  phi 19 (vanbiN01-1080 -51)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0032",
+    "name": "Cụm dao cắt máy in đế sắt (TH)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0039",
+    "name": "Máy đo độ đồng màu LS171 D/8 phi 8mm",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0033",
+    "name": "Cao su giảm chắn phi 35*100",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0038",
+    "name": "Dao cắt góc 65",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0034",
+    "name": "Motor máy in 1/10 (Thủ Công)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0037",
+    "name": "Cốt bánh răng hộp số dao cắt máy in phi 103*77",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0035",
+    "name": "Máng mực máy in",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0036",
+    "name": "Sin bơm màng mực",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  }
+]

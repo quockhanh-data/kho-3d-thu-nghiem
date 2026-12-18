@@ -21,6 +21,7 @@ export function khoiTaoTuongTacHop({
   rackF,
   rackN,
   rackO,
+  rackP,
   getItems,
   rackId,
   levelNumber,
@@ -115,6 +116,7 @@ export function khoiTaoTuongTacHop({
       ...rackF.children,
       ...rackN.children,
       ...rackO.children,
+      ...rackP.children,
     ].filter(o => o.userData.location);
 
     const hit = ray.intersectObjects(boxes, false)[0];
@@ -136,20 +138,21 @@ export function khoiTaoTuongTacHop({
     const isF = hit.object.parent === rackF;
     const isN = hit.object.parent === rackN;
     const isO = hit.object.parent === rackO;
+    const isP = hit.object.parent === rackP;
     const isG = hit.object.parent === rackG;
     const isSmall = hit.object.parent === smallRack;
-    const row = (isA || isK || isE || isI || isX || isV || isL || isM || isDD || isD || isC || isB || isG || isF || isN || isO) ? pos.row : 5 - pos.row;
-    const targetRack = isO ? 'O01' : isN ? 'N01' : isE ? 'E01' : isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isM ? 'M01' : isDD ? 'KDD' : isD ? 'KD1' : isC ? 'KC1' : isB ? 'KB1' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : isA ? 'B03' : 'A01';
+    const row = (isA || isK || isE || isI || isX || isV || isL || isM || isDD || isD || isC || isB || isG || isF || isN || isO || isP) ? pos.row : 5 - pos.row;
+    const targetRack = isP ? 'P01' : isO ? 'O01' : isN ? 'N01' : isE ? 'E01' : isK ? 'C04' : isI ? 'I01' : isX ? 'X01' : isV ? 'B07' : isL ? 'L01' : isM ? 'M01' : isDD ? 'KDD' : isD ? 'KD1' : isC ? 'KC1' : isB ? 'KB1' : isG ? 'C02' : isF ? 'C03' : isSmall ? 'X02' : isA ? 'B03' : 'A01';
 
     const matches = getItems().filter(i => (
       (rackId(i.rack) === targetRack
-        && (!(isA || isG || isF || isD || isC || isB || isN || isO) || !pos.face || String(i.face || "P").toUpperCase() === pos.face)
+        && (!(isA || isG || isF || isD || isC || isB || isN || isO || isP) || !pos.face || String(i.face || "P").toUpperCase() === pos.face)
         && levelNumber(i.level) === pos.level
         && Number(i.bin) === pos.column
         && (isK && pos.level === 4 ? i.binRow === row : Number(i.binRow) === row))
       || (!isSmall && Array.isArray(i.extraLocations) && i.extraLocations.some(l => (
         rackId(l.rack) === targetRack
-        && (!(isA || isG || isF || isD || isC || isB || isN || isO) || !pos.face || String(l.face || "P").toUpperCase() === pos.face)
+        && (!(isA || isG || isF || isD || isC || isB || isN || isO || isP) || !pos.face || String(l.face || "P").toUpperCase() === pos.face)
         && levelNumber(l.level) === pos.level
         && Number(l.bin) === pos.column
         && Number(l.binRow) === row
