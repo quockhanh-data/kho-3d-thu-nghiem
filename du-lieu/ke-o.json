@@ -1,0 +1,65 @@
+[
+  {
+    "code": "09TBP-TR4.1.070",
+    "name": "Trục air shaft 4icnh AB850. D98 Z2T-03320 PNEUM WINDING SHAFT (Cụm thâu mành)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.071",
+    "name": "Đầu ngàm trục air shaft 4icnh AB850. D98 Z2T-03320 PNEUM WINDING SHAFT (Cụm thâu mành)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.072",
+    "name": "Đai ốc M10 (tán M10) -  Hexagon Nut M10 ANUK-04002 (NUK-4002)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.075",
+    "name": "Vòng đệm chống xì nhựa Z4A-05499 SQUEEZE PACKING",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.076",
+    "name": "Ngàm gối xả cuộn mành",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.078",
+    "name": "Màn hình máy tráng lamiTEC MX (VYC- 01440B) PANEL PC + DISPLAY",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.079",
+    "name": "Gối giữ cuộn mành (bên encorder)ALKL- 01053 SLIDING-RING-BEARING 36 MM",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  }
+]
