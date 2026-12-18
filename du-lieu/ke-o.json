@@ -889,5 +889,131 @@
     "bin": "20",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-TR0070",
+    "name": "Vít M24*330 (Z4R - 09908A) ty ren giữ cụm lưới lọc",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0122",
+    "name": "Bộ cảo vít tráng màng",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0072",
+    "name": "Vít kéo dài M16 x 120 (Z4T-00997A)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0121",
+    "name": "Đầu kẹp chỉnh miệng khuôn tráng (XBD) - tấm kẹp",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0073",
+    "name": "Vít kéo dài M16 x 170 (Z4T-02584, 4TA- 2584)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0120",
+    "name": "Bánh răng nghiêng liền trục Z11 (cầu trục máy tráng XBD)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0074",
+    "name": "Motor hộp giảm tốc 3pha 380V/5.4kw,87Hz (ARDS-01907)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0119",
+    "name": "Bánh răng nghiêng M1-Z50 (cầu trục máy tráng XBD)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0075",
+    "name": "Đầu lắp cảm biến 1 (Z4V - 06372C)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0118",
+    "name": "Bánh răng nghiêng Z51 (cầu trục máy tráng XBD)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0077",
+    "name": "Lô Cước D200 x 850 (Z2C-04952C)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0117",
+    "name": "Bánh răng nghiêng M1-Z81 (cầu trục máy tráng XBD)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0080",
+    "name": "Ruột cao su Air shaft 8\", cụm thâu mành / phi 147*161*1700-độ cứng 70 (ống cao su giữ cuộn)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0115",
+    "name": "Dây đai răng-bộ bù mành - (HTD-TOOTH BELT 8M-30 X 4840 T=605) AARZ-01288",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
   }
 ]
