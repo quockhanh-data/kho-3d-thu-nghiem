@@ -619,5 +619,149 @@
     "bin": "5",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR0169",
+    "name": "Màn hình chính máy tráng AIVV-01091 POWER PANEL PP420 10,4TFT color touch",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0215",
+    "name": "Bộ motor HGT chỉnh biên cụm xả - ARDS- 01472 / HELICAL GEARBOX - WORM GEAR 0,25kW 111/min BG 63",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0170",
+    "name": "PLC mitsubitshi máy tráng xưởng bao may",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0211",
+    "name": "Tấm phản quang  PL80A SICK",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0172",
+    "name": "Tấm chắn đầu khuôn (NOZZLE SEALING SIDED F. AZEX-01469/ AZEX-01491) Z4A- 05784",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0210",
+    "name": "Dây curoa GT3  2000-8MGT-50, Z=250 cụm thâu / AARZ-01272",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0173",
+    "name": "Miếng đệm khoảng cách cho điện cực corona - Distanzstück für Stahlelektroden / AZHM-01967",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0209",
+    "name": "Vòng điện trở gia nhiệt sứ  D148 x 111mm P=2800W U=440V RING HEATER CERAMIC AIHD-01167/AIHD-01147",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0174",
+    "name": "Thanh điện cực CORONA  AZHM-01181 Stahlelektrode phi 8 x phi 10 x 1500 mm",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0208",
+    "name": "Bộ van điều chỉnh lưu lượng nước lạnh - ADVT-01045 MOTOR-RELAY VALUE THROUGH FLANGE DN 40 / PN 16 / IN(G 1 1/2)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0176",
+    "name": "Van góc 2000B 00178691 Burkert APVE- 01134 (2-PORT/2-WAY Y-VALVE G1/2\")",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0206",
+    "name": "Vòng đệm + lò xo - ADFI-01418 (DFI-1418) SEALING KIT 2 1/2\"",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0183",
+    "name": "Ống thủy lực máy chỉnh biên tráng xưởng 1",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0204",
+    "name": "Đầu luồn dây AEXQ-01012 STRAIN RELIEF di= d7,6mm",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0184",
+    "name": "Lô silicone ép tráng (máy tráng xưởng 1)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0203",
+    "name": "bulong đầu tròn ANSL-01060 ROUNDED HEAD SCREW 3 X 10",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
   }
 ]
