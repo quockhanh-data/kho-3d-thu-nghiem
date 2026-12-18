@@ -277,5 +277,221 @@
     "bin": "20",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-IN0013",
+    "name": "Dao cắt răng mịn 15\" (381*38*3*T2)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "24",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0014",
+    "name": "Dao cắt răng mịn 21\" (533 x38x3xT2)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "24",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0012",
+    "name": "Dao cắt góc 55",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0015",
+    "name": "Kim xăm lỗ cục bộ",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0011",
+    "name": "Dao cắt góc 40",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0017",
+    "name": "Lò xo ép phi 14",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0010",
+    "name": "Dao cắt góc 50",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0018",
+    "name": "Lò xo máy in 2*14*80",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0009",
+    "name": "Dao cắt góc 45",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0019",
+    "name": "Phụ tùng thắng cuộn 1,2",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0007",
+    "name": "Bánh răng Z30. m=4 (lô cham máy in 1.1)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0020",
+    "name": "Tay quay máy in phi 100, 150",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0006",
+    "name": "Bánh răng composit máy in X1",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0021",
+    "name": "Trục lấy mực máy in x1 (trục cham)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0005",
+    "name": "Đệm lót bản in 3 ly",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0022",
+    "name": "Màng POLYSTER (Bóng kính)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0004",
+    "name": "Nhông đơn (Đĩa xích đơn) B50-Z17",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0023",
+    "name": "Xốp silicone 15*50",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0003",
+    "name": "Bánh răng in Z129, M =4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0024",
+    "name": "Bánh răng Z =126,M=2",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0002",
+    "name": "Đế dao polymer máy in",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0025",
+    "name": "Bánh răng Z =127,M=4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0001",
+    "name": "Đế dao cắt máy in",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-IN0026",
+    "name": "Đĩa xích 50 Z = 15",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
   }
 ]
