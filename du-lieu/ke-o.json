@@ -736,5 +736,14 @@
     "bin": "12",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-TR0152",
+    "name": "Cây Xủi (nhôm) SCRAPER Z4A-01911 (4AA- 1911)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
   }
 ]
