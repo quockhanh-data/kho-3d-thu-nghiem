@@ -1393,5 +1393,203 @@
     "bin": "12",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-TR0016",
+    "name": "Điện trở vòng sứ phi 195*90/440V - 3750W",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0057",
+    "name": "Dây điện lõi đồng đã gắn đầu nối đất 1mm2 (AEKA-01156)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0017",
+    "name": "Lưới lọc tráng màng thô 152/30(XBD 97mm), FILTER BELT L=10m, B=97mm, MESH: 152/30- AZEX-01165",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0056",
+    "name": "Dây điện lõi đồng đã gắn đầu nối đất 1mm2 (AEKA - 01020, EKA - 1020)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0018",
+    "name": "Lưới lọc tráng màng tinh 260/40(XBD 97mm), FILTER BELT L=10m, B=97mm, MESH: 260/40 - AZEX-01128",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0055",
+    "name": "Đầu dây nối đất (AIKS-01012, IKS-1012)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0019",
+    "name": "Lưới lọc tráng màng thô 160/40(XBM 100mm)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0084",
+    "name": "Dây Gates SPA 2240",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0020",
+    "name": "Lưới lọc tráng màng tinh 260/40(XBM 100mm)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0085",
+    "name": "Mắt bung Air shaft 4 inch - cụm xả mành",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0021",
+    "name": "Dao băm động, băm phế biên tráng 292 x 100 x 14.27 -Tr3.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0052",
+    "name": "Rắc vặn M12*1 (AENZ-01013, ENZ-1013)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0021SC",
+    "name": "Dao băm động băm phế biên tráng 292 x 100 x 14.27 -Tr3.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0086",
+    "name": "Ruột cao su Air shaft 4\", cụm xả mành / phi 50*62*1635-độ cứng 70 (ống cao su giữ cuộn)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0022",
+    "name": "Dao băm tịnh, băm phế biên tráng 301,5 x 86,74 x 14,27 -Tr3.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0048",
+    "name": "Trục Khí 8 inches (XBD) - Air shaft 8\"",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0022SC",
+    "name": "Dao băm tịnh băm phế biên tráng 301,5 x 86,74 x 14,27 -Tr3.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0047",
+    "name": "Trục Khí 4 inches (XBD) - Air shaft 4\"",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0023",
+    "name": "Trục Cước 39269059 (L -850 XBD)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0039",
+    "name": "Bộ khuếch đại (AIVS-01300)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0026",
+    "name": "Đệm cao su chịu nhiệt L= 445mm (Z3U- 02104, 3UA-2104) SEALING STRIP L=445mm",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "27",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0027",
+    "name": "Sensor đầu dò từ (AIRZ-01019, IRZ-1019)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "27",
+    "binRow": "2",
+    "face": "P"
   }
 ]
