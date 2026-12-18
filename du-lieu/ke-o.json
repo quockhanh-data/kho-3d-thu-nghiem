@@ -1159,5 +1159,239 @@
     "bin": "20",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-TR0001",
+    "name": "Cao su chịu nhiệt",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0071",
+    "name": "Đai ốc M24 x 2 (ANUK-04074)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0002",
+    "name": "Lọc nhớt tráng màng",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0069",
+    "name": "Van Điện (APVE-01126, PVE-1126) / Van đường nước làm mát  3/2 WAY VALVE - MAGNET VALVE 24 VDC,",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0004",
+    "name": "Sin máy tráng phi 135",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0067",
+    "name": "Bạc vít bi chỉnh biên cụm xả 32*5 - R1513331013 (91826.109) BALL SCREW NUT 32 X 5/R X 3,5 - 4/FEM-E-S/ANUD- 01061",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0005",
+    "name": "Trục dao cắt biên dưới",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0066",
+    "name": "Kim xăm lỗ (60x108x0.62, số kim: 12.400) NEEDLE SLEEVE F. SMALL MICROPERFORATION / Z3C-05312",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0006",
+    "name": "Đồng hồ nhiệt REX - C400",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0065",
+    "name": "Bích chặn bằng sắt (Z4A - 04767, 4AA - 4767)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0007",
+    "name": "Đồng hồ Von kế",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0064",
+    "name": "Bạc bi bằng sắt (Z4U-02477)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0008",
+    "name": "Sin tráng màng phi 350*7mm",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0063",
+    "name": "Trục vít bi chỉnh biên cụm xả  / BALL SCREW THREAD SPINDLE / Z3T-03656",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0009",
+    "name": "Điện trở gắn cánh tán nhiệt p14* 1280/220V -700W",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0062",
+    "name": "Vít M4*25 (ANSI - 04097)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0010",
+    "name": "Lõi tráng sắt phi 114",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0061",
+    "name": "Vòng đệm bằng sắt  (ANCS-05008, NCS- 5008) WASHER M5",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0012",
+    "name": "Trục đở mành (trục airshap 84779039)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0060",
+    "name": "Lục giác M5*10 (ANSI - 02034, NSI - 2034)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0013",
+    "name": "Bánh răng nghiêng hộp số motor trộn liệu Z23 m=2",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0059",
+    "name": "Dây điện lõi đồng đã gắn đầu nối đất 2x1mm2 (AEVA - 09000, EVA - 9000)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0014",
+    "name": "Bánh răng nghiêng hộp số motor trộn liệu Z40 m=2",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0058",
+    "name": "Đầu cốt gim  1mm (AEVA - 01002, EVA - 1002)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0081",
+    "name": "Than bồn dầu",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0114",
+    "name": "Ruột cao su Air Shaft 3 inch, cụm xả OPP ID31 x OD40 x 1650L- độ cứng 65 đến 68",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
   }
 ]
