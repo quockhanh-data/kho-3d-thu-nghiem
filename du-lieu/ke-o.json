@@ -61,5 +61,158 @@
     "bin": "10",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.080",
+    "name": "Gối giữ cuộn mành (bên thắng) ALKL-01054 SLIDING-RING-BEARING 36 MM",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.001",
+    "name": "Puly đai răng đầu motor kéo lô tráng HTD- TOOTHED BELT WHEEL 8M-50 T=44 (TYP 44-8M-50-18F) WASHER DISK / AASZ-01117",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.023",
+    "name": "Motor hộp giảm tốc vít ARDS-01805 COMPACT GEARBOX MOTOR + TRANSMITTER 101kW 76Hz 202/min 4513Nm (ARDS-02693)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.002",
+    "name": "Puly trung gian đai răng kéo lô tráng HTD- DRIVE PULLEY 8M-50-Z32 / Z3T-03955",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.022",
+    "name": "Motor tơ 100.5KW (Knodler )",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.003",
+    "name": "Puly đai răng kéo lô tráng HTD-DRIVE PULLEY 8M-50-Z56 / Z3R-10517",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.021",
+    "name": "Ngàm gối đỡ cuộn cụm xả mành",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.004",
+    "name": "Điện trở nhiệt  D218 x 51mm, P=1650W, U=440V RING HEATER CERAMIC D218 X 51mm, P=1650W, U=440V / AIHD-01072",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.020",
+    "name": "Lô PU phi 120 x 1700mm độ cứng 65-70 (cụm xả mành)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.005",
+    "name": "Điện trở nhiệt  D150 x 51mm P=1210W U=440V - AIHD-01149 - RING HEATING BAND CERAMIC D150 X 51mm P=1210W U=440V",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.014",
+    "name": "Trục lô PU phi 120 trước dao cắt cuộn cụm thâu (Z2C-04606A DRAW ROLLER)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.006",
+    "name": "Điện trở nhiệt  D123 x 51mm P=1100W U=440V - AIHD-01154 - RING HEATER CERAMIC D123 x 51mm P=1100W U=440V",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.013",
+    "name": "Trục lô cao su thu cuộn máy tráng LX (Z1C-04842 CONTACT ROLLER B:1,5MM / T:0,3MM)/ROLLER COATING 70±5 SHORE A",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.007",
+    "name": "Vòng bi -móc thay cuộn cụm thâu NEEDLE BEARING RNA 4902-2RSR-XL - ALND-01066",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.012",
+    "name": "Motor điều khiển dao cắt biên LINEAR DRIVE Hublänge= 100mm Schrittmotor / ARAK- 01019",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.009",
+    "name": "Motor bộ bù mành đổi cuộn / AC-SERVO MOTOR + GEARBOX 126,3 U/min, 197 Nm, i=9,171 / ARST-01145",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR3.1.011",
+    "name": "Móc cẩu trục Z4C-04047B HOOK HOOK (Z4C -05372A LOAD HOOK 1000KG ASSEMBLED)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
   }
 ]
