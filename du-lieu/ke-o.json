@@ -592,5 +592,14 @@
     "bin": "26",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.016",
+    "name": "Vòng điện trở nhiệt lưới lọc D140x276mm, P=3000W; U=440V RING HEATER CERAMIC D140 X 276mm P=3000W U=440V / AIHD-01303",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
   }
 ]
