@@ -1015,5 +1015,149 @@
     "bin": "11",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-TR0082",
+    "name": "Điện trở cây một đầu phi 19*202/220V - 750W",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0110",
+    "name": "Trục CORONE máy tráng (z3r-09838E)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0083",
+    "name": "Điện trở cây một đầu phi 10*175/440V - 900W",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0109",
+    "name": "Dao móc-cắt xuống cuộn HOOK BLADE NR. 1996 / AHWM-01035",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0054",
+    "name": "Kẹp cáp bằng sắt (AIKR - 01032, IKR - 1032)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0108",
+    "name": "Dao cắt tịnh, máy tráng",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0053",
+    "name": "Ống mềm bằng nhựa (AEXU-01036, EXU- 1036)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0107",
+    "name": "Dao cắt động, máy tráng",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0049",
+    "name": "Bulong chỉnh miệng khuôn máy tráng (AZEX- 01531) LIP SCREW DIN 912,  M10x1x100 12,9",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0106",
+    "name": "Thanh sứ điện cực corona tráng X2",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0099",
+    "name": "Bánh răng nghiêng Z65 hộp số motor lô tráng (bao mành)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0105",
+    "name": "Băng đai chịu nhiệt 100*0.25*50m",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0101",
+    "name": "Bát ren chỉnh miệng khuôn máy tráng bao dán",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0104",
+    "name": "Bộ bánh vít, trục vít motor đẩy phế băm (XBD)",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0102",
+    "name": "Lô SILICON tráng - Z2C-05139 / Z2C- 04967A  PRESSURE ROLL",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0103",
+    "name": "Dây curoa kéo lô tráng GT3 1600 - 8MGT-50 Z=200 (AARZ-01232 TOOTH BELT POWER GRIP )",
+    "rack": "KỆ O TRÁNG",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
   }
 ]
