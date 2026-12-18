@@ -385,5 +385,212 @@
     "bin": "14",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.015",
+    "name": "Vòng điện trở nhiệt D248x51mm P=1900W; U=440V (RING HEATER CERAMIC) AIHD- 01301",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.053",
+    "name": "Khớp nối xoay; nước lạnh lô tráng ROTARY CONNECTION G 2 1/2\" - LEFT / ADFI-01521 (ren trái)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.052",
+    "name": "Cốt khớp nối nước lô lạnh (ren trái)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.017",
+    "name": "Đũa nhiệt D20x180mm 500W 440V (HIGH PERFORMANCE HEATING CARTRIDGE) AIHS -01242",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.051",
+    "name": "Bát ren đồng 3 lỗ M12 x 1  lỗ chỉnh miệng khuôn máy tráng bao dán",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.018",
+    "name": "Miếng bịt miệng khuôn SEALING Z4A-06540",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.050",
+    "name": "Bát ren đồng 2 lỗ M12 x 1chỉnh miệng khuôn máy tráng bao dán",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.020",
+    "name": "Vòng điện trở nhiệt trước miệng khuôn AIHD -01071- RING HEATER CERAMIC D105 X 66mm, P=1100W, U=440V",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.049",
+    "name": "Bulong lục giác M12 x 1 x 100 chỉnh miệng khuôn",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.022",
+    "name": "Điện trở nhiệt  D208 x 51mm, P=1500W, U=440V - AIHD-01132 - RING HEATER CERAMIC D208 X 51mm, P=1500W, U=440V",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.048",
+    "name": "Đầu định vị puly đai răng motor kéo lô tráng (TAPER-LOCK - CLAMPING BUSH NO. 2517 ID30) AVSS-01089",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.023",
+    "name": "Công tắc tiệm cận quy nạp 40x40 (PROXIMITY SWITCH INDUCTIVE) AENI- 01079",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.044",
+    "name": "Dây curoa cụm băm phế biên tráng XPA 2240 (V-BELT ) AARK-01226",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.027",
+    "name": "Dây đai kéo lô tráng 8MGT-62x1760 T220 (TOOTH BELT POLY CHAIN CARBON) AARZ- 01364 - dây cũ, không sử dụng nữa",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.043 SC",
+    "name": "Dao băm tịnh băm phế biên (STATOR KNIFE) Z4I-12407 Tr4.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.029",
+    "name": "Ống lưới lọc-Filter hose - Z3T-09002 (3TA- 9002) FILTER",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.043",
+    "name": "Dao băm tịnh, băm phế biên (STATOR KNIFE) Z4I-12407 Tr4.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.038",
+    "name": "Lưỡi dao hình thang cắt cuộn 62x19x0,6 ( BLADE NO. 1992N) AHWM-01001 (HWM- 1001)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.042 SC",
+    "name": "Dao băm động băm phế biên (ROTOR KNIFE) Z4I-12406 Tr4.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "24",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.039",
+    "name": "Dây đai răng 8M-85 x2000(HTD TOOTHED BELT) AARZ-01046 (ARZ-1046)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.042",
+    "name": "Dao băm động băm phế biên (ROTOR KNIFE) Z4I-12406 Tr4.1",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "25",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.040",
+    "name": "Lọc nhớt ( FILTER INSERT) AWZA-01036 (AZA-1036)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.041",
+    "name": "Keo silicon ( REPAIR SET F.SILICONE TUBE) AZHM-01255",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "26",
+    "binRow": "2",
+    "face": "T"
   }
 ]
