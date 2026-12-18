@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=pp1-first-55';
+import {themKhayMo} from './ke-hang.js?v=pp1-complete-56';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -14,7 +14,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=pt1-complete-51';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=pp1-first-55';
+import {taoKeHang} from './ke-hang.js?v=pp1-complete-56';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -548,6 +548,11 @@ for(const half of [0,1])for(let i=0;i<8;i++)for(const row of [1,2]){
 for(let i=0;i<8;i++)for(const row of [1,2]){
  const location={level:1,column:5+i,row,face:'P'};
  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackP.add(part)}, {x:nt2FrontStart+(i+.5)*nt2FrontPitch,base:.28+.57+.10+(2-row)*.225,width:nt2FrontPitch-.025,front:.667,back:.10,body:nt1Body,label:null});
+}
+// PP1 nửa sát tường: tám cột, gồm một hộp không nhãn.
+for(let i=0;i<8;i++)for(const row of [1,2]){
+ const location={level:1,column:13+i,row,face:'P'};
+ themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackP.add(part)}, {x:nt1Start+(i+.5)*nt1Pitch,base:.28+.57+.10+(2-row)*.225,width:nt1Pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
 }
 // PT3 nửa đầu: tám cột, mỗi cột hai hộp.
 for(let i=0;i<8;i++)for(const row of [1,2]){

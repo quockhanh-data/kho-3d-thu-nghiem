@@ -1033,5 +1033,140 @@
     "bin": "12",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.115",
+    "name": "Van kim xả khí (3 2 - Needle valve for air-purge)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0070",
+    "name": "Dây đai 2mm (45*2250)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.116",
+    "name": "Bộ điều khiển hiển thị độ nhớt (1 - Viscosity display)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0069",
+    "name": "Dây đai 2mm (45*1950)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.117",
+    "name": "Bộ lọc (23 - Mist separator (inside body))",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0068",
+    "name": "Dây đai 2mm (45*1930)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.118",
+    "name": "Cốc khí nén 300404 Spool assembly",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0067",
+    "name": "Dây đai 2mm (45*1280)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.119",
+    "name": "Hộp cấp khí (710574 Spool case)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0066",
+    "name": "Dây curoa C200",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.120",
+    "name": "Màng bơm (770933 Diaphragm)",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0065",
+    "name": "Băng keo dán bản in",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.075",
+    "name": "Van thủy lực cụm thâu, máy in FoDah / Directional valve DSHG-02-3C12-D24-B",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN0064",
+    "name": "Điện trở dẹp ra dây 30*102/380V - 120W",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.074",
+    "name": "Van thủy lực cụm thâu, máy in FoDah / Directional valve DSHG-02-2B2-LW-B-D24",
+    "rack": "KỆ P IN",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
   }
 ]
