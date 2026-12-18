@@ -763,5 +763,131 @@
     "bin": "13",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR0184.1SC",
+    "name": "Lô silicone ép tráng (máy tráng xưởng 1)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0201",
+    "name": "Bulong ANSK-03055 HEXAGON SCREW M5 X 12",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0185",
+    "name": "Trục air shaft 4 inch xả cuộn mành (máy tráng xưởng 1)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0200",
+    "name": "Tấm đệm ANCS-05056 LARGE DIAMETER WASHER M5 X D20/1,5",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0186",
+    "name": "Trục air shaft 3 inch xả cuộn giấy (máy tráng xưởng 1)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0199",
+    "name": "Then bằng AVPF-01020 FEATHER KEY A4 X 4 X 10",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0187",
+    "name": "Bộ dao cắt cuộn (máy tráng xưởng 1)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0198",
+    "name": "Lục giác M5x12 ANSI-02047 ALLEN SCREW M5 X 12",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0188",
+    "name": "Thắng từ (máy tráng xưởng 1)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0195",
+    "name": "Lô nhôm (Corona tráng bao dán) AZHM-02106 COUNTER ROLLER D=200 mm, BL=1550 mm",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0191",
+    "name": "Đế đỡ Pít tong 160 x 80 ép lô (silicol xưởng 1)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0194",
+    "name": "Khớp nối xoay; nước lạnh lô PU tráng ROTARY CONNECTION G 1 inch RIGHT / ADFI-01414",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0192",
+    "name": "Dây đai răng di chuyển cụm vít AARZ-01295 HTD-TOOTH BELT POWER GRIP 8M-30 X 5600 Z=700",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR0193",
+    "name": "Puly đai răng cụm bù mành TOOTHED LOCK WASHER Z4T-04719",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
   }
 ]
