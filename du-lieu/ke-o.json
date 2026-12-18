@@ -214,5 +214,176 @@
     "bin": "21",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.001",
+    "name": "Trục air shaft 4icnh*850 Z3T-03446A PNEUM WINDING SHAFT",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.069",
+    "name": "Motor bơm nước  MONOBLOCK - ROTARY PUMP 2,2kW 400V 50 Hz / ARPP-01072",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.003",
+    "name": "Phe trục air shaft AVSR-01005 LOCKING RING A50",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.066",
+    "name": "Trục vít bi chỉnh biên cụm xả BALL SCREWED SHAFT 32 X 5 / R X 3,5 - Z4T- 04762",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.005",
+    "name": "Phe trục air shaft 4icnh AVSR-01028 LOCKING RING A 45",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.065",
+    "name": "vòng điện trở nhiệt cổ miệng khuôn HEATING BAND CERAMIC SEGMENT D200 X 260° P=1500W U=440V / AIHD-01302",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.009",
+    "name": "Motor quạt điều nhiệt vít BLOWER 0,12kW 2800U/min ARGB-01081",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.063",
+    "name": "Motor điều khiển dao cắt biên LINEAR DRIVE stroke length=100mm / ARAK-01026",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.010",
+    "name": "Vòng điện trở nhiệt vít đùn RING HEATER CERAMIC D135 X 96mm P=2350W U=400V / AIHD-01382",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.061",
+    "name": "Trục air shaft 8icnh  D8\",NB 850, PNEUM WINDING SHAFT Z3T-03304B",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.060",
+    "name": "Van khí Air shaft tráng xưởng bao dán FILLING VALVE FVT-JH-M10*1 - AZSW- 01081 (ZSW-1081)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.011",
+    "name": "Đũa nhiệt lưới lọc AIHS-01210 HIGH PERFORMANCE HEATING CARTRIDGE D16 X 200mm 1000W 440V",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.059",
+    "name": "Van bơm trục air shaft ( ren 10mm)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.012",
+    "name": "Bulong Vít D24x285 (STRETCHING SCREW) Z4R-11854A",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.058",
+    "name": "Dây curoa kéo lô tráng 4.1 - 8MGT GT3 8M bản 36-2000",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.013",
+    "name": "Vòng tròn lọc bịt đầu lưới lọc thô (FILTERINH CRICLE D52-18MESH) Z4T- 01384(4TA-1384)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.057",
+    "name": "Cây khóa lục giác chỉnh miệng khuôn Z4V- 06453 ALLEN WRENCH LONG SW10 X 1745",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.014",
+    "name": "Vòng tròn lọc bịt đầu lưới lọc tinh (FILTERING CIRCLE  D52- 150MESH ) Z4T- 01385(4TA-1385)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-TR4.1.056",
+    "name": "Bộ motor HGT ray cẩu mành AHWX-01201 (Tráng MX)",
+    "rack": "KỆ O TRÁNG",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
   }
 ]
