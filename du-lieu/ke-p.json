@@ -1168,5 +1168,410 @@
     "bin": "20",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.041",
+    "name": "Dây curoa răng 2 mặt 1400DH bản 50 (E7SN) 1400DH-200",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.042",
+    "name": "Dây curoa răng 2 mặt 1700DH bản 50 (R6SD) 1700DH-200 máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.099",
+    "name": "Bánh răng in Z104/BL1040 - Máy in FORDAH X4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.043",
+    "name": "Khớp xoay động ren 27 EQ-2 (LUX ROTARY JOINTS EQB-2L 20A NO.1-9140162 máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.098",
+    "name": "Lô in phi 319.36 / BL1040-máy in FORDAH X4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.044",
+    "name": "Điện trở chữ U lò sấy 450L 1500W máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.097",
+    "name": "Lô in phi 277mm / BL730 mm máy in FORDAH X4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.045",
+    "name": "Chưa rõ tên trên ảnh",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.095",
+    "name": "Bạc lắp vòng bi lô in FORDAH X4 Phi 49.96*phi 57.9*L70",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.046",
+    "name": "Dao cắt cuộn máy in FOR DAH - KNIFE FOR SARW AUTO. REWINDER",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.094",
+    "name": "Bánh răng in Z106/BL1060 - Máy in FORDAH X4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.047",
+    "name": "Past lắp chỉnh biên khí máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.093",
+    "name": "Lô in phi 325.72 / BL1060-máy in FORDAH X4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.049",
+    "name": "Ống corona phi 176*183*1170 (máy in FOR DAH)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.091",
+    "name": "Ống thủy lực bơm đảo mực",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.050",
+    "name": "Lô cong trải mành máy In FOR DAH - BANANA ROLLER - H700-A11-90",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.090",
+    "name": "Ống thủy lực bơm nâng cuộn mành (xả mành)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.051",
+    "name": "Lọc rác máy bơm mực (12-Suction strainer)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.088",
+    "name": "Bộ lô in bước lặp 980 - Máy in FORDAH PX4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.056",
+    "name": "Lô gốm (Ceramic Roller ) - LASER ENGRAVED CERAMIC ANILOX ROLLER 200 LPI-REMAK",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.087",
+    "name": "Chốt then bằng lô in - Máy in FORDAH PX4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.056SC",
+    "name": "Lô gốm (Ceramic Roller ) - LASER ENGRAVED CERAMIC ANILOX ROLLER 200 LPI-REMAK",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.085",
+    "name": "Lô in dùng in bước lặp 980mm - Máy in FORDAH PX4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.057",
+    "name": "Hộp truyền động chia 3 ngã SPEED MODULATOR - Model SPL77R1HA (máy in FOR DAH)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.084",
+    "name": "Bánh răng in cho bước lặp 980mm -Máy in FORDAH PX4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.058",
+    "name": "Lô cao su cong trải mành phi 100 x phi 120x 1100mm độ cứng 80",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.082",
+    "name": "Đế gài dao gạt mực/Fixing seal for Dr. Blade - máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.059",
+    "name": "Dây đai răng 60- 2160 - 8M",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.081",
+    "name": "Valve 1 chiều máy in For Dah- V2071-D24A No-Return Valve",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.060",
+    "name": "Bộ điều khiển nhiệt độ SCR: MODEL W5ZZ4V045-24C (3 pha ) CL-PWC-SP-45A480V-3Z-5 (SCR 45A)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.080",
+    "name": "Ống Silicone bọc Cab điện cao áp cho Corona máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.064",
+    "name": "Thắng từ /Magnetic Powder Brake POB-050A 2.15A DC24",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.079",
+    "name": "Cab điện cao áp cho Corona máy in FOR DAH / High Voltage Cable of Corona / PRINTING MACHINE ( 908-90W )",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.065",
+    "name": "Thắng từ /Magnetic Powder Clutch ( instead of Brake) POC-025A 1.24A DC24",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.078",
+    "name": "Motor thủy lực đảo mực (CH-160 Hydraulic motor) / máy in FORDAH",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.067",
+    "name": "Bo công suất IGBT power board NYNCHRONIZATION PCB1-1689-D (FODAH)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.077",
+    "name": "Đồng hồ áp thủy lực 0-15 kg/cm2 (phi 65)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.068",
+    "name": "BOARD điều khiển PC - corona máy in FOR DAH X4 - DRIVING PC BOARD IGBT-PCB2-1D2D",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "24",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.076",
+    "name": "Van thủy lực cụm thâu, máy in FoDah / Directional vale DSHG-02-2B2B-D24-B",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.069",
+    "name": "Khớp nối nhanh camloch phi 21",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "25",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.121SC",
+    "name": "Trục airshaf 8 icnh cụm thâu cuộn máy in FOR DAH (cụm thâu)",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.070",
+    "name": "Chỉnh lưu 3 pha MTP7508 (1908J) diod",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "26",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.122",
+    "name": "Lô in phi 306.6 / BL1000mm-máy in FORDAH X4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "26",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.071",
+    "name": "Cây thử nhớt mực, máy in FOR DAH - cốc số 4",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "27",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.072",
+    "name": "Ruột cao su Air shaft 4\" phi 49*63*915-độ cứng 70",
+    "rack": "KỆ P IN",
+    "level": "2",
+    "bin": "27",
+    "binRow": "2",
+    "face": "P"
   }
 ]

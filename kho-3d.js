@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=pp1-complete-56';
+import {themKhayMo} from './ke-hang.js?v=pp2-complete-57';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -14,7 +14,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=pt1-complete-51';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=pp1-complete-56';
+import {taoKeHang} from './ke-hang.js?v=pp2-complete-57';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -467,7 +467,7 @@ rackRegistry[9].scale.y=1.45;smallRack.scale.y=1.20;
 rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
 doubleBinsRacks.push(
   rack(3.675,1.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
-  rack(3.675,-2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customPT1:true,customPT2Right:true,customPT3Right:true,emptyPT4:true,customPP1First:true}),
+  rack(3.675,-2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customPT1:true,customPT2Right:true,customPT3Right:true,emptyPT4:true,customPP1First:true,customPP2:true}),
   rack(3.675,-5.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customOT1:true,customOT2Front:true,customOT3First:true,customOP1First:true,customOP2First:true,customOP3First:true,emptyO4:true}),
   rack(3.675,-8.95,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customNT1Right:true,emptyNP1Front:true,customNT2Wall:true,customNP2Front:true})
 );
@@ -602,6 +602,14 @@ for(let i=0;i<8;i++)for(const row of [1,2]){
 for(let i=0;i<8;i++)for(const row of [1,2]){
  const location={level:2,column:13+i,row,face:'P'};
  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackO.add(part)}, {x:nt1Start+(i+.5)*nt1Pitch,base:.28+2*.57+.10+(2-row)*.225,width:nt1Pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
+}
+// PP2: 12 cột nửa đầu và 11 cột nửa còn lại, hai hàng hộp.
+for(const [start,count,columnStart,end] of [[nt2FrontStart,12,5,nt1Start-.14],[nt1Start,11,17,8.05/2-.15]]) {
+ const pitch=(end-start)/count;
+ for(let i=0;i<count;i++)for(const row of [1,2]) {
+  const location={level:2,column:columnStart+i,row,face:'P'};
+  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackP.add(part)}, {x:start+(i+.5)*pitch,base:.28+2*.57+.10+(2-row)*.225,width:pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
+ }
 }
 // OP3: mười hai cột từ đầu kệ đến giữa, mỗi cột hai hộp.
 const op3Pitch=(nt1Start-.14-nt2FrontStart)/12;
