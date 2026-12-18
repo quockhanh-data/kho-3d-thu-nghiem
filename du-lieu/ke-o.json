@@ -601,5 +601,140 @@
     "bin": "16",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09TBP-TR0123",
+    "name": "Bánh răng nghiêng liền trục Z10 (hộp GT lô tráng)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0168",
+    "name": "Ống bọc silicon corona phi 192 x phi 200 x 1650 (dùng thanh điện cực bằng kim loại) Silikonschlauch AZHM-01191",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0124",
+    "name": "Đũa nhiệt D20 X 160mm 500W 440V (đũa nhiệt miệng khuôn máy tráng XBD)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0162",
+    "name": "Ống hút phế băm thu hồi phi 104 x 110",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0125",
+    "name": "Đầu định vị puly đai răng motor kéo lô tráng TAPER-LOCK - CLAMPING BUSH NO. 2012 ID30 / AVSS-01143",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0161",
+    "name": "Đũa nhiệt lưới lọc D10 x 175mm 900W 440V - AIHS-01221 HIGH-POWER HEATING ELEMENT",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0126",
+    "name": "Lọc khí. máy trộn liệu GraviTEC (AIR FILTER ID90 X AD180 X 100 LG.) ARGB-01091 (RGB -1091)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0160",
+    "name": "Đũa nhiệt FILTER D12 x 195mm  500W 440V ( AIHS-01220) HIGH-POWER HEATING ELEMENT",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0127",
+    "name": "Pít tong (van xoay) (SWIVEL MODULE D16X270° DSM-16-270-CC-FW-A-B)  APCR- 01012 GRAVITEC",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0159",
+    "name": "Lô PU kim xăm lỗ thoát khí máy tráng xbd",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0128",
+    "name": "Đầu định vị puly đai răng motor kéo lô thâu mành tráng (TAPER-LOCK - CLAMPING BUSH NO. 3020 ID50) AVSS-01040",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0155",
+    "name": "căn lá (đồng) BRASS-FEELER GAGE 0,1 -0,8 MM - AHWI-01017 (HWI-1017)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0129",
+    "name": "Tấm bảo vệ (BACRPLATE l=300mm, h=50mm) Z3I-10269",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0153",
+    "name": "Cây Xủi (nhôm) SCRAPER Z4A-01910 (4AA- 1910)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0132",
+    "name": "Valve solenoi (5/2 WAY VALVE - MAGNET VALVE (G 1/8) 24VDC) APVE-01061 máy trộn liệu GraviTEC",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
   }
 ]
