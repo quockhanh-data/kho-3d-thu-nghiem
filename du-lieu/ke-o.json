@@ -745,5 +745,149 @@
     "bin": "12",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-TR0133",
+    "name": "COUPLING SOCKET máy trộn liệu GraviTEC (COUPLING SOCKET WITH CABLE 2POL+1 FORM C / 24 V AC/DC l = 3 m) APVZ-01290 (PVZ-1290)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0151",
+    "name": "Cây Xủi (nhôm)  SCRAPER  Z4A-01912 (4AA- 1912)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0134",
+    "name": "Bộ chia khí trộn liệu GraviTEC (INTERMEDIATE PLATE (G 1/8\") PARTS SET B) APVZ-01279",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0150",
+    "name": "thanh kết nối 127 x 4,6mm (METAL CABLE CONNECTOR 127 x 4,6mm) AEXB-01010 (EXB-1010)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0135",
+    "name": "Đế chia khí van solenoid máy trộn liệu GraviTEC (END PLATES LEFT AND RIGHT (G 1/8\") PARTS SET A) APVZ-01278 (PVZ-1278)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0149",
+    "name": "tấm chắn đầu khuôn (NOZZLE SEALING SIDED F. AZEX-01430) Z4A-05763",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0136",
+    "name": "Relay máy trộn liệu GraviTEC (RELAY 2U, 8A, 24V DC,) AERC-01020 (ERC-1020)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0148",
+    "name": "Bulong M10*50  (ANSK-05058)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0137",
+    "name": "bạc bi -bộ dao cắt biên (STAR-COMPACT BALL-TYPE NIPPLE D40 X D52 X 60) ALKB- 01025",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0147",
+    "name": "Bạc chống xì nhựa (chì) SEALING RING Z4D- 00376A (4DB-0376)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0138",
+    "name": "Gối đỡ cuộn (BEARING CAP) ALKL-01056",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0145",
+    "name": "Bạc nhôm chống xì nhựa D66,5 X 11 X D85 (DISPOSABLE SEAL F. SSM-X75) - Z4A- 03059 (4AA-3059)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0139",
+    "name": "Gối đỡ cuộn (BEARING CAP) ALKL-01055",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0144",
+    "name": "Bạc nhôm chống xì nhựa (PACKING D52 X 11 X D70) Z4A-03048 (4AA-3048)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0140",
+    "name": "Long đền thép D2,5/5 (WASHER HARD D24,5/5) Z4R-08790 (4RA-8790)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-TR0141",
+    "name": "Miệng dẫn lưới lọc tự động  (MELT BARRIER FOR AUTOMATIC FILTER)  Z3K-06495 (3KA- 6495)",
+    "rack": "KỆ O TRÁNG",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
   }
 ]
