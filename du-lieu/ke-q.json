@@ -1681,5 +1681,23 @@
     "bin": "27",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-CC018",
+    "name": "Mũi khoan tâm 3x10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC017",
+    "name": "Mũi khoan tâm 3x8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
   }
 ]
