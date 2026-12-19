@@ -1699,5 +1699,212 @@
     "bin": "8",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09S024",
+    "name": "Sin IND40 X D2.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S025",
+    "name": "Sin 32",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S023",
+    "name": "Sin IND39 x D3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S026",
+    "name": "Sin phi 40*5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S022",
+    "name": "Sin IND38 x D3.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S027",
+    "name": "Sin phi 40 - 47",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S021",
+    "name": "Sin 30*38*4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S028",
+    "name": "Sin phi 43 x phi 50",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S020",
+    "name": "Sin 30-40-6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S029",
+    "name": "Sin phi 45 - 51",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S019",
+    "name": "Sin IND32 x D4 (phi 32 x phi 40)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S030",
+    "name": "Sin 45",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S018",
+    "name": "Sin IND31 x D3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S031",
+    "name": "Sin phi IND44 x 2,5 mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S017",
+    "name": "Sin IND25 x D2.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S032",
+    "name": "Sin IND48 x D3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S016",
+    "name": "Sin O-RING IND19 X D3 ATOR-01245 (ATOR-01158)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S033",
+    "name": "SIN O-RING IND50xD3 (ATOR-01161; ATOR-01246)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S015",
+    "name": "Sin IND23 x D1.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S034",
+    "name": "Sin phi 50*4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S014",
+    "name": "Sin IND20 x D2.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S035",
+    "name": "Sin IND50 x D2.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S012",
+    "name": "Sin O-RING IND18 x D5 (ATOR-01084)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
   }
 ]
