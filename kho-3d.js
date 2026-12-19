@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=pp4-first-60';
+import {themKhayMo} from './ke-hang.js?v=pp4-complete-61';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -14,7 +14,7 @@ import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=pt1-complete-51';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=pp4-first-60';
+import {taoKeHang} from './ke-hang.js?v=pp4-complete-61';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -626,6 +626,17 @@ for(let i=0;i<8;i++)for(const row of [1,2]){
   const x=nt2FrontStart+(i+.5)*pitch,y=.28+4*.57+.115+(4-row)*.105;
   const box=new THREE.Mesh(new THREE.BoxGeometry(pitch-.025,.10,.56),row===1?mat(colors[i]):drawerWhite);
   box.position.set(x,y,.385);box.userData.location={level:4,column:i+5,row,face:'P'};rackP.add(box);
+  const label=new THREE.Mesh(new THREE.BoxGeometry((pitch-.025)*.48,.022,.012),drawerLabel);label.position.set(x,y+.03,.672);rackP.add(label);
+  const handle=new THREE.Mesh(new THREE.TorusGeometry(.035,.007,6,16,Math.PI),mat(colors[i]));handle.position.set(x,y-.012,.68);handle.rotation.z=Math.PI;rackP.add(handle);
+ }
+}
+// PP4 nửa còn lại: chín cột hộp, mỗi cột bốn ngăn.
+{
+ const pitch=(8.05/2-.15-nt1Start)/9, colors=['#a9c7d0','#b8bcb6','#d4b2b4','#a6c7bd','#b8bcb6','#d4b2b4','#a6c7bd','#b8bcb6','#a6c7bd'];
+ for(let i=0;i<9;i++)for(let row=1;row<=4;row++){
+  const x=nt1Start+(i+.5)*pitch,y=.28+4*.57+.115+(4-row)*.105;
+  const box=new THREE.Mesh(new THREE.BoxGeometry(pitch-.025,.10,.56),row===1?mat(colors[i]):drawerWhite);
+  box.position.set(x,y,.385);box.userData.location={level:4,column:i+12,row,face:'P'};rackP.add(box);
   const label=new THREE.Mesh(new THREE.BoxGeometry((pitch-.025)*.48,.022,.012),drawerLabel);label.position.set(x,y+.03,.672);rackP.add(label);
   const handle=new THREE.Mesh(new THREE.TorusGeometry(.035,.007,6,16,Math.PI),mat(colors[i]));handle.position.set(x,y-.012,.68);handle.rotation.z=Math.PI;rackP.add(handle);
  }

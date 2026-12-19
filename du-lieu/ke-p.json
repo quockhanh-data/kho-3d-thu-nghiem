@@ -2193,6 +2193,330 @@
     "level": "4",
     "bin": "11",
     "binRow": "2",
+    "face": "P",
+    "extraLocations": [
+      {
+        "rack": "KỆ P IN",
+        "level": "4",
+        "bin": "13",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
+  },
+  {
+    "code": "09TBP-KH0654",
+    "name": "Phe ngoài phi 8 AVSR-01004",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1242",
+    "name": "Phe ngoài phi 10 AVSR-01002",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0669",
+    "name": "Phe ngoài phi 12",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1125",
+    "name": "Phe ngoài phi 12",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "12",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1241",
+    "name": "Phe ngoài phi 16",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0655",
+    "name": "Phe ngoài phi 18",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1978",
+    "name": "Phe ngoài phi 20 (phe trục)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "13",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2214",
+    "name": "Phe ngoài phi 21",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1121",
+    "name": "Phe ngoài phi 23.5 (phe lắp trục)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1123",
+    "name": "Phe ngoài phi 25",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1122",
+    "name": "Phe ngoài phi 26",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "14",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2215",
+    "name": "Phe ngoài phi 32",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0658",
+    "name": "Phe ngoài phi 33",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2216",
+    "name": "Phe ngoài phi 37",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1124",
+    "name": "Phe ngoài phi 38 ( phe trục)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "15",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1115",
+    "name": "Phe ngoài phi 42",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0660",
+    "name": "Phe ngoài phi 45",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1116",
+    "name": "Phe ngoài phi 48",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "16",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0663",
+    "name": "Phe ngoài phi 51",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "16",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0676",
+    "name": "Phe ngoài phi 52",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2258",
+    "name": "Phe ngoài phi 56 (phe trục)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH017",
+    "name": "Phe ngoài phi 63 (phe trục)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "17",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0674",
+    "name": "Phe ngoài phi 88",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "17",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2213",
+    "name": "Phe trong phi 6",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2212",
+    "name": "Phe trong phi 16",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2211",
+    "name": "Phe trong phi 18",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "18",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0667",
+    "name": "Phe trong phi 20",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "18",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0668",
+    "name": "Phe trong phi 23",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH2210",
+    "name": "Phe trong phi 24",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1650",
+    "name": "Phe trong phi 28",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "19",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0661",
+    "name": "Phe trong phi 30",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "19",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1113",
+    "name": "Phe trong phi 35",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1114",
+    "name": "Phe trong phi 37",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0677",
+    "name": "Phe trong phi 43 (lỗ)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "20",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH0671",
+    "name": "Phe trong phi 43.5",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "20",
+    "binRow": "4",
     "face": "P"
   }
 ]
