@@ -826,5 +826,158 @@
     "bin": "27",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09TBP-CC035",
+    "name": "Puley đai răng Z44-8M (dây đai 8M x 30)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC034",
+    "name": "Puley đai răng Z48-8M (dây đai 8M x 30)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC026",
+    "name": "Ruột cao su Air shaft 3 inch, máy chia cuộn 1.1, phi …",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC024",
+    "name": "Bánh răng Z56, m=3 máy nhuộm nẹp",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0343",
+    "name": "Bình ga 13kg",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "3",
+    "face": "T"
+  },
+  {
+    "code": "08CC0342",
+    "name": "Xủi tường",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "3",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC036",
+    "name": "Cân sàn điện tử 1 tấn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC037",
+    "name": "Cân sàn điện tử 2 tấn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC021",
+    "name": "Bánh răng Z59, m=3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0347",
+    "name": "Mo hàn cầm tay (mặt nạ hàn)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "3",
+    "face": "T"
+  },
+  {
+    "code": "08CC0344",
+    "name": "Mặt nạ cầm tay",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "3",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC027",
+    "name": "Bánh răng Z61, m=3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC033",
+    "name": "Puley A kéo cụm thâu (puly máy chia nẹp giấy)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC020",
+    "name": "Bánh răng Z57, m=3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09TBP-CC019",
+    "name": "Bánh răng Z33, m=3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0349",
+    "name": "Cảo 2 chấu 6 inch",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "3",
+    "face": "T"
+  },
+  {
+    "code": "08CC0348",
+    "name": "Cảo 2 càng đa năng 4 inch",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "3",
+    "face": "T"
   }
 ]
