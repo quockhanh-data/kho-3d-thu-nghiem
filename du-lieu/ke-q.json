@@ -394,5 +394,437 @@
     "bin": "15",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "08CC0265",
+    "name": "Thước dây 25m (thước kéo)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0264",
+    "name": "Thước dây 10m (thước kéo)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0315",
+    "name": "Búa 500g",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0314",
+    "name": "Búa",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0268",
+    "name": "Thước lá inox 500mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0267",
+    "name": "Thước lá inox 200mm - AHWI-01045",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0313",
+    "name": "Máy test cáp mạng",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0311",
+    "name": "Máy bơm dầu quay tay",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0270",
+    "name": "Thước cặp cơ khí Mitutoyo 530-115 (0-…)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0269",
+    "name": "Thước lá inox 1000mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0312",
+    "name": "Máy bơm dầu DIESEL 50HP - PCCC",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0310",
+    "name": "Pin máy cắt tỉa cây",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0272",
+    "name": "Panme đo trong Mitutoyo 145-185, 5-30mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0271",
+    "name": "Panme đo trong MITUTOYO 145-186 (25-…)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0309",
+    "name": "Bàn chà đồng (máy in)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0308",
+    "name": "Máy hút bụi mini",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "03CC0274",
+    "name": "Panme đo ngoài cơ khí Mitutoyo 50-75mm/0.01",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0273",
+    "name": "Panme đo ngoài cơ khí Mitutoyo 103-137, 0-…",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0307",
+    "name": "Máy cắt tỉa cây cảnh",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0306",
+    "name": "Máy cắt bàn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0276",
+    "name": "Panme đo trong cơ khí Mitutoyo 75-100mm/0.01",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0275",
+    "name": "Panme đo trong cơ khí Mitutoyo 50-75mm/0.01",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0305",
+    "name": "Máy siết bu lông",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0304",
+    "name": "Súng hàn MIG máy JASIC (dây dài 3 mét)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0278",
+    "name": "Panme đo trong MITUTOYO 145-186 (50-75mm)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0277",
+    "name": "Panme đo trong cơ khí Mitutoyo 100-120mm/0.01",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0303",
+    "name": "Máy hàn MIG",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0302",
+    "name": "Máy hàn que ZX7-300E (Jasic), Hàn Que",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0280",
+    "name": "Chổi cước phi 16 vệ sinh chiller",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0279",
+    "name": "Panme đo trong MITUTOYO 145-186 (75-100mm)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0301",
+    "name": "Máy mài GWS 125CI (Bosch)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0300",
+    "name": "Máy mài cầm tay 150",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0282",
+    "name": "Chổi đồng vệ sinh chiller phi 32",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0281",
+    "name": "Chổi đồng vệ sinh chiller phi 12",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0299",
+    "name": "Máy mài …",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0298",
+    "name": "Đầu cắt tôn gắn máy khoan",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0285",
+    "name": "Đầu chổi tròn máy hút bụi HiClean HC80 (phi lỗ 43mm)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0284",
+    "name": "Chổi cước phi 12 vệ sinh đường ống chiller",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0296",
+    "name": "Máy khoan PIN",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0295",
+    "name": "Máy khoan tay boss",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0288",
+    "name": "Cần taro 200",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "26",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0287",
+    "name": "Cần Taro",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "26",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0294",
+    "name": "Máy khoan bê tông BOSCH",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "26",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0293",
+    "name": "Bộ vít đóng",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "26",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0290",
+    "name": "Lò xo uốn ống điện phi 20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "27",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0289",
+    "name": "Cần taro 400",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "27",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0292",
+    "name": "Lò xo uốn ống điện …",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "27",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0291",
+    "name": "Lò xo uốn ống điện phi 25",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "27",
+    "binRow": "2",
+    "face": "T"
   }
 ]
