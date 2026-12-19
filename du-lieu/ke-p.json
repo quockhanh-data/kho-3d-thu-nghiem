@@ -1573,5 +1573,221 @@
     "bin": "27",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.001",
+    "name": "Bích Thắng khí /Brake Sheet Z300519/Z000617 M-PLZ-019",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.040",
+    "name": "Dây curoa răng 2 mặt 730 DH bản 25 (N6SD) máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.002",
+    "name": "Lõi thắng khí A00003/Z000617 Brake disk M-BAG-078",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.039",
+    "name": "Dây curoa răng 1120-8M bản 60 máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.005",
+    "name": "Xilanh thủy lực lắc biên A00310/Z000522 Fife Hydr. Cylinder",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.038",
+    "name": "Dây curoa răng 410 H DC 18 bản 25 máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.006",
+    "name": "Motor thủy lực lô in A00678/Z000809 Hydraulic Motor - Danfuss OMP 50",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.037",
+    "name": "Băng keo 1 mặt máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.007",
+    "name": "Puly tăng đai răng cụm thâu Z300145/Z000621 Drive Belt Whell - 1",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.036",
+    "name": "Sin màng bơm máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.008",
+    "name": "Puly đai răng cụm thâu (đầu motor kéo) Z300267/Z000621 Drive Belt Main Drive Whell",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.035",
+    "name": "Đồng hồ báo áp 0-10 máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.009",
+    "name": "Puly đai răng cụm thâu Z300268/Z000621 Drive Belt Whell - 2",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.027",
+    "name": "Motor 1pha 220V/90W - LIMING MOTOR CM09IA90SBFVT-LK",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.010",
+    "name": "Đầu định vị puly đai răng cụm thâu A00099/Z000621 Taper Bush 3020-35 M-BUR-046",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.026",
+    "name": "Van tiết lưu 6/9.6 máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.011",
+    "name": "Gối cuộn chờ trái đổi cuộn Z300215/Z000623 Al. Block For Winding - M-SAR-001",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.025",
+    "name": "Cây thử nhớt mực RK-2 10-60 SEC máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.012",
+    "name": "Gối cuộn chờ phải đổi cuộn Z300216/Z000622 Al. Block For Winding - M-SAR-002",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.024",
+    "name": "Đệm mút đầu máng mực dao gạt SIDE SEAL (FOR DR. BLADE) máy in FOR DAH - CBD07-114EV-151",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.013",
+    "name": "Khớp nối cố định thắng khí - Fixed Coupling - A00004/Z000617",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.012",
+    "name": "Chén nhựa giữ bi bơm màng ADPP0340 (SK046) BASE",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.015",
+    "name": "Gối đỡ cuộn màng cụm xả phải (máy in REMAK) - phía không có thắng khí",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.011",
+    "name": "Chén bi bơm màng dưới ADPP0110 UP AGAINST BASE máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
