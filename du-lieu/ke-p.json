@@ -1987,5 +1987,212 @@
     "bin": "27",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BL428",
+    "name": "Lục giác đầu côn M10*18",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL429",
+    "name": "Lục giác đầu côn M10*20",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL430",
+    "name": "Lục giác đầu côn M10*25",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL431",
+    "name": "Lục giác đầu côn M10*30",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "5",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL432",
+    "name": "Lục giác đầu côn M10*35",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL433",
+    "name": "Lục giác đầu côn M10*50",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL434",
+    "name": "Lục giác đầu côn M12*15",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL435",
+    "name": "Lục giác đầu côn M12*20",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "6",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL436",
+    "name": "Lục giác đầu côn M12*25",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL437",
+    "name": "Lục giác đầu côn M12*40",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL438",
+    "name": "Lục giác đầu côn M12*50",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL439",
+    "name": "Lục giác đầu côn M14*30",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "7",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL440",
+    "name": "Lục giác đầu côn M14*50",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL441",
+    "name": "Lục giác đầu côn M16*35",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL443",
+    "name": "Ốc cấy ren M6*M8*10",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL444",
+    "name": "Ốc cấy ren M8*M10*10",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "8",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL445",
+    "name": "Ốc cấy ren M10*M12*20",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL446",
+    "name": "Bulong nở 3 cánh m12x100",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL447",
+    "name": "Bulong nở 3 cánh M10x80",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL448",
+    "name": "Bulong nở 3 cánh M20x200",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "9",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1233",
+    "name": "Dao băm tịnh (Máy tái chế)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1771",
+    "name": "Đèn báo đỏ phi 22",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-KH1126",
+    "name": "Phe ngoài phi 15 (phe trục)",
+    "rack": "KỆ P IN",
+    "level": "4",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
   }
 ]

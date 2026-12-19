@@ -277,7 +277,16 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U3",
     "bin": "6",
-    "binRow": "4"
+    "binRow": "4",
+    "extraLocations": [
+      {
+        "rack": "KỆ P IN",
+        "level": "4",
+        "bin": "10",
+        "binRow": "4",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-KH0863",
@@ -765,7 +774,16 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U2",
     "bin": "11",
-    "binRow": "1"
+    "binRow": "1",
+    "extraLocations": [
+      {
+        "rack": "KỆ P IN",
+        "level": "4",
+        "bin": "10",
+        "binRow": "3",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-KH1761",
@@ -789,7 +807,16 @@
     "rack": "KỆ U VẬT TƯ PHỤ",
     "level": "U2",
     "bin": "11",
-    "binRow": "3"
+    "binRow": "3",
+    "extraLocations": [
+      {
+        "rack": "KỆ P IN",
+        "level": "4",
+        "bin": "11",
+        "binRow": "1",
+        "face": "P"
+      }
+    ]
   },
   {
     "code": "09TBP-KH2763.1",
