@@ -1,0 +1,398 @@
+[
+  {
+    "code": "08CC0243",
+    "name": "Bàn ren M12 x 1.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0242",
+    "name": "Bàn ren M10 x 1.0",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0341",
+    "name": "Cân đồng hồ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0340",
+    "name": "Kéo cắt tôn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0245",
+    "name": "Bàn ren M16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0244",
+    "name": "Bàn ren M14",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0339",
+    "name": "Mặt nạ mài cắt đội đầu",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0338",
+    "name": "Súng bắn keo",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0247",
+    "name": "Béc cắt 1",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0246",
+    "name": "Bàn ren hệ inch Ø13-19G",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0337",
+    "name": "cưa sắt",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0336",
+    "name": "Tấm Kính trắng gắn mặt nạ hàn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0249",
+    "name": "Béc cắt 3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0248",
+    "name": "Béc cắt 2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0335",
+    "name": "Dụng cụ chống ồn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0334",
+    "name": "Hộp Quẹt Ga",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0251",
+    "name": "Béc hàn gió đá số 0 đến số 5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0250",
+    "name": "Béc cắt 4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0333",
+    "name": "Bàn chải",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0332",
+    "name": "Dũa hợp kim tam giác",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0253",
+    "name": "Lưỡi cưa sắt công nghiệp 350-25-1.25",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0252",
+    "name": "Lưỡi cưa sắt",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "10",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0331",
+    "name": "Dũa hợp kim dẹt bản 10mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0329",
+    "name": "Đồng hồ đo nước dân dụng",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0255",
+    "name": "Lưỡi cưa gỗ 350",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0254",
+    "name": "Lưỡi cưa gỗ 125",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0326",
+    "name": "Đồng hồ đo độ dày 7301",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0328",
+    "name": "Đồng hồ kiểm tra chất lượng bình ắc quy",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0257",
+    "name": "Lưỡi dao cắt hợp kim",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0256",
+    "name": "Lưỡi cắt gỗ 1 tấc",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0325",
+    "name": "Đồng hồ ampe kìm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0324",
+    "name": "Đồng hồ đo điện Kyoritsu 1009",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0259",
+    "name": "Ổ khóa trung",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0258",
+    "name": "Ổ khóa tủ nhỏ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0322",
+    "name": "Đồng hồ bấm giờ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0321",
+    "name": "Đồng hồ đo độ dày sợi trước lò ủ (AZMG-…)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0261",
+    "name": "Thước dây 2 mét",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0260",
+    "name": "Ổ khóa lớn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0319",
+    "name": "Bộ lã đóng đầu dẫn ống đồng",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0318",
+    "name": "Bộ đóng số 1->9",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0263",
+    "name": "Thước dây 7.5m",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0262",
+    "name": "Thước dây 5m",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0317",
+    "name": "Bộ khoét lỗ thạch cao",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0316",
+    "name": "Búa nhựa 2 đầu phi 50",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  }
+]

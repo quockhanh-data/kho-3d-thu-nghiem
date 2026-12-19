@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=pp4-complete-61';
+import {themKhayMo} from './ke-hang.js?v=qt1-first-62';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=pt1-complete-51';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qt1-first-62';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=pp4-complete-61';
+import {taoKeHang} from './ke-hang.js?v=qt1-first-62';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -466,7 +466,7 @@ rackRegistry[9].scale.y=1.45;smallRack.scale.y=1.20;
 // Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
 rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
 doubleBinsRacks.push(
-  rack(3.675,1.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11}),
+  rack(3.675,1.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,customQT:true}),
   rack(3.675,-2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customPT1:true,customPT2Right:true,customPT3Right:true,emptyPT4:true,customPP1First:true,customPP2:true,customPP3First:true,customPP4First:true}),
   rack(3.675,-5.50,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customOT1:true,customOT2Front:true,customOT3First:true,customOP1First:true,customOP2First:true,customOP3First:true,emptyO4:true}),
   rack(3.675,-8.95,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customNT1Right:true,emptyNP1Front:true,customNT2Wall:true,customNP2Front:true})
@@ -536,6 +536,15 @@ for(let i=0;i<8;i++)for(const row of [1,2]){
 for(let i=0;i<8;i++)for(const row of [1,2]){
  const location={level:1,column:13+i,row,face:'P'};
  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackN.add(part)}, {x:nt1Start+(i+.5)*nt1Pitch,base:.28+.57+.10+(2-row)*.225,width:nt1Pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
+}
+// QT1 nửa đầu: 11 cột, mỗi hộp có thể chứa nhiều mã.
+const rackQ=rackRegistry[12];
+{
+ const pitch=(nt1Start-.14-nt2FrontStart)/11;
+ for(let i=0;i<11;i++)for(const row of [1,2]){
+  const location={level:1,column:5+i,row,face:'T'};
+  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackQ.add(part)}, {x:nt2FrontStart+(i+.5)*pitch,base:.28+.57+.10+(2-row)*.225,width:pitch-.025,front:-.667,back:-.10,body:nt1Body,label:null});
+ }
 }
 // PT1: tám cột mỗi nửa, hai hộp mỗi cột.
 const rackP=rackRegistry[13];
@@ -1322,7 +1331,7 @@ function showItem(item){
     }else{
       toast(r.id==='A01'?'Chưa đủ vị trí: hãy nhập tầng 1–3, cột 1–13 và hộp 1–4.':'Chưa đủ vị trí của kệ nhỏ.');
     }
-  }else if(['B03','C04','E01','I01','X01','B07','L01','M01','C02','C03','KDD','KD1','KC1','KB1','N01','O01','P01'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[0,1,2,3,4,5]).includes(levelNumber(item.level))){
+  }else if(['B03','C04','E01','I01','X01','B07','L01','M01','C02','C03','KDD','KD1','KC1','KB1','N01','O01','P01','Q01'].includes(r.id)&&(r.id==='X01'?[1,1.5,2,3,4,5]:[0,1,2,3,4,5]).includes(levelNumber(item.level))){
     matchedBox=findPickBox(r,item);
     if(matchedBox){highlightMatchedBox(matchedBox);toast(`Đến ${locationText(item)}`)}
     else toast(`Chưa đủ thông tin tầng, cột hoặc hộp của kệ ${rackDisplay(r.id)}.`);
@@ -1380,7 +1389,7 @@ function updateBinCodeMarkers(){
       if(!pos||oldLabel||!width||!depth)continue;
       const key=binLocationKey(pos.level,pos.column,pos.row,pos.face);
       if(markers.has(key))continue;
-      const direction=pos.face? (['N01','O01','P01'].includes(rack.id)?(pos.face==='T'?-1:1):(pos.face==='P'?-1:1)) : negativeFront?-1:1;
+      const direction=pos.face? (['N01','O01','P01','Q01'].includes(rack.id)?(pos.face==='T'?-1:1):(pos.face==='P'?-1:1)) : negativeFront?-1:1;
       const marker=new THREE.Mesh(codeMarkerGeometry,codeMarkerMaterial);
       const y=height<=.04?part.position.y+.05:part.position.y-height/2+.06;
       marker.position.set(part.position.x,y,part.position.z+direction*(depth/2+.04));
@@ -1402,7 +1411,7 @@ function updateBinCodeMarkers(){
       if(!loc.bin||!loc.binRow||loc.level==null||loc.level==='')continue;
       const row=(id==='A01'||id==='X02')?5-Number(loc.binRow):
         id==='C04'&&level===4?loc.binRow:Number(loc.binRow);
-      const face=['B03','C02','C03','KD1','KC1','KB1','N01','O01','P01'].includes(id)?String(loc.face||'P').toUpperCase():'';
+      const face=['B03','C02','C03','KD1','KC1','KB1','N01','O01','P01','Q01'].includes(id)?String(loc.face||'P').toUpperCase():'';
       const marker=codeMarkersByRack.get(id)?.get(binLocationKey(level,Number(loc.bin),row,face));
       if(marker)marker.visible=true;
     }
@@ -1417,7 +1426,7 @@ function findPickBox(r,item){
   const col=Number(item.bin),level=levelNumber(item.level),row=level===4&&r.id==='C04'?item.binRow:Number(item.binRow);
   if(!col||!row||!Number.isFinite(level))return null;
   const modelRow=(r.id==='A01'||r.id==='X02')?5-row:row;
-  return r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===modelRow&&(!['B03','C02','C03','KD1','KC1','KB1','N01','O01','P01'].includes(r.id)||o.userData.location?.face===String(item.face||'P').toUpperCase()))||null;
+  return r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===modelRow&&(!['B03','C02','C03','KD1','KC1','KB1','N01','O01','P01','Q01'].includes(r.id)||o.userData.location?.face===String(item.face||'P').toUpperCase()))||null;
 }
 function addNumberedStop(n,point,color='#176b94',y=1.25,size=0.34){
   const c=document.createElement('canvas');c.width=128;c.height=128;const ctx=c.getContext('2d');
@@ -1933,7 +1942,7 @@ $('resetLocalData').onclick=()=>{
   toast('Đã khôi phục dữ liệu kho mặc định.');
 };
 
-khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,rackA:rackRegistry[3],smallRack,rackK,rackE,rackI,rackX,rackV,rackL,rackM,rackDD,rackD,rackC,rackB,rackG,rackF,rackN,rackO,rackP,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
+khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,rackA:rackRegistry[3],smallRack,rackK,rackE,rackI,rackX,rackV,rackL,rackM,rackDD,rackD,rackC,rackB,rackG,rackF,rackN,rackO,rackP,rackQ,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
 function animate(){
   requestAnimationFrame(animate);
