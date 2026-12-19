@@ -1241,5 +1241,37 @@
     "level": "U1",
     "bin": "12",
     "binRow": "4"
+  },
+  {
+    "code": "09TBP-KH1117",
+    "name": "Van nhựa PVC phi 42",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U1",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09TBP-KH1006",
+    "name": "Van nhựa PVC phi 49",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U1",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09TBP-KH0188",
+    "name": "Van nhựa PVC phi 60",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U1",
+    "bin": "13",
+    "binRow": "3"
+  },
+  {
+    "code": "09TBP-KH1118",
+    "name": "Van nhựa PVC phi 90",
+    "rack": "KỆ U VẬT TƯ PHỤ",
+    "level": "U1",
+    "bin": "13",
+    "binRow": "4"
   }
 ]
