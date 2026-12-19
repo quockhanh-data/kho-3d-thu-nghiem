@@ -1789,5 +1789,203 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.016",
+    "name": "Gối đỡ cuộn màng cụm xả trái (máy in REMAK) - phía có thắng khí",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.010",
+    "name": "Nắp bịt M25 ADPP0130 NUT COVER máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.019",
+    "name": "Lô in remak",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.009",
+    "name": "Vòng đệm chống xì ADPP0090 STOP RING máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.021",
+    "name": "Bạc lắp vòng bi lô in phi trong 45 x Ø51,92 x L80 - Máy in Remak",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.008",
+    "name": "Cà rá giảm ADPP0080 I/O CONNETCTOR máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.022",
+    "name": "Lô in dùng cho bước lặp 620mm Máy in Remak PX3",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.007",
+    "name": "Chén bi bơm màng trên ADPP0120 DOWN AGAINST BASE máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.023",
+    "name": "Bánh răng in bước lặp 620mm Máy in Remak PX3",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.006",
+    "name": "Bi bơm màng ADPP0100 (SK047) STEEL BALL máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.025",
+    "name": "Van solenoid thủy lực DG4V 3S 6C M-U-H5-60 (24VDC 30W K01/14)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.005",
+    "name": "Van khí cơ bơm màng SK VALVE REPAIR KIT (SK031-M1) máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.026",
+    "name": "Lô in phi 246.2 / BL810-máy in REMAX X3",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.004",
+    "name": "Màng bơm (ADPP0050) DIAPHRGAM máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.027",
+    "name": "Lô in phi 217.503 - bước lặp 720mm in REMAX",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "24",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.003",
+    "name": "Bơm màng SK-11\" 3/8\" INK PUMP - máy in FOR DAH (bơm mực)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.028",
+    "name": "Bánh răng in Z72",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "25",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.002SC",
+    "name": "Trục airshaf 8 icnh cụm xả máy in FOR DAH (sửa chữa)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.029",
+    "name": "Lô in phi 176.42 mm - bước lặp 590mm IN REMAX",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "26",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN04.001",
+    "name": "Trục airshaf 8 icnh cụm xả mành máy in FOR DAH",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "26",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.030",
+    "name": "Bánh răng in Z59",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "27",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-IN3.031SC",
+    "name": "Motor 3 pha 1.1KW (tay cấp cuộn chờ)",
+    "rack": "KỆ P IN",
+    "level": "3",
+    "bin": "27",
+    "binRow": "2",
+    "face": "P"
   }
 ]
