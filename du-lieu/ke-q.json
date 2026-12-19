@@ -1906,5 +1906,194 @@
     "bin": "16",
     "binRow": "1",
     "face": "T"
+  },
+  {
+    "code": "09S011",
+    "name": "Sin O-RING IND13.95 x D2.62 (ATOR-01089)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S037",
+    "name": "Sin chịu nhiệt IND52*D3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S010",
+    "name": "Sin 16*21",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S038",
+    "name": "Sin O-RING IND53xD3 ATOR-01159",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S009",
+    "name": "Sin 15*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S039",
+    "name": "Sin phi 53*4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S008",
+    "name": "Sin 14*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S040",
+    "name": "Sin ATOR-01153 - O-RING IND54 X D3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S007",
+    "name": "Sin phi 12*1mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S041",
+    "name": "Sin chịu nhiệt godet tạo sợi (O-RING IND55 X D3) ATOR-01133",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S006",
+    "name": "Sin IND13 x D2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S005",
+    "name": "Sin 15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S043",
+    "name": "Sin phi 55*3.1 (Sin 3.1 N90 55*3.1)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S004",
+    "name": "Sin IND8 x D2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "24",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S044",
+    "name": "Sin IND58 X D2,5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "24",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S003",
+    "name": "Sin phi 6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "25",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S045",
+    "name": "Sin phi 65*1.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "25",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S002",
+    "name": "Sin IND4 x D1",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "26",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S046",
+    "name": "Sin IND65 x D4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "26",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "09S001",
+    "name": "Sin IND3 x D2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "27",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "09S047",
+    "name": "Sin IND80 x D4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "27",
+    "binRow": "2",
+    "face": "T"
   }
 ]
