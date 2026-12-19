@@ -1003,7 +1003,7 @@
     "name": "Lô cao su vớt mực phi 96xL1880 máy in nẹp",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "8",
+    "bin": "9",
     "binRow": "1",
     "face": "T"
   },
@@ -1012,7 +1012,7 @@
     "name": "Dao 5 cạnh chia cuộn 63x40x0.53mm",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "8",
+    "bin": "9",
     "binRow": "1",
     "face": "T"
   },
@@ -1039,7 +1039,7 @@
     "name": "Bánh răng máy chia cuộn Z32 - M5",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "9",
+    "bin": "10",
     "binRow": "1",
     "face": "T"
   },
@@ -1048,7 +1048,7 @@
     "name": "Bánh răng máy chia cuộn Z20 - M5",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "9",
+    "bin": "10",
     "binRow": "1",
     "face": "T"
   },
@@ -1075,7 +1075,7 @@
     "name": "Motor hộp giảm tốc 2,2kw tỷ số truyền 1/8",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "10",
+    "bin": "11",
     "binRow": "1",
     "face": "T"
   },
@@ -1084,7 +1084,7 @@
     "name": "Dây đai treo thắng cơ (máy chia cuộn starlinger X3) 300x2000x3ly",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "10",
+    "bin": "11",
     "binRow": "1",
     "face": "T"
   },
@@ -1111,7 +1111,7 @@
     "name": "Bánh răng máy chia cuộn mành (máy cũ) Z21",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "11",
+    "bin": "12",
     "binRow": "1",
     "face": "T"
   },
@@ -1120,7 +1120,7 @@
     "name": "Bánh răng máy chia cuộn mành (máy cũ) Z32",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "11",
+    "bin": "12",
     "binRow": "1",
     "face": "T"
   },
@@ -1147,7 +1147,7 @@
     "name": "Dây đai răng (slitech 700) HTD-TOOTHED BELT 8M-30 X 776 - AARZ-01401",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "12",
+    "bin": "13",
     "binRow": "1",
     "face": "T"
   },
@@ -1156,7 +1156,7 @@
     "name": "Bánh răng máy cắt nẹp Z39, modun 2,5",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "12",
+    "bin": "13",
     "binRow": "1",
     "face": "T"
   },
@@ -1183,7 +1183,7 @@
     "name": "Dao chia cuộn",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "13",
+    "bin": "14",
     "binRow": "1",
     "face": "T"
   },
@@ -1192,7 +1192,7 @@
     "name": "Ruột cao su Air shaft\", máy chia cuộn, phi 178*phi 197*2000 (Ống cao su giữ cuộn-PX3)-độ cứng 50-55",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "13",
+    "bin": "14",
     "binRow": "1",
     "face": "T"
   },
@@ -1219,7 +1219,7 @@
     "name": "Ruột cao su Air shaft 3\", máy chia cuộn 1.1, phi 35*phi 45*1200",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "14",
+    "bin": "15",
     "binRow": "1",
     "face": "T"
   },
@@ -1228,7 +1228,7 @@
     "name": "Dây mồi luồn ống điện",
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
-    "bin": "14",
+    "bin": "15",
     "binRow": "1",
     "face": "T"
   },
@@ -1247,6 +1247,438 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "level": "2",
     "bin": "15",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0436",
+    "name": "Con đội 2 tấn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0434",
+    "name": "Mũi khoan bê tông phi 22*300 mũi gài",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0373",
+    "name": "Ổ quay công nghiệp",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0372",
+    "name": "Xẻng",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0433",
+    "name": "Kìm bấm cos ghim lỗ vuông",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0432",
+    "name": "Mũi khoan bê tông phi 20 x 250 (gài)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0375",
+    "name": "Ki hốt rác",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0374",
+    "name": "Xà beng",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0430",
+    "name": "Đồng hồ báo áp suất nước 15 kg/cm2 psi (pccc)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0428",
+    "name": "Đầu Dao phay CNC 80R6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0376",
+    "name": "Cáp kết nối cài đặt biến tần lenze - USB Module Eg4AZCUS",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0377",
+    "name": "Nón BHLĐ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0426",
+    "name": "Vỏ áo kẹp mũi khoan, phay C32-6H8-U",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0423",
+    "name": "Bút thử corona",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0379",
+    "name": "Ổ cắm công nghiệp 3 lỗ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0378",
+    "name": "Vít Tule",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0422",
+    "name": "Cảo 2 chấu TUOSEN 10inch",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0421",
+    "name": "Cảo 2 chấu TUOSEN 8inch",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0381",
+    "name": "Bơm mỡ bằng tay (dùng cho tuýp, ống mỡ)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0380",
+    "name": "Cây cáp 8ly x 3met (có bọc vỏ nhựa) vệ sinh chiller",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0420",
+    "name": "kính lúp điện tử Model No.: W2 1000X",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0418",
+    "name": "Dao trong cắt ống giấy phi 200",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "21",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0384",
+    "name": "Bao tay cao su",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0383",
+    "name": "Dây đôi dẫn khí hàn gió đá 6.3-8mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "21",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0417",
+    "name": "Máy mài pin máy cắt cầm tay",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0416",
+    "name": "Vam mở lọc tách nhớt máy nén khí kobelco",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "22",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0387",
+    "name": "Con lăn sơn dầu",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0385",
+    "name": "Bao tay len",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "22",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0415",
+    "name": "Than máy mài GWS 125CI (bosch)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0414",
+    "name": "Rotor máy mài GWS 125CI (bosch)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "23",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0389",
+    "name": "Cây tầm vông",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0388",
+    "name": "Con lăn sơn nước",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "23",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0412",
+    "name": "Giấy nhám vải 120",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "24",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0410",
+    "name": "Đầu cần hoạt động bằng điện (K-SP4M N-C3MR -50-N -3-A5)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "24",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0391",
+    "name": "Cọ sơn 4 phân",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "24",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0390",
+    "name": "Cọ sơn 10cm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "24",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0408",
+    "name": "Tô vít lớn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "25",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0407",
+    "name": "Đầu gắn mũi khoan tay",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "25",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0393",
+    "name": "cọ đồng (bàn chải đồng) BRAZEN WIRE - HAND BRUSH 2-DOUBLE ROW, DM 2MM-ATBU-01005 (TBU-1005)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "25",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0392",
+    "name": "Cọ viết",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "25",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0406",
+    "name": "Đầu tuýp 17",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "26",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0400",
+    "name": "Cán dao tiện ren trong SNR0016Q16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "26",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0395",
+    "name": "Cán dao tiện nhỏ phi 12 S12M-SCLCR06",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "26",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0394",
+    "name": "Kìm rút rive",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "26",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0399",
+    "name": "Cán dao tiện ren ngoài SER2020K16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "27",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0398",
+    "name": "Cán dao tiện lỗ phi 16 S12M-SCLCR06",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "27",
+    "binRow": "1",
+    "face": "T"
+  },
+  {
+    "code": "08CC0397",
+    "name": "Mũi dao tiện ren CNC 16ER AG60 DESKA",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "27",
+    "binRow": "2",
+    "face": "T"
+  },
+  {
+    "code": "08CC0396",
+    "name": "Mũi dao phay ngón phi 27",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "27",
     "binRow": "2",
     "face": "T"
   }
