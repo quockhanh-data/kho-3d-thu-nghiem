@@ -2944,5 +2944,401 @@
     "bin": "15",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "08CC0177",
+    "name": "Mũi taro ngược (dùng lấy ốc gãy)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0176",
+    "name": "Taro M20 x 1.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0179",
+    "name": "Mũi taro hệ inch 10 - 28G",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0178",
+    "name": "Taro hệ inch Φ13-19G",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0181",
+    "name": "Mũi taro hệ inch 21 - 14G 7/16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0180",
+    "name": "Mũi taro hệ inch 17 - 19G",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0183",
+    "name": "Mũi dao tiện lỗ CNC CCM T09T304",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0182",
+    "name": "Mũi dao tiện hợp kim",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0185",
+    "name": "Mũi dao tiện ren mịn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0184",
+    "name": "Mũi dao tiện cắt",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0187",
+    "name": "Mũi dao tiện ren ngoài hệ mét",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0186",
+    "name": "Mũi dao tiện ren trong hệ mét",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0189",
+    "name": "Mũi dao tiện ren ngoài hệ inch",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0188",
+    "name": "Mũi dao tiện ren trong hệ inch",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0191",
+    "name": "Mũi dao tiện ren trong hệ inch",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0190",
+    "name": "Mũi dao tiện ren trong hệ mét",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0193",
+    "name": "Mũi dao tiện CNC D11. DCMT11T304LF6018",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0192",
+    "name": "Mũi dao tiện CNC RPMT1204-JS",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0195",
+    "name": "Mũi dao phay phi 12",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0194",
+    "name": "Mũi dao phay phi 14",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0197",
+    "name": "Mũi dao phay phi 8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "26",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0196",
+    "name": "Mũi dao phay phi 10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "26",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0199",
+    "name": "Mũi dao phay 16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "27",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0198",
+    "name": "Mũi dao phay phi 6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "27",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0219",
+    "name": "Cán dao tiện ren trong",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0218",
+    "name": "Cán dao tiện lỗ CNC S25R-MTQNR/L16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0217",
+    "name": "Dao lăn nhám chéo",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0216",
+    "name": "Lưỡi dao tiện hợp kim (mảnh hợp kim hàn)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0215",
+    "name": "Lưỡi dao tiện đứt",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0214",
+    "name": "Mũi dao xọc then 14mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0213",
+    "name": "Mũi dao xọc then 12mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0212",
+    "name": "Mũi dao xọc then 10mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0211",
+    "name": "Mũi dao xọc then 8mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0210",
+    "name": "Mũi dao xọc then 6mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0209",
+    "name": "Mũi dao xọc then 5mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0208",
+    "name": "Mũi dao xọc then 4mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0207",
+    "name": "Mũi dao phay CNC",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0206",
+    "name": "Mũi dao phay phi 22",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0205",
+    "name": "Mũi dao phay ngón phi 12",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0204",
+    "name": "Mũi dao phay ngón phi 10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0203",
+    "name": "Mũi dao phay ngón phi 8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0202",
+    "name": "Mũi dao phay ngón phi 14",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0201",
+    "name": "Mũi dao phay ngón phi 6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0200",
+    "name": "Mũi dao phay ngón phi 5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
   }
 ]
