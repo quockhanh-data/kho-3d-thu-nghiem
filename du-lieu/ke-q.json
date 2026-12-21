@@ -2102,8 +2102,8 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "",
-    "binRow": ""
+    "bin": "9",
+    "binRow": "1"
   },
   {
     "code": "09S068",
@@ -2111,8 +2111,8 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "",
-    "binRow": ""
+    "bin": "6",
+    "binRow": "1"
   },
   {
     "code": "09S069",
@@ -2120,8 +2120,8 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "",
-    "binRow": ""
+    "bin": "5",
+    "binRow": "1"
   },
   {
     "code": "09S082",
@@ -2129,7 +2129,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "17",
+    "bin": "15",
     "binRow": "2"
   },
   {
@@ -2138,7 +2138,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "18",
+    "bin": "16",
     "binRow": "1"
   },
   {
@@ -2147,7 +2147,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "18",
+    "bin": "16",
     "binRow": "2"
   },
   {
@@ -2156,7 +2156,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "19",
+    "bin": "17",
     "binRow": "1"
   },
   {
@@ -2165,7 +2165,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "19",
+    "bin": "17",
     "binRow": "2"
   },
   {
@@ -2174,7 +2174,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "20",
+    "bin": "18",
     "binRow": "2"
   },
   {
@@ -2183,7 +2183,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "21",
+    "bin": "19",
     "binRow": "1"
   },
   {
@@ -2192,7 +2192,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "21",
+    "bin": "19",
     "binRow": "2"
   },
   {
@@ -2201,7 +2201,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "22",
+    "bin": "20",
     "binRow": "2"
   },
   {
@@ -2210,7 +2210,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "23",
+    "bin": "21",
     "binRow": "1"
   },
   {
@@ -2219,7 +2219,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "23",
+    "bin": "21",
     "binRow": "2"
   },
   {
@@ -2228,7 +2228,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "24",
+    "bin": "22",
     "binRow": "1"
   },
   {
@@ -2237,7 +2237,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "24",
+    "bin": "22",
     "binRow": "2"
   },
   {
@@ -2246,7 +2246,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "25",
+    "bin": "23",
     "binRow": "2"
   },
   {
@@ -2255,7 +2255,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "26",
+    "bin": "24",
     "binRow": "1"
   },
   {
@@ -2264,7 +2264,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "26",
+    "bin": "24",
     "binRow": "2"
   },
   {
@@ -2273,7 +2273,7 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "27",
+    "bin": "25",
     "binRow": "1"
   },
   {
@@ -2282,8 +2282,8 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "",
-    "binRow": ""
+    "bin": "25",
+    "binRow": "2"
   },
   {
     "code": "09SO099",
@@ -2291,8 +2291,8 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "",
-    "binRow": ""
+    "bin": "26",
+    "binRow": "2"
   },
   {
     "code": "09SO096",
@@ -2300,7 +2300,160 @@
     "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
     "face": "T",
     "level": "4",
-    "bin": "",
-    "binRow": ""
+    "bin": "26",
+    "binRow": "2"
+  },
+  {
+    "code": "09S072",
+    "name": "09S072",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2"
+  },
+  {
+    "code": "09S073",
+    "name": "09S073",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2"
+  },
+  {
+    "code": "09S067",
+    "name": "Sin BGRN-OG-100 KOBELCO",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1"
+  },
+  {
+    "code": "09S074",
+    "name": "09S074",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2"
+  },
+  {
+    "code": "09S066",
+    "name": "09S066",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1"
+  },
+  {
+    "code": "09S076",
+    "name": "09S076",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2"
+  },
+  {
+    "code": "09S077",
+    "name": "09S077",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "10",
+    "binRow": "2"
+  },
+  {
+    "code": "09S078",
+    "name": "09S078",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "11",
+    "binRow": "2"
+  },
+  {
+    "code": "09S062",
+    "name": "09S062",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1"
+  },
+  {
+    "code": "09S079",
+    "name": "09S079",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "12",
+    "binRow": "2"
+  },
+  {
+    "code": "09S061",
+    "name": "09S061",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1"
+  },
+  {
+    "code": "09S080",
+    "name": "09S080",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "13",
+    "binRow": "2"
+  },
+  {
+    "code": "09S060",
+    "name": "09S060",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1"
+  },
+  {
+    "code": "09S059",
+    "name": "Sin 170*164*3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1"
+  },
+  {
+    "code": "09S054",
+    "name": "Sin 126*120*3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "20",
+    "binRow": "1"
+  },
+  {
+    "code": "09S051",
+    "name": "Sin 106*100*3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "23",
+    "binRow": "1"
+  },
+  {
+    "code": "09SO095",
+    "name": "Rong silicon - comb profile",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "25",
+    "binRow": "2"
   }
 ]

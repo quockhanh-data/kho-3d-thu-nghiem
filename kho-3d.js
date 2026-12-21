@@ -594,11 +594,19 @@ const rackQ=rackRegistry[12];
   themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackQ.add(part)}, {x:nt1Start+(i+.5)*pitch,base:.28+3*.57+.10+(2-row)*.225,width:pitch-.025,front:-.667,back:-.10,body:nt1Body,label:null});
  }
 }
+// QT4: nửa đầu có 10 cột, mỗi cột hai hộp.
+{
+ const pitch=(nt1Start-.14-nt2FrontStart)/10;
+ for(let i=0;i<10;i++)for(const row of [1,2]){
+  const location={level:4,column:5+i,row,face:'T'};
+  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackQ.add(part)}, {x:nt2FrontStart+(i+.5)*pitch,base:.28+4*.57+.10+(2-row)*.225,width:pitch-.025,front:-.667,back:-.10,body:nt1Body,label:null});
+ }
+}
 // QT4: nửa từ giữa kệ đến tường, 12 cột hai hộp.
 {
  const pitch=(8.05/2-.15-nt1Start)/12;
  for(let i=0;i<12;i++)for(const row of [1,2]){
-  const location={level:4,column:17+i,row,face:'T'};
+  const location={level:4,column:15+i,row,face:'T'};
   themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackQ.add(part)}, {x:nt1Start+(i+.5)*pitch,base:.28+4*.57+.10+(2-row)*.225,width:pitch-.025,front:-.667,back:-.10,body:nt1Body,label:null});
  }
 }
