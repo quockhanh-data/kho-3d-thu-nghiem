@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=qp4-drawers-78';
+import {themKhayMo} from './ke-hang.js?v=qp4-first-79';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qp4-drawers-78';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qp4-first-79';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=qp4-drawers-78';
+import {taoKeHang} from './ke-hang.js?v=qp4-first-79';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -595,8 +595,8 @@ const rackQ=rackRegistry[12];
   }
 }
 // QP4: hộp ngăn kéo màu, bố trí tạm theo hai nửa kệ.
-for(const [start,count,columnStart,end] of [[nt2FrontStart,7,5,nt1Start-.14],[nt1Start,9,12,8.05/2-.15]]) {
- const pitch=(end-start)/count, colors=['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'];
+for(const [start,count,columnStart,end] of [[nt2FrontStart,9,5,nt1Start-.14],[nt1Start,9,14,8.05/2-.15]]) {
+ const pitch=(end-start)/count, colors=columnStart===5?['#d4b2b4','#d4b2b4','#d4b2b4','#a6c7bd','#b8bcb6','#b8bcb6','#a9c7d0','#a6c7bd','#a6c7bd']:['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'];
  for(let i=0;i<count;i++)for(let row=1;row<=4;row++){
   const x=start+(i+.5)*pitch,y=.28+4*.57+.115+(4-row)*.105,color=mat(colors[i%colors.length]);
   const box=new THREE.Mesh(new THREE.BoxGeometry(pitch-.025,.10,.56),row===1?color:drawerWhite);

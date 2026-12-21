@@ -4366,5 +4366,329 @@
     "bin": "23",
     "binRow": "1",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BL346",
+    "name": "Ty ren M8 x 2000mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL347",
+    "name": "Ty ren M10 x 2000mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL348",
+    "name": "Ty ren M12 x 1000mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "5",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL349",
+    "name": "Ty ren M14x1000",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "5",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL350",
+    "name": "Ty ren M16 x 1000mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL351",
+    "name": "Ty ren Inox M16*1000",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL352",
+    "name": "Ty ren M20*1000",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "6",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL355",
+    "name": "Vít M2*7",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "6",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL356",
+    "name": "Vít M3*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL357",
+    "name": "Vít M4*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL358",
+    "name": "Vít M5*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "7",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL359",
+    "name": "Vít côn M3*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "7",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL360",
+    "name": "Vít dù 10ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL361",
+    "name": "Vít bắn tôn 16mm đầu dù",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL362",
+    "name": "Vít bắn tôn 2,5 P đầu dù",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "8",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL363",
+    "name": "Vít laphong inox 3 phân",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "8",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL364",
+    "name": "Vít côn (col,lá) bắn tôn 20ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL365",
+    "name": "Vít bắn tôn 2.5mm (đầu bu long 8mm)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL366",
+    "name": "Vít bắn tôn (tol) 50mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "9",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL367",
+    "name": "Vít bắn tôn 6cm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "9",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL368",
+    "name": "Vít bắn tôn 7cm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL369",
+    "name": "Vít bắn tôn 8*30",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL371",
+    "name": "Đinh vít 4 phân",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "10",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL372",
+    "name": "Vít bắn gỗ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "10",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL373",
+    "name": "Vít chữ L 10phân",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL380",
+    "name": "Tắc kê nhựa 8 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL381",
+    "name": "Tắc kê đạn 8*40",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "11",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL382",
+    "name": "Tắc kê sắt 8 x 80",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "11",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL383",
+    "name": "Tắc kê 10 phân",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL384",
+    "name": "Tắc kê đạn M10*50",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL385",
+    "name": "Tắc kê thép M10*60",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "12",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL386",
+    "name": "Tắc kê đạn 12 x 60",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "12",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL387",
+    "name": "Tắc kê 12*80",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL388",
+    "name": "Tắc kê đạn 14*60",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL389",
+    "name": "Tắc kê 14*120",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "13",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL391",
+    "name": "Lục giác đầu dù M4*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "13",
+    "binRow": "4",
+    "face": "P"
   }
 ]
