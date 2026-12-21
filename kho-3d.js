@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=qp4-complete-80';
+import {themKhayMo} from './ke-hang.js?v=rack-r-two-81';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qp4-complete-80';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-two-81';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=qp4-complete-80';
+import {taoKeHang} from './ke-hang.js?v=rack-r-two-81';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -464,7 +464,16 @@ taoHopKeNho({THREE,smallRack,mat,steel,beam,dark});
 rackRegistry[9].scale.y=1.45;smallRack.scale.y=1.20;
 
 // Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
-rack(4.30,4.65,6.8,1.05,'x',10,{style:'simpleBins',roof:true});
+// Kệ R gồm hai khung liền nhau; khung ngoài 6 tầng, khung trong 7 tầng, cùng chiều cao.
+const rackR=rack(4.30,4.65,6.8,1.05,'x',10,{style:'frame',levels:0,roof:false,rail:false});
+const rackRParts=[];
+for(const [x,levels] of [[1.70,6],[-1.70,7]]){
+ const g=new THREE.Group(),width=3.34,height=3.15,depth=1.05;
+ for(const xx of [-width/2,width/2])for(const z of [-depth/2,depth/2]){const post=new THREE.Mesh(new THREE.BoxGeometry(.075,height,.075),steel);post.position.set(xx,height/2,z);g.add(post)}
+ for(let i=0;i<=levels;i++){const shelf=new THREE.Mesh(new THREE.BoxGeometry(width,.065,depth),dark);shelf.position.set(0,.05+i*(height-.10)/levels,0);g.add(shelf)}
+ g.position.x=x;g.userData={len:width,depth};rackR.add(g);rackRParts.push({group:g,levels});
+}
+
 doubleBinsRacks.push(
   rack(3.675,1.40,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,customQT:true}),
   rack(3.675,-2.05,8.05,1.45,'x',14,{style:'doubleBins',leftCols:12,rightCols:11,emptyGround:true,customPT1:true,customPT2Right:true,customPT3Right:true,emptyPT4:true,customPP1First:true,customPP2:true,customPP3First:true,customPP4First:true}),
@@ -843,7 +852,8 @@ function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1,st
     group.add(label);
   }
 }
-for(const [index,letter,levels,base,step,face,start] of [[0,'U',6,.28,.57,1,0],[1,'S',6,.28,.57,1,0],[2,'T',6,.28,.57,-1,0],[7,'Đ',6,.28,.57,1,0],[8,'V',6,.28,.57,1,0],[11,'R',6,.28,.57,-1,0],[16,'M',6,.28,.57,-1,0],[17,'L',6,.28,.57,-1,0],[21,'K',6,.28,.57,-1,0],[22,'E',6,.28,.57,-1,0],[23,'I',6,.28,.57,1,0]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face,start);
+for(const [index,letter,levels,base,step,face,start] of [[0,'U',6,.28,.57,1,0],[1,'S',6,.28,.57,1,0],[2,'T',6,.28,.57,-1,0],[7,'Đ',6,.28,.57,1,0],[8,'V',6,.28,.57,1,0],[16,'M',6,.28,.57,-1,0],[17,'L',6,.28,.57,-1,0],[21,'K',6,.28,.57,-1,0],[22,'E',6,.28,.57,-1,0],[23,'I',6,.28,.57,1,0]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face,start);
+for(const part of rackRParts)addWallRackLevelLabels(part.group,'R',part.levels,.05,(3.15-.10)/part.levels,-1,1);
 // Kệ X có một tầng chưa dán nhãn giữa X1 và X2.
 for(const [i,n] of [[0,0],[1,1],[3,2],[4,3],[5,4],[6,5]]){addWallRackLevelLabels(rackX,'X',1,.18+i*.42,.42,1,n)}
 // Nhãn tầng hai mặt trái/phải cho các kệ lấy hàng hai bên: <TênKệ>Tx (trái) và <TênKệ>Px (phải).
