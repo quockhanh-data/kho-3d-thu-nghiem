@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r-height-85';
+import {themKhayMo} from './ke-hang.js?v=rack-r-end-panel-86';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-height-85';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-end-panel-86';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r-height-85';
+import {taoKeHang} from './ke-hang.js?v=rack-r-end-panel-86';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -473,6 +473,15 @@ for(const [x,levels,columns] of [[1.77,6,5],[-1.77,7,6]]){
  for(const xx of [-width/2,width/2])for(const z of [-depth/2,depth/2]){const post=new THREE.Mesh(new THREE.BoxGeometry(.075,height,.075),frameColor);post.position.set(xx,height/2,z);g.add(post)}
  for(let i=0;i<=levels;i++){const shelf=new THREE.Mesh(new THREE.BoxGeometry(width,.065,depth),dark);shelf.position.set(0,.05+i*(height-.10)/levels,0);g.add(shelf)}
  for(let i=1;i<columns;i++){const divider=new THREE.Mesh(new THREE.BoxGeometry(.035,height-.10,depth),dark);divider.position.set(-width/2+i*width/columns,height/2,0);g.add(divider)}
+ if(x>0){
+  const panel=new THREE.Mesh(new THREE.BoxGeometry(.035,height-.12,depth-.08),mat('#bfc0b7'));
+  panel.position.set(width/2-.035,height/2,0);g.add(panel);
+  const c=document.createElement('canvas');c.width=512;c.height=280;const ctx=c.getContext('2d');
+  ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,512,280);ctx.fillStyle='#394044';ctx.textAlign='center';ctx.font='bold 90px system-ui';ctx.fillText('KỆ R',256,115);ctx.font='bold 58px system-ui';ctx.fillText('DÂY ĐAI',256,205);
+  const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
+  const sign=new THREE.Mesh(new THREE.PlaneGeometry(.54,.30),new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide}));sign.rotation.y=Math.PI/2;sign.position.set(width/2-.012,height*.56,0);g.add(sign);
+ }
+
  g.position.x=x;g.userData={len:width,depth};rackR.add(g);rackRParts.push({group:g,levels,columns,section:x>0?'ngoài':'trong'});
 }
 
