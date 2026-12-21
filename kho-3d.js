@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r0-inside-89';
+import {themKhayMo} from './ke-hang.js?v=mobile-recovery-90';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -7,20 +7,23 @@ import {taoHopHP4} from './mo-hinh-ke/ke-h.js?v=2';
 import {taoHopGP1,taoHopGP2,taoHopGP3,taoHopGT1,taoHopGT2,taoHopGT3} from './mo-hinh-ke/ke-g.js?v=12';
 import {taoHopKeL} from './mo-hinh-ke/ke-l.js?v=6';
 import {taoHopKeV} from './mo-hinh-ke/ke-v.js?v=v4-nua-dau';
-import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u1-gray-2';
+import {taoHopKeU} from './mo-hinh-ke/ke-u.js?v=u1-gray-center-3';
 import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r0-inside-89';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=mobile-recovery-90';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r0-inside-89';
+import {taoKeHang} from './ke-hang.js?v=mobile-recovery-90';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
 const canvas=document.querySelector('#view'),scene=new THREE.Scene();scene.background=new THREE.Color('#eef2f5');scene.fog=new THREE.Fog('#eef2f5',45,95);
 const camera=new THREE.PerspectiveCamera(42,innerWidth/Math.max(1,innerHeight-54),.1,150);camera.position.set(20,24,28);
-const mobileGraphics=matchMedia('(pointer: coarse)').matches;const renderer=new THREE.WebGLRenderer({canvas,antialias:!mobileGraphics});renderer.setPixelRatio(Math.min(devicePixelRatio,mobileGraphics?1.25:2));renderer.shadowMap.enabled=!mobileGraphics;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
+const mobileGraphics=matchMedia('(pointer: coarse)').matches;const renderer=new THREE.WebGLRenderer({canvas,antialias:!mobileGraphics});renderer.setPixelRatio(Math.min(devicePixelRatio,mobileGraphics?1:2));renderer.shadowMap.enabled=!mobileGraphics;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.06;
+const viewStatus=document.getElementById('viewStatus');
+canvas.addEventListener('webglcontextlost',event=>{event.preventDefault();if(viewStatus){viewStatus.hidden=false;viewStatus.textContent='Mô hình đang khôi phục hiển thị…'}});
+canvas.addEventListener('webglcontextrestored',()=>{resize();if(viewStatus)viewStatus.hidden=true});
 const controls=new OrbitControls(camera,renderer.domElement);controls.target.set(0,0,0);controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.49;controls.enablePan=true;controls.screenSpacePanning=true;controls.minDistance=1.5;controls.maxDistance=85;controls.zoomToCursor=true;controls.mouseButtons.LEFT=THREE.MOUSE.ROTATE;controls.mouseButtons.RIGHT=THREE.MOUSE.PAN;controls.rotateSpeed=1.2;controls.touches.ONE=THREE.TOUCH.ROTATE;controls.touches.TWO=THREE.TOUCH.DOLLY_PAN;
 scene.add(new THREE.HemisphereLight(0xffffff,0x87937f,2));const sun=new THREE.DirectionalLight(0xffffff,2.2);sun.position.set(-10,22,10);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);scene.add(sun);
 function createFloorPixelTexture(){
@@ -2146,6 +2149,7 @@ function animate(){
   updateCameraFlight();
   controls.update();
   renderer.render(scene,camera);
+  if(viewStatus&&!renderer.getContext().isContextLost())viewStatus.hidden=true;
 }
 
 animate();
