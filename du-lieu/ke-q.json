@@ -2095,5 +2095,32 @@
     "bin": "27",
     "binRow": "2",
     "face": "T"
+  },
+  {
+    "code": "09S065",
+    "name": "Sin rắc co phi 49",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S068",
+    "name": "Sin đệm lắp tách lọc khí KOBELCO SEAL",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S069",
+    "name": "Sin ORING P-GA02-570 máy nén khí",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
   }
 ]
