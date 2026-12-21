@@ -4690,5 +4690,329 @@
     "bin": "13",
     "binRow": "4",
     "face": "P"
+  },
+  {
+    "code": "09TBP-BL392",
+    "name": "Lục giác đầu dù M4*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL393",
+    "name": "Lục giác đầu dù M5*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL394",
+    "name": "Lục giác đầu dù M5*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "14",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL395",
+    "name": "Lục giác đầu dù M5*30",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "14",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL396",
+    "name": "Lục giác đầu dù M5*40",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL397",
+    "name": "Lục giác đầu dù M6*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL398",
+    "name": "Lục giác đầu dù M6*30",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "15",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL399",
+    "name": "Lục giác đầu dù M6*50",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "15",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL400",
+    "name": "Lục giác đầu dù M8*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL401",
+    "name": "Lục giác đầu dù M8*45",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL402",
+    "name": "Lục giác đầu dù M8*50",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "16",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL403",
+    "name": "Lục giác đầu dù M8*55",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "16",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL404",
+    "name": "Lục giác đầu dù M10*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL405",
+    "name": "Lục giác đầu dù M10*30",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL406",
+    "name": "Lục giác đầu dù M10*40",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "17",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL407",
+    "name": "Lục giác đầu dù M12*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "17",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL408",
+    "name": "Lục giác đầu dù M12*30",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL410",
+    "name": "Lục giác đầu côn M4*10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL411",
+    "name": "Lục giác đầu côn (lá) M4*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "18",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL412",
+    "name": "Lục giác đầu côn M5*10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "18",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL413",
+    "name": "Lục giác đầu côn M5*12",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL414",
+    "name": "Lục giác đầu côn M5*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL415",
+    "name": "Lục giác đầu côn M5*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "19",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL416",
+    "name": "Lục giác đầu côn M6*12",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "19",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL416.1",
+    "name": "Lục giác đầu côn M6*10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL417",
+    "name": "Lục giác đầu côn M6*15",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL418",
+    "name": "Lục giác đầu côn M6*20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "20",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL419",
+    "name": "Lục giác đầu côn M6*45",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "20",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL420",
+    "name": "Lục giác đầu côn M6*50",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL421",
+    "name": "Lục giác đầu côn M6*60",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL422",
+    "name": "Lục giác đầu côn M8*10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "21",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL423",
+    "name": "Lục giác đầu côn M8*30",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "21",
+    "binRow": "4",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL424",
+    "name": "Lục giác đầu côn M8*45",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL425",
+    "name": "Lục giác đầu côn M8*50",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL426",
+    "name": "Lục giác đầu côn M8*55",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "22",
+    "binRow": "3",
+    "face": "P"
+  },
+  {
+    "code": "09TBP-BL427",
+    "name": "Lục giác đầu côn M8 (chưa rõ kích thước)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "4",
+    "bin": "22",
+    "binRow": "4",
+    "face": "P"
   }
 ]
