@@ -3340,5 +3340,329 @@
     "bin": "25",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "08CC0065",
+    "name": "Kìm phe trong",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0153",
+    "name": "Mũi khoan bê tông 18ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0152",
+    "name": "Mũi khoan bê tông 16ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0066",
+    "name": "Kìm mỏ quạ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0151",
+    "name": "Mũi khoan bê tông gài 14ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0149",
+    "name": "Mũi khoan bê tông gài phi 12x350",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0067",
+    "name": "Kìm hàn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0147",
+    "name": "Mũi khoan bê tông 12 x 200mm (mũi gài)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0146",
+    "name": "Mũi khoan bê tông 10 x 200mm (mũi gài)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0068",
+    "name": "Kìm cắt ống PVC",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0145",
+    "name": "Mũi khoan bê tông 10 mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0143",
+    "name": "Mũi khoan bê tông 8 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0069",
+    "name": "Mỏ lết 10\"",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0141",
+    "name": "Mũi khoan bước (khoan tháp) khoét lỗ 4-32mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0140",
+    "name": "Mũi khoan phi 32 côn số 4 (MT4)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0070",
+    "name": "Mỏ lết 12 (300mm)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0139",
+    "name": "Mũi khoan phi 28 côn số 4 (MT4)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0138",
+    "name": "Mũi khoan phi 24 côn số 4 (MT4)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0072",
+    "name": "Tô vít bake nhỏ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0135",
+    "name": "Mũi khoan 20mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0136",
+    "name": "Mũi khoan 22mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0073",
+    "name": "Tô vít bake lớn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0133",
+    "name": "Mũi khoan 17mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0131",
+    "name": "Mũi khoan 15.5mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0074",
+    "name": "Tô vít dẹp nhỏ",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0129",
+    "name": "Mũi khoan 13.5mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0127",
+    "name": "Mũi khoan 12.5mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0075",
+    "name": "Tô vít dẹp lớn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0126",
+    "name": "mũi khoan 12,2 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0125",
+    "name": "Mũi khoan 12ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0076",
+    "name": "Tô vít dẹp trung",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0124",
+    "name": "Mũi khoan 11.8 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0123",
+    "name": "Mũi khoan 11.6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0077",
+    "name": "Tô vít bake trung",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0121",
+    "name": "Mũi khoan 10.5ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0122",
+    "name": "Mũi khoan 11mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
   }
 ]
