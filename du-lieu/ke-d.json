@@ -726,7 +726,16 @@
     "level": "3",
     "bin": "10",
     "binRow": "2",
-    "face": "P"
+    "face": "P",
+    "extraLocations": [
+      {
+        "rack": "KỆ R DÂY ĐAI",
+        "level": "0",
+        "bin": "1",
+        "section": "trong",
+        "name": "Dây curoa răng 1800 - 8MGT - 30 (AARZ-01301)"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0132",

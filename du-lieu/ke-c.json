@@ -537,7 +537,16 @@
     "level": "3",
     "bin": "13",
     "binRow": "2",
-    "face": "P"
+    "face": "P",
+    "extraLocations": [
+      {
+        "rack": "KỆ R DÂY ĐAI",
+        "level": "0",
+        "bin": "6",
+        "section": "trong",
+        "name": "Dây đai dẹt 960*30*1.2"
+      }
+    ]
   },
   {
     "code": "09TBP-BE0500",
