@@ -2575,5 +2575,374 @@
         "name": "Rong silicon - comb profile cụm V0 ATBG-01097"
       }
     ]
+  },
+  {
+    "code": "08CC0155",
+    "name": "Taro M4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0154",
+    "name": "Taro M3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0241",
+    "name": "Bàn ren M8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0240",
+    "name": "Bàn ren M6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0157",
+    "name": "Taro M5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0239",
+    "name": "Bàn ren M5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0238",
+    "name": "Mũi khoét sắt phi 22",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0159",
+    "name": "Taro M5x0.8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0158",
+    "name": "Taro M6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0237",
+    "name": "Mũi Khoét Sắt phi 16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0236",
+    "name": "Mũi khoan tâm 2.5 mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0161",
+    "name": "Taro M7",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0160",
+    "name": "Taro M6 ren trái",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0235",
+    "name": "Chưa rõ tên vật tư",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0234",
+    "name": "Chưa rõ tên vật tư",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0163",
+    "name": "Taro M8 ren mịn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0162",
+    "name": "Taro M8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0233",
+    "name": "Mũi doa hợp kim 10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0232",
+    "name": "Mũi doa hợp kim 8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0231",
+    "name": "Mũi doa hợp kim 6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0230",
+    "name": "Mũi doa hợp kim",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0167",
+    "name": "Taro M10x1.25",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0166",
+    "name": "Taro M10 x 1",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0229",
+    "name": "Bộ đầu kẹp mũi khoan 3-16mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0228",
+    "name": "Dao phát cây",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0169",
+    "name": "Taro M12x1.75",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0168",
+    "name": "Taro M12x1.0",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0227",
+    "name": "Dao cắt mẫu tròn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0226",
+    "name": "Cán dao phay C32-6 H8U",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0171",
+    "name": "Taro M13",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0170",
+    "name": "Taro M12x1.5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0224",
+    "name": "Cán dao tiện CNC S20R-SDWCR1",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0225",
+    "name": "Cán dao xọc then",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0172",
+    "name": "Taro M14",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0173",
+    "name": "Taro M16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0223",
+    "name": "Cán dao tiện tinh CNC S20Q-MTQNR/L16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0222",
+    "name": "Cán dao tiện CNC S20R-SDUCR11",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0174",
+    "name": "Taro M17",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0175",
+    "name": "Taro M18",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0221",
+    "name": "Cán dao tiện CNC SDNCN2020K11",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0220",
+    "name": "Cán dao tiện CNC SDJCR2020K11",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "1",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
   }
 ]
