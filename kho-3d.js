@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r-separated-84';
+import {themKhayMo} from './ke-hang.js?v=rack-r-height-85';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-separated-84';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-height-85';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r-separated-84';
+import {taoKeHang} from './ke-hang.js?v=rack-r-height-85';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -466,6 +466,7 @@ rackRegistry[9].scale.y=1.45;smallRack.scale.y=1.20;
 // Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
 // Kệ R gồm hai khung liền nhau; khung ngoài 6 tầng, khung trong 7 tầng, cùng chiều cao.
 const rackR=rack(4.30,4.65,6.8,1.05,'x',10,{style:'frame',levels:0,roof:false,rail:false,noPosts:true});
+rackR.scale.y=1.45;
 const rackRParts=[];
 for(const [x,levels,columns] of [[1.77,6,5],[-1.77,7,6]]){
  const g=new THREE.Group(),width=3.16,height=3.15,depth=1.05,frameColor=mat(x>0?'#214d78':'#777c7d');
@@ -854,7 +855,7 @@ function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1,st
   }
 }
 for(const [index,letter,levels,base,step,face,start] of [[0,'U',6,.28,.57,1,0],[1,'S',6,.28,.57,1,0],[2,'T',6,.28,.57,-1,0],[7,'Đ',6,.28,.57,1,0],[8,'V',6,.28,.57,1,0],[16,'M',6,.28,.57,-1,0],[17,'L',6,.28,.57,-1,0],[21,'K',6,.28,.57,-1,0],[22,'E',6,.28,.57,-1,0],[23,'I',6,.28,.57,1,0]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face,start);
-// Nhãn khung, tầng và ô: số tầng từ dưới lên; số ô từ trái sang phải khi nhìn trực diện.
+// Nhãn tầng đặt ở đầu mỗi khung, đánh số từ dưới lên.
 for(const {group,levels,columns,section} of rackRParts){
  const width=group.userData.len,step=(3.15-.10)/levels;
  function makeRLabel(text,w,h,font){
@@ -865,10 +866,7 @@ for(const {group,levels,columns,section} of rackRParts){
  }
  for(let level=1;level<=levels;level++){
   const y=.05+(level-1)*step+.09;
-  const title=makeRLabel(`R ${section} ${level}`,.43,.13,46);title.position.set(width/2-.25,y+.13,-.59);title.userData.levelTag={level,side:'all'};
-  for(let col=1;col<=columns;col++){
-   const label=makeRLabel(String(col),.12,.09,62);label.position.set(width/2-(col-.5)*width/columns,y,-.57);
-  }
+  const title=makeRLabel(`R ${section} ${level}`,.43,.13,46);title.position.set(section==='ngoài'?width/2-.24:-width/2+.24,y+.13,-.59);title.userData.levelTag={level,side:'all'};
  }
 }
 
