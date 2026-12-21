@@ -23,7 +23,7 @@ function rack(x,z,len,depth,axis='z',bins=9,opts={}){
   const totalCols=leftCols+rightCols,bayGap=hasCustomSplit?.14:0;
   const colPitch=(L-.30-bayGap)/totalCols;
   const middleX=hasCustomSplit?(-L/2+.15+leftCols*colPitch+bayGap/2):0;
-  for(const sx of [-L/2,L/2])for(const dz of [-D/2,D/2]){const p=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);p.position.set(sx,postH/2,dz);p.castShadow=true;g.add(p)}
+  if(!opts.noPosts)for(const sx of [-L/2,L/2])for(const dz of [-D/2,D/2]){const p=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);p.position.set(sx,postH/2,dz);p.castShadow=true;g.add(p)}
   if(style==='doubleBins'||opts.middlePost){for(const dz of [-D/2,D/2]){const middle=new THREE.Mesh(new THREE.BoxGeometry(.11,postH,.11),steel);middle.position.set(middleX,postH/2,dz);middle.castShadow=true;g.add(middle)}}
   for(let level=0;level<levels;level++){
     const y=baseY+level*levelStep;
