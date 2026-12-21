@@ -4150,5 +4150,212 @@
     "bin": "15",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "08CC0013",
+    "name": "Khóa lục giác 22",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "16",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0047",
+    "name": "Khóa vòng miệng 23",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "16",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0014",
+    "name": "Tê lục giác 4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0046",
+    "name": "Khóa vòng miệng 22",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0015",
+    "name": "Tê lục giác 5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0045",
+    "name": "Khóa vòng miệng 21",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0021",
+    "name": "Bộ khóa lục giác sao",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0044",
+    "name": "Khóa vòng miệng 20",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0022",
+    "name": "Khóa vòng miệng 6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0042",
+    "name": "Khóa vòng miệng 19",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0023",
+    "name": "Khóa vòng miệng 7",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0041",
+    "name": "Khóa vòng miệng 18",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0024",
+    "name": "Khóa vòng miệng 8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0040",
+    "name": "Khóa vòng miệng tự động 17 (cờ lê tự động)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0039",
+    "name": "Khóa vòng miệng 17",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0028",
+    "name": "Khóa vòng miệng 10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "24",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0038",
+    "name": "Khóa vòng miệng tự động 16 (cờ lê tự động)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0030",
+    "name": "Khóa vòng miệng 12",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "25",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0037",
+    "name": "Khóa vòng miệng 16",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0031",
+    "name": "Khóa vòng miệng 13",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "26",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0036",
+    "name": "Khóa vòng miệng tự động 15 (cờ lê tự động)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "26",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0033",
+    "name": "Khóa vòng miệng 14",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "27",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0034",
+    "name": "Khóa vòng miệng tự động 14 (cờ lê tự động)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "27",
+    "binRow": "2",
+    "face": "P"
   }
 ]
