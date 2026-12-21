@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r-compartments-82';
+import {themKhayMo} from './ke-hang.js?v=rack-r-labels-83';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-compartments-82';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-labels-83';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r-compartments-82';
+import {taoKeHang} from './ke-hang.js?v=rack-r-labels-83';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -472,7 +472,7 @@ for(const [x,levels,columns] of [[1.70,6,5],[-1.70,7,6]]){
  for(const xx of [-width/2,width/2])for(const z of [-depth/2,depth/2]){const post=new THREE.Mesh(new THREE.BoxGeometry(.075,height,.075),steel);post.position.set(xx,height/2,z);g.add(post)}
  for(let i=0;i<=levels;i++){const shelf=new THREE.Mesh(new THREE.BoxGeometry(width,.065,depth),dark);shelf.position.set(0,.05+i*(height-.10)/levels,0);g.add(shelf)}
  for(let i=1;i<columns;i++){const divider=new THREE.Mesh(new THREE.BoxGeometry(.035,height-.10,depth),dark);divider.position.set(-width/2+i*width/columns,height/2,0);g.add(divider)}
- g.position.x=x;g.userData={len:width,depth};rackR.add(g);rackRParts.push({group:g,levels});
+ g.position.x=x;g.userData={len:width,depth};rackR.add(g);rackRParts.push({group:g,levels,columns,section:x>0?'ngoài':'trong'});
 }
 
 doubleBinsRacks.push(
@@ -854,7 +854,24 @@ function addWallRackLevelLabels(group,letter,levels,baseY=.28,step=.57,face=1,st
   }
 }
 for(const [index,letter,levels,base,step,face,start] of [[0,'U',6,.28,.57,1,0],[1,'S',6,.28,.57,1,0],[2,'T',6,.28,.57,-1,0],[7,'Đ',6,.28,.57,1,0],[8,'V',6,.28,.57,1,0],[16,'M',6,.28,.57,-1,0],[17,'L',6,.28,.57,-1,0],[21,'K',6,.28,.57,-1,0],[22,'E',6,.28,.57,-1,0],[23,'I',6,.28,.57,1,0]])addWallRackLevelLabels(rackRegistry[index],letter,levels,base,step,face,start);
-for(const part of rackRParts)addWallRackLevelLabels(part.group,'R',part.levels,.05,(3.15-.10)/part.levels,-1,1);
+// Nhãn khung, tầng và ô: số tầng từ dưới lên; số ô từ trái sang phải khi nhìn trực diện.
+for(const {group,levels,columns,section} of rackRParts){
+ const width=group.userData.len,step=(3.15-.10)/levels;
+ function makeRLabel(text,w,h,font){
+  const c=document.createElement('canvas');c.width=384;c.height=96;const ctx=c.getContext('2d');
+  ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,c.width,c.height);ctx.fillStyle='#24333c';ctx.font=`bold ${font}px system-ui`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,192,50);
+  const texture=new THREE.CanvasTexture(c);texture.colorSpace=THREE.SRGBColorSpace;
+  const label=new THREE.Mesh(new THREE.PlaneGeometry(w,h),new THREE.MeshBasicMaterial({map:texture,side:THREE.DoubleSide}));label.rotation.y=Math.PI;group.add(label);return label;
+ }
+ for(let level=1;level<=levels;level++){
+  const y=.05+(level-1)*step+.09;
+  const title=makeRLabel(`R ${section} ${level}`,.43,.13,46);title.position.set(width/2-.25,y+.13,-.59);title.userData.levelTag={level,side:'all'};
+  for(let col=1;col<=columns;col++){
+   const label=makeRLabel(String(col),.12,.09,62);label.position.set(width/2-(col-.5)*width/columns,y,-.57);
+  }
+ }
+}
+
 // Kệ X có một tầng chưa dán nhãn giữa X1 và X2.
 for(const [i,n] of [[0,0],[1,1],[3,2],[4,3],[5,4],[6,5]]){addWallRackLevelLabels(rackX,'X',1,.18+i*.42,.42,1,n)}
 // Nhãn tầng hai mặt trái/phải cho các kệ lấy hàng hai bên: <TênKệ>Tx (trái) và <TênKệ>Px (phải).
