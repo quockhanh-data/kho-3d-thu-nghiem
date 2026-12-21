@@ -2148,7 +2148,17 @@
     "face": "T",
     "level": "4",
     "bin": "16",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "6",
+        "binRow": "2",
+        "face": "T",
+        "name": "Vòng điện trở nhiệt D198x96 mm P=3750W U=440V (RING HEATER CERAMIC) AIHD-01276"
+      }
+    ]
   },
   {
     "code": "09S057",
@@ -2166,7 +2176,17 @@
     "face": "T",
     "level": "4",
     "bin": "17",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "5",
+        "binRow": "2",
+        "face": "T",
+        "name": "Vòng điện trở nhiệt D355x66 mm, P=3300W, U=440V (RING HEATER CERAMIC) AIHD-01141"
+      }
+    ]
   },
   {
     "code": "09SO085",
@@ -2175,7 +2195,17 @@
     "face": "T",
     "level": "4",
     "bin": "18",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "9",
+        "binRow": "1",
+        "face": "T",
+        "name": "Vòng điện trở nhiệt D218 x 51mm P=1100W, U=440V (RING HEATER CERAMIC) AIHD-01073"
+      }
+    ]
   },
   {
     "code": "09S055",
@@ -2193,7 +2223,17 @@
     "face": "T",
     "level": "4",
     "bin": "19",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "3",
+        "binRow": "1",
+        "face": "T",
+        "name": "Vòng điện trở nhiệt D120 x 66mm P=1300W U=440V (RING HEATER CERAMIC) AIHD-01124"
+      }
+    ]
   },
   {
     "code": "09SO087",
@@ -2202,7 +2242,17 @@
     "face": "T",
     "level": "4",
     "bin": "20",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "2",
+        "binRow": "2",
+        "face": "T",
+        "name": "Điện trở nhiệt máy sấy nhựa tạo sợi 3000W - 160x1000 - 380Vac"
+      }
+    ]
   },
   {
     "code": "09S053",
@@ -2220,7 +2270,17 @@
     "face": "T",
     "level": "4",
     "bin": "21",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "1",
+        "binRow": "2",
+        "face": "T",
+        "name": "Vòng điện trở nhiệt D218 x 51mm, P=1100W, U=440V (RING HEATER CERAMIC) AIHD-01123"
+      }
+    ]
   },
   {
     "code": "09S052",
@@ -2238,7 +2298,17 @@
     "face": "T",
     "level": "4",
     "bin": "22",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "1",
+        "binRow": "1",
+        "face": "T",
+        "name": "Vòng điện trở nhiệt D218 x 51mm, P=1650W, U=440V (RING HEATER CERAMIC) AIHD-01093"
+      }
+    ]
   },
   {
     "code": "09SO090",
@@ -2247,7 +2317,17 @@
     "face": "T",
     "level": "4",
     "bin": "23",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "2",
+        "binRow": "1",
+        "face": "T",
+        "name": "Vòng điện trở nhiệt D355 x 51mm P=2500W 440V (RING HEATER CERAMIC) AIHD-01325"
+      }
+    ]
   },
   {
     "code": "09S050",
@@ -2265,7 +2345,17 @@
     "face": "T",
     "level": "4",
     "bin": "24",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "4",
+        "binRow": "1",
+        "face": "T",
+        "name": "Vòng điện trở gia nhiệt phi 925 x 10ly - 400V/3800W (lò ủ)"
+      }
+    ]
   },
   {
     "code": "09S049",
@@ -2283,7 +2373,17 @@
     "face": "T",
     "level": "4",
     "bin": "25",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "5",
+        "binRow": "1",
+        "face": "T",
+        "name": "Rong gắn ống COOPER GASKET NW300/2MM (DRS-1097)"
+      }
+    ]
   },
   {
     "code": "09SO099",
@@ -2292,7 +2392,17 @@
     "face": "T",
     "level": "4",
     "bin": "26",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "11",
+        "binRow": "1",
+        "face": "T",
+        "name": "Đĩa xích 60-3B Z=50 (máy sấy x4)"
+      }
+    ]
   },
   {
     "code": "09SO096",
@@ -2454,6 +2564,16 @@
     "face": "T",
     "level": "4",
     "bin": "25",
-    "binRow": "2"
+    "binRow": "2",
+    "extraLocations": [
+      {
+        "rack": "KỆ B TẠO SỢI",
+        "level": "3",
+        "bin": "6",
+        "binRow": "1",
+        "face": "T",
+        "name": "Rong silicon - comb profile cụm V0 ATBG-01097"
+      }
+    ]
   }
 ]
