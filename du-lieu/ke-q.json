@@ -2122,5 +2122,185 @@
     "level": "4",
     "bin": "",
     "binRow": ""
+  },
+  {
+    "code": "09S082",
+    "name": "Sin o-ring IND21 X D3 ATOR-01049 (TOR-1049)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S058",
+    "name": "Sin 149*165*3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO083",
+    "name": "Vòng điện trở nhiệt D198x96 mm P=3750W U=440V AIHD-01276",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S057",
+    "name": "Sin 130*144*7",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO084",
+    "name": "Vòng điện trở nhiệt D355x66 mm P=3300W U=440V AIHD-01141",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO085",
+    "name": "Vòng điện trở nhiệt D218x51 mm P=1100W U=440V AIHD-01073",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S055",
+    "name": "Sin phi 110*5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO086",
+    "name": "Vòng điện trở nhiệt D120x66 mm P=1300W U=440V AIHD-01124",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO087",
+    "name": "Điện trở nhiệt máy sấy nhựa tạo sợi 3000W 160x1000 380Vac",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S053",
+    "name": "Sin 125*2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO088",
+    "name": "Vòng điện trở nhiệt D218x51 mm P=1100W U=440V AIHD-01123",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S052",
+    "name": "Sin 120*2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO089",
+    "name": "Vòng điện trở nhiệt D218x51 mm P=1650W U=440V AIHD-01093",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO090",
+    "name": "Vòng điện trở nhiệt D355x51 mm P=2500W 440V AIHD-01325",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S050",
+    "name": "Sin 98*90*4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO091",
+    "name": "Vòng điện trở gia nhiệt phi 925 x 10ly 400V/3800W (lò ủ)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09S049",
+    "name": "Sin phi 85*3.1 (Sin 3.1 N90 85*3.1)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO092",
+    "name": "Rong gắn ống COOPER GASKET NW300/2MM ADRS-01097",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO099",
+    "name": "Đĩa xích 60-3B Z=50 (máy sấy x4)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
+  },
+  {
+    "code": "09SO096",
+    "name": "MODUL lô cong trải màng Z3A-03281A (ROLL)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "face": "T",
+    "level": "4",
+    "bin": "",
+    "binRow": ""
   }
 ]
