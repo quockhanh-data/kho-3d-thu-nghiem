@@ -3952,5 +3952,203 @@
     "bin": "27",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "08CC0001",
+    "name": "Bộ khóa lục giác",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "5",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0064",
+    "name": "Kìm phe ngoài",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "5",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0002",
+    "name": "Khóa lục giác 2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "6",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0063",
+    "name": "Kìm chết",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "6",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0003",
+    "name": "Khóa lục giác 2,5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "7",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0062",
+    "name": "Kìm mỏ nhọn",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "7",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0004",
+    "name": "Khóa lục giác 3",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "8",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0061",
+    "name": "Kìm điện",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "8",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0005",
+    "name": "Khóa lục giác 4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "9",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0060",
+    "name": "Kìm cắt",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "9",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0006",
+    "name": "Khóa lục giác 5",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "10",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0059",
+    "name": "Tê lục giác 6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "10",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0007",
+    "name": "Khóa lục giác 6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "11",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0054",
+    "name": "Khóa vòng miệng 32",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "11",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0008",
+    "name": "Khóa lục giác 8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "12",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0052",
+    "name": "Khóa vòng miệng 28",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "12",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0009",
+    "name": "Khóa lục giác 10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "13",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0051",
+    "name": "Khóa vòng miệng 27",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "13",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0010",
+    "name": "Khóa lục giác 14",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "14",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0050",
+    "name": "Khóa vòng miệng 25",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "14",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0012",
+    "name": "Khóa lục giác 19",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "15",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0048",
+    "name": "Khóa vòng miệng 24",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "15",
+    "binRow": "2",
+    "face": "P"
   }
 ]
