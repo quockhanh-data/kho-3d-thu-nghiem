@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r-two-81';
+import {themKhayMo} from './ke-hang.js?v=rack-r-compartments-82';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-two-81';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-compartments-82';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r-two-81';
+import {taoKeHang} from './ke-hang.js?v=rack-r-compartments-82';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -467,10 +467,11 @@ rackRegistry[9].scale.y=1.45;smallRack.scale.y=1.20;
 // Kệ R gồm hai khung liền nhau; khung ngoài 6 tầng, khung trong 7 tầng, cùng chiều cao.
 const rackR=rack(4.30,4.65,6.8,1.05,'x',10,{style:'frame',levels:0,roof:false,rail:false});
 const rackRParts=[];
-for(const [x,levels] of [[1.70,6],[-1.70,7]]){
+for(const [x,levels,columns] of [[1.70,6,5],[-1.70,7,6]]){
  const g=new THREE.Group(),width=3.34,height=3.15,depth=1.05;
  for(const xx of [-width/2,width/2])for(const z of [-depth/2,depth/2]){const post=new THREE.Mesh(new THREE.BoxGeometry(.075,height,.075),steel);post.position.set(xx,height/2,z);g.add(post)}
  for(let i=0;i<=levels;i++){const shelf=new THREE.Mesh(new THREE.BoxGeometry(width,.065,depth),dark);shelf.position.set(0,.05+i*(height-.10)/levels,0);g.add(shelf)}
+ for(let i=1;i<columns;i++){const divider=new THREE.Mesh(new THREE.BoxGeometry(.035,height-.10,depth),dark);divider.position.set(-width/2+i*width/columns,height/2,0);g.add(divider)}
  g.position.x=x;g.userData={len:width,depth};rackR.add(g);rackRParts.push({group:g,levels});
 }
 
