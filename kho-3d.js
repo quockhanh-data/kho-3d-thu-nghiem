@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=qp3-complete-77';
+import {themKhayMo} from './ke-hang.js?v=qp4-drawers-78';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qp3-complete-77';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qp4-drawers-78';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=qp3-complete-77';
+import {taoKeHang} from './ke-hang.js?v=qp4-drawers-78';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -593,6 +593,17 @@ const rackQ=rackRegistry[12];
     const location={level:3,column:16+i,row,face:'P'};
     themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackQ.add(part)}, {x:nt1Start+(i+.5)*pitch,base:.28+3*.57+.10+(2-row)*.225,width:pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
   }
+}
+// QP4: hộp ngăn kéo màu, bố trí tạm theo hai nửa kệ.
+for(const [start,count,columnStart,end] of [[nt2FrontStart,7,5,nt1Start-.14],[nt1Start,9,12,8.05/2-.15]]) {
+ const pitch=(end-start)/count, colors=['#a6c7bd','#d4b2b4','#a9c7d0','#b8bcb6'];
+ for(let i=0;i<count;i++)for(let row=1;row<=4;row++){
+  const x=start+(i+.5)*pitch,y=.28+4*.57+.115+(4-row)*.105,color=mat(colors[i%colors.length]);
+  const box=new THREE.Mesh(new THREE.BoxGeometry(pitch-.025,.10,.56),row===1?color:drawerWhite);
+  box.position.set(x,y,.385);box.userData.location={level:4,column:columnStart+i,row,face:'P'};rackQ.add(box);
+  const label=new THREE.Mesh(new THREE.BoxGeometry((pitch-.025)*.48,.022,.012),drawerLabel);label.position.set(x,y+.03,.672);rackQ.add(label);
+  const handle=new THREE.Mesh(new THREE.TorusGeometry(.035,.007,6,16,Math.PI),color);handle.position.set(x,y-.012,.68);handle.rotation.z=Math.PI;rackQ.add(handle);
+ }
 }
 // QT1: mười hai cột bên phải, hai hộp mỗi cột.
 {
