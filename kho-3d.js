@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=qp2-first-74';
+import {themKhayMo} from './ke-hang.js?v=qp2-complete-75';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qp2-first-74';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=qp2-complete-75';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=qp2-first-74';
+import {taoKeHang} from './ke-hang.js?v=qp2-complete-75';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -568,6 +568,14 @@ const rackQ=rackRegistry[12];
  for(let i=0;i<12;i++)for(const row of [1,2]){
   const location={level:2,column:5+i,row,face:'P'};
   themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackQ.add(part)}, {x:nt2FrontStart+(i+.5)*pitch,base:.28+2*.57+.10+(2-row)*.225,width:pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
+ }
+}
+// QP2 nửa còn lại: 11 cột, hai hộp mỗi cột.
+{
+ const pitch=(8.05/2-.15-nt1Start)/11;
+ for(let i=0;i<11;i++)for(const row of [1,2]){
+  const location={level:2,column:17+i,row,face:'P'};
+  themKhayMo((material,w,h,d,x,y,z)=>{const part=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);part.position.set(x,y,z);part.userData.location=location;rackQ.add(part)}, {x:nt1Start+(i+.5)*pitch,base:.28+2*.57+.10+(2-row)*.225,width:pitch-.025,front:.667,back:.10,body:nt1Body,label:null});
  }
 }
 // QT1: mười hai cột bên phải, hai hộp mỗi cột.

@@ -3664,5 +3664,293 @@
     "bin": "16",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "08CC0078",
+    "name": "Đầu bắn vít bake",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "17",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0120",
+    "name": "Mũi khoan 10.2 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0119",
+    "name": "Mũi khoan 10 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "17",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0079",
+    "name": "Đầu bắn tôn 8mm",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "18",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0118",
+    "name": "Mũi khoan 9.8ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0117",
+    "name": "Mũi khoan 9.5ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "18",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0080",
+    "name": "Đầu tuýp 8",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "19",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0116",
+    "name": "Mũi khoan 9ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0115",
+    "name": "Mũi khoan 8.5 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "19",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0081",
+    "name": "Đầu tuýp 10",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "20",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0112",
+    "name": "mũi khoan 8 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0110",
+    "name": "Mũi khoan 7.0 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "20",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0083",
+    "name": "Đầu tuýp 13",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "21",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0109",
+    "name": "Mũi khoan 6.8ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0107",
+    "name": "Mũi khoan 6.0 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "21",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0084",
+    "name": "Đầu tuýp 17",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "22",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0105",
+    "name": "Mũi khoan 5.2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0104",
+    "name": "Mũi khoan 5 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "22",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0085",
+    "name": "Đầu tuýp 19",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0102",
+    "name": "Mũi khoan 4.2ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0100",
+    "name": "Mũi khoan 3.5ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "23",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0086",
+    "name": "Cần tuýp tự động.",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "24",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0099",
+    "name": "Mũi khoan 3.4",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0098",
+    "name": "Mũi khoan 3.2",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "24",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0088",
+    "name": "Đầu nối tuýp lực",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "25",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0096",
+    "name": "mũi khoan 2,5 ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0095",
+    "name": "Mũi khoan 2ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "25",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0089",
+    "name": "Cần tuýp lực 5N-25N",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "26",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0094",
+    "name": "Mũi khoan 1.6",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "26",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0093",
+    "name": "Mũi khoan 1.5ly",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "26",
+    "binRow": "2",
+    "face": "P"
+  },
+  {
+    "code": "08CC0090",
+    "name": "Khóa xe nâng (cờ lê tuýp 15)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "27",
+    "binRow": "1",
+    "face": "P"
+  },
+  {
+    "code": "08CC0092",
+    "name": "Cờ lê dây đai mở lọc dầu (vam cảo mở lọc dầu)",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "2",
+    "bin": "27",
+    "binRow": "2",
+    "face": "P"
   }
 ]
