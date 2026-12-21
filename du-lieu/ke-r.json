@@ -4,7 +4,31 @@
     "name": "Dây curoa 8PL 1333 tạo sợi (AARK 01182)",
     "rack": "KỆ R DÂY ĐAI",
     "level": "0",
-    "bin": "1",
+    "bin": "5",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-SO0131",
+    "name": "Dây curoa 14PL 1371 tạo sợi (AARK 01181)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "0",
+    "bin": "4",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-SO0130",
+    "name": "Dây đai dệt V3 tạo sợi 80 X 3950 (TANGENTIAL BELT 80 X 3950) AARF-01400",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "0",
+    "bin": "3",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-SO0129",
+    "name": "Dây curoa răng 2R220 XL 200 (dây curoa bậc thang)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "0",
+    "bin": "2",
     "section": "ngoài"
   }
 ]
