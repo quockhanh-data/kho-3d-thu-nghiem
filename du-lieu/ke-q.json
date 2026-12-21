@@ -4357,5 +4357,14 @@
     "bin": "27",
     "binRow": "2",
     "face": "P"
+  },
+  {
+    "code": "08CC0025",
+    "name": "Chưa xác định tên",
+    "rack": "KỆ Q CÔNG CỤ, DỤNG CỤ",
+    "level": "3",
+    "bin": "23",
+    "binRow": "1",
+    "face": "P"
   }
 ]
