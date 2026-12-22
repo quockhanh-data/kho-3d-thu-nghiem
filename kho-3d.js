@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=mobile-recovery-90';
+import {themKhayMo} from './ke-hang.js?v=fast-markers-91';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=mobile-recovery-90';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=fast-markers-91';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=mobile-recovery-90';
+import {taoKeHang} from './ke-hang.js?v=fast-markers-91';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -1552,45 +1552,46 @@ const codeMarkersByRack=new Map();
 function updateBinCodeMarkers(){
   for(const rack of racks){
     if(codeMarkersByRack.has(rack.id))continue;
-    const negativeFront=['C04','E01','L01','M01','C01'].includes(rack.id);
-    const markers=new Map();
+    const negativeFront=['C04','E01','L01','M01','C01'].includes(rack.id),markers=new Map(),entries=[];
     for(const part of rack.group.children){
       const {width,height,depth}=part.geometry?.parameters??{};
-      const oldLabel=oldBinLabelColors.has(part.material?.color?.getHexString())
-        && (part.isInstancedMesh || depth<=.015);
+      const oldLabel=oldBinLabelColors.has(part.material?.color?.getHexString()) && (part.isInstancedMesh || depth<=.015);
       if(oldLabel)part.visible=false;
       const pos=part.userData.location;
       if(!pos||oldLabel||!width||!depth)continue;
       const key=binLocationKey(pos.level,pos.column,pos.row,pos.face);
       if(markers.has(key))continue;
       const direction=pos.face? (['N01','O01','P01','Q01'].includes(rack.id)?(pos.face==='T'?-1:1):(pos.face==='P'?-1:1)) : negativeFront?-1:1;
-      const marker=new THREE.Mesh(codeMarkerGeometry,codeMarkerMaterial);
       const y=height<=.04?part.position.y+.05:part.position.y-height/2+.06;
-      marker.position.set(part.position.x,y,part.position.z+direction*(depth/2+.04));
-      marker.scale.x=width*.68;
-      markers.set(key,marker);
+      const entry={index:entries.length,x:part.position.x,y,z:part.position.z+direction*(depth/2+.04),width:width*.68,visible:false};
+      entries.push(entry);markers.set(key,entry);
     }
-    const group=new THREE.Group();
-    for(const marker of markers.values())group.add(marker);
-    rack.group.add(group);
-    codeMarkersByRack.set(rack.id,markers);
+    const mesh=new THREE.InstancedMesh(codeMarkerGeometry,codeMarkerMaterial,entries.length);
+    mesh.frustumCulled=false;rack.group.add(mesh);
+    codeMarkersByRack.set(rack.id,{markers,entries,mesh});
   }
-  for(const markers of codeMarkersByRack.values()){
-    for(const marker of markers.values())marker.visible=false;
-  }
+  for(const group of codeMarkersByRack.values())for(const entry of group.entries)entry.visible=false;
   for(const item of items){
     if(!String(item.code??'').trim())continue;
     for(const loc of [item,...(Array.isArray(item.extraLocations)?item.extraLocations:[])]){
       const id=rackId(loc.rack),level=levelNumber(loc.level);
       if(!loc.bin||!loc.binRow||loc.level==null||loc.level==='')continue;
-      const row=(id==='A01'||id==='X02')?5-Number(loc.binRow):
-        id==='C04'&&level===4?loc.binRow:Number(loc.binRow);
+      const row=(id==='A01'||id==='X02')?5-Number(loc.binRow):id==='C04'&&level===4?loc.binRow:Number(loc.binRow);
       const face=['B03','C02','C03','KD1','KC1','KB1','N01','O01','P01','Q01'].includes(id)?String(loc.face||'P').toUpperCase():'';
-      const marker=codeMarkersByRack.get(id)?.get(binLocationKey(level,Number(loc.bin),row,face));
+      const marker=codeMarkersByRack.get(id)?.markers.get(binLocationKey(level,Number(loc.bin),row,face));
       if(marker)marker.visible=true;
     }
   }
+  const matrix=new THREE.Matrix4(),position=new THREE.Vector3(),scale=new THREE.Vector3(),rotation=new THREE.Quaternion();
+  for(const {entries,mesh} of codeMarkersByRack.values()){
+    for(const entry of entries){
+      position.set(entry.x,entry.y,entry.z);scale.set(entry.visible?entry.width:0,entry.visible?1:0,entry.visible?1:0);
+      matrix.compose(position,rotation,scale);mesh.setMatrixAt(entry.index,matrix);
+    }
+    mesh.instanceMatrix.needsUpdate=true;
+  }
 }
+
 function binLocationKey(level,column,row,face=''){
   return JSON.stringify([level,column,row,face]);
 }
