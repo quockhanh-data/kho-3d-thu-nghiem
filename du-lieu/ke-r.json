@@ -206,5 +206,61 @@
     "level": "2",
     "bin": "1",
     "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0139",
+    "name": "Dây đai 1.2*35*2110",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "3",
+    "bin": "7",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0138",
+    "name": "Dây curoa răng 960-8MHTD-20 (AARZ-01304)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "3",
+    "bin": "6",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0137",
+    "name": "Dây đai TS1.5-30*960",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "3",
+    "bin": "5",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0136",
+    "name": "Dây đai dẹt đầu dao cắt, máy bế (AARF-01388), FLAT BELT F-1 15*985",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "3",
+    "bin": "4",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0135",
+    "name": "Dây curoa răng 15T5/1500 (AARZ-01140)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "3",
+    "bin": "3",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0134",
+    "name": "Dây curoa răng 25 AT10-L920 (AARZ-01291)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "3",
+    "bin": "2",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0133",
+    "name": "Dây curoa V-BELT 1600 PJ 12 (AARK-01215)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "3",
+    "bin": "1",
+    "section": "trong"
   }
 ]
