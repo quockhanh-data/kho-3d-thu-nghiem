@@ -5,7 +5,7 @@
     "rack": "KỆ R DÂY ĐAI",
     "level": "0",
     "bin": "5",
-    "section": "ngoài"
+    "section": "trong"
   },
   {
     "code": "09TBP-SO0131",
@@ -13,7 +13,7 @@
     "rack": "KỆ R DÂY ĐAI",
     "level": "0",
     "bin": "4",
-    "section": "ngoài"
+    "section": "trong"
   },
   {
     "code": "09TBP-SO0130",
@@ -21,7 +21,7 @@
     "rack": "KỆ R DÂY ĐAI",
     "level": "0",
     "bin": "3",
-    "section": "ngoài"
+    "section": "trong"
   },
   {
     "code": "09TBP-SO0129",
@@ -29,6 +29,6 @@
     "rack": "KỆ R DÂY ĐAI",
     "level": "0",
     "bin": "2",
-    "section": "ngoài"
+    "section": "trong"
   }
 ]
