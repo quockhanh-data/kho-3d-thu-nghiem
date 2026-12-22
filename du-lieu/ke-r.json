@@ -62,5 +62,45 @@
     "level": "3",
     "bin": "4",
     "section": "ngoài"
+  },
+  {
+    "code": "09TBP-TR0084",
+    "name": "Dây Gates SPA 2240",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "5",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-TR4.1.42",
+    "name": "Dây đai răng 8M-85 x 2000 (HTD TOOTHED BELT) AARZ-01046 (ARZ-1046)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "4",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-TR4.1.27",
+    "name": "Dây đai kéo lô tráng 8MGT-62x1760 T220 (TOOTH BELT POLY CHAIN CARBON) AARZ-01364",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "3",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-TR0115",
+    "name": "Dây curoa răng - bộ bù mành đổi cuộn (HTD-TOOTH BELT 8M-30 X 4840 T=605) AARZ-01288",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "2",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-TR0103",
+    "name": "Dây curoa kéo lô tráng GT3 1600 - 8MGT-50 Z=200 (AARZ-01232)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "1",
+    "section": "ngoài"
   }
 ]

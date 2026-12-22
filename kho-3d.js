@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r3-outside-95';
+import {themKhayMo} from './ke-hang.js?v=rack-r4-outside-96';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r3-outside-95';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r4-outside-96';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r3-outside-95';
+import {taoKeHang} from './ke-hang.js?v=rack-r4-outside-96';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -885,6 +885,11 @@ for(const {group,levels,columns,section} of rackRParts){
   if(section==='trong' && level===0){
    for(const [column,text] of [[6,'09TBP-BE0450'],[1,'09TBP-BE0117']]){
     const code=makeRLabel(text,.43,.08,46);code.position.set(width/2-(column-.5)*width/columns,y,-.59);
+   }
+  }
+  if(section==='ngoài' && level===4){
+   for(const [column,text] of [[5,'09TBP-TR0084'],[4,'09TBP-TR4.1.42'],[3,'09TBP-TR4.1.27'],[2,'09TBP-TR0115'],[1,'09TBP-TR0103']]){
+    const code=makeRLabel(text,.50,.08,46);code.position.set(width/2-(column-.5)*width/columns,y,-.59);
    }
   }
   if(section==='ngoài' && level===3){
