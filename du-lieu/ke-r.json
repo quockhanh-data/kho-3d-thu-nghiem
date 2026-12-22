@@ -326,5 +326,61 @@
     "level": "4",
     "bin": "1",
     "section": "trong"
+  },
+  {
+    "code": "09TBP-IN0071",
+    "name": "Dây curoa nhựa 2mm (45*2450)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "5",
+    "bin": "7",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN0070",
+    "name": "Dây curoa nhựa 2mm (45*2250)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "5",
+    "bin": "6",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN0069",
+    "name": "Dây curoa nhựa 2mm (45*1950)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "5",
+    "bin": "5",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN0068",
+    "name": "Dây curoa nhựa 2mm (45*1930)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "5",
+    "bin": "4",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN0067",
+    "name": "Dây curoa nhựa 2mm (45*1280)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "5",
+    "bin": "3",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN0066",
+    "name": "Dây curoa C200",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "5",
+    "bin": "2",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN0052",
+    "name": "Dây đai treo thắng cuộn (dây thắng in 100*5)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "5",
+    "bin": "1",
+    "section": "trong"
   }
 ]
