@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r4-outside-96';
+import {themKhayMo} from './ke-hang.js?v=rack-r-levels-97';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r4-outside-96';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-levels-97';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r4-outside-96';
+import {taoKeHang} from './ke-hang.js?v=rack-r-levels-97';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -471,7 +471,7 @@ rackRegistry[9].scale.y=1.45;smallRack.scale.y=1.20;
 const rackR=rack(4.30,4.65,6.8,1.05,'x',10,{style:'frame',levels:0,roof:false,rail:false,noPosts:true});
 rackR.scale.y=1.45;
 const rackRParts=[];
-for(const [x,levels,columns] of [[1.77,8,6],[-1.77,7,5]]){
+for(const [x,levels,columns] of [[1.77,7,6],[-1.77,6,5]]){
  const g=new THREE.Group(),width=3.16,height=3.15,depth=1.05,frameColor=mat(x>0?'#214d78':'#777c7d');
  for(const xx of [-width/2,width/2])for(const z of [-depth/2,depth/2]){const post=new THREE.Mesh(new THREE.BoxGeometry(.075,height,.075),frameColor);post.position.set(xx,height/2,z);g.add(post)}
  for(let i=0;i<=levels;i++){const shelf=new THREE.Mesh(new THREE.BoxGeometry(width,.065,depth),dark);shelf.position.set(0,.05+i*(height-.10)/levels,0);g.add(shelf)}
