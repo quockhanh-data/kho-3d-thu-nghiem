@@ -30,5 +30,29 @@
     "level": "0",
     "bin": "2",
     "section": "ngoài"
+  },
+  {
+    "code": "09TBP-SO0134",
+    "name": "Dây đai Optibelt ZR: 220 XL 10mm",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "4",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-SO0135",
+    "name": "Dây curoa răng XL-158 (changhzhou)-máy thâu chỉ RunYi",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "3",
+    "section": "ngoài"
+  },
+  {
+    "code": "09TBP-SO0136",
+    "name": "Dây curoa răng XL-132 (changhzhou)-máy thâu chỉ RunYi",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "2",
+    "section": "ngoài"
   }
 ]
