@@ -382,5 +382,61 @@
     "level": "6",
     "bin": "1",
     "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0151",
+    "name": "Dây đai F-1 15x1250 (AARF-01370)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "7",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0191",
+    "name": "Dây curoa (quy cách trên nhãn bị gạch)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "6",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0244",
+    "name": "Dây curoa Gates 760-8m-30mm",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "5",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0308",
+    "name": "Dây đai TS-55 x 1000 (SPINDLE BAND TS55 15 X 1000) AARF-01369",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "4",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0369",
+    "name": "Dây đai răng HTD3 315 3M 20 (chỉnh biên cụm xả mành)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "3",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN00143",
+    "name": "Dây curoa nhựa 985*15",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "2",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-IN00142",
+    "name": "Dây curoa nhựa 16*986",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "4",
+    "bin": "1",
+    "section": "trong"
   }
 ]
