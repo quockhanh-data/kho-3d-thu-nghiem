@@ -1,4 +1,4 @@
-import {themKhayMo} from './ke-hang.js?v=rack-r-names-92';
+import {themKhayMo} from './ke-hang.js?v=rack-r-corrected-93';
 import {taoHopKeDD} from './mo-hinh-ke/ke-dd.js?v=pt1-complete-055';
 import {taoHopKeM} from './mo-hinh-ke/ke-m.js?v=m4-bon-hop';
 import {taoHopE3,taoHopE4} from './mo-hinh-ke/ke-e.js?v=v3-complete-1';
@@ -12,9 +12,9 @@ import {taoHopKeNho} from './mo-hinh-ke/ke-nho.js?v=2';
 import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
-import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-names-92';
+import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r-corrected-93';
 import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
-import {taoKeHang} from './ke-hang.js?v=rack-r-names-92';
+import {taoKeHang} from './ke-hang.js?v=rack-r-corrected-93';
 import {demoItems} from './du-lieu-mau.js';
 
 import * as THREE from 'three';import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
@@ -467,11 +467,11 @@ taoHopKeNho({THREE,smallRack,mat,steel,beam,dark});
 rackRegistry[9].scale.y=1.45;smallRack.scale.y=1.20;
 
 // Phải: KỆ R DÂY ĐAI sát tường ngăn, rồi 4 kệ giống KỆ A BẠC ĐẠN (23 ô, 8.05m): KỆ Q, KỆ P, KỆ O, KỆ N.
-// Kệ R gồm hai khung liền nhau; khung trong R0–R6, khung ngoài R0–R7, cùng chiều cao.
+// Kệ R gồm hai khung liền nhau; khung ngoài R0–R6, khung trong R0–R7, cùng chiều cao.
 const rackR=rack(4.30,4.65,6.8,1.05,'x',10,{style:'frame',levels:0,roof:false,rail:false,noPosts:true});
 rackR.scale.y=1.45;
 const rackRParts=[];
-for(const [x,levels,columns] of [[1.77,7,5],[-1.77,8,6]]){
+for(const [x,levels,columns] of [[1.77,8,6],[-1.77,7,5]]){
  const g=new THREE.Group(),width=3.16,height=3.15,depth=1.05,frameColor=mat(x>0?'#214d78':'#777c7d');
  for(const xx of [-width/2,width/2])for(const z of [-depth/2,depth/2]){const post=new THREE.Mesh(new THREE.BoxGeometry(.075,height,.075),frameColor);post.position.set(xx,height/2,z);g.add(post)}
  for(let i=0;i<=levels;i++){const shelf=new THREE.Mesh(new THREE.BoxGeometry(width,.065,depth),dark);shelf.position.set(0,.05+i*(height-.10)/levels,0);g.add(shelf)}
@@ -882,12 +882,12 @@ for(const {group,levels,columns,section} of rackRParts){
  for(let level=0;level<levels;level++){
   const y=.05+level*step+.09;
   const title=makeRLabel(`R ${section} ${level}`,.29,.09,46);title.position.set(section==='trong'?width/2-.19:-width/2+.19,y+.10,-.59);title.userData.levelTag={level,side:'all'};
-  if(section==='ngoài' && level===0){
+  if(section==='trong' && level===0){
    for(const [column,text] of [[6,'09TBP-BE0450'],[1,'09TBP-BE0117']]){
     const code=makeRLabel(text,.43,.08,46);code.position.set(width/2-(column-.5)*width/columns,y,-.59);
    }
   }
-  if(section==='trong' && level===0){
+  if(section==='ngoài' && level===0){
    for(const [column,text] of [[5,'09TBP-SO0132'],[4,'09TBP-SO0131'],[3,'09TBP-SO0130'],[2,'09TBP-SO0129']]){
     const code=makeRLabel(text,.50,.08,46);code.position.set(width/2-(column-.5)*width/columns,y,-.59);
    }
