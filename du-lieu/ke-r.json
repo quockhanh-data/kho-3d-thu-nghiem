@@ -158,5 +158,53 @@
     "level": "1",
     "bin": "1",
     "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0125",
+    "name": "Dây đai F1 250 x 1810 (AARF-01363)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "2",
+    "bin": "7",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0126",
+    "name": "Dây đai F1 180 x 5440 (AARF-01364) băng tải",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "2",
+    "bin": "6",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0127",
+    "name": "Dây đai F1 180 x 4037 (AARF-01381)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "2",
+    "bin": "5",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0129",
+    "name": "Dây curoa TP 1040-8MGT-50 (AARZ-01287)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "2",
+    "bin": "3",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0130",
+    "name": "Dây đai F-1 35 x 1915 (AARF-01362)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "2",
+    "bin": "2",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0131",
+    "name": "Dây đai F-1 35 x 2110 (AARF-01361)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "2",
+    "bin": "1",
+    "section": "trong"
   }
 ]
