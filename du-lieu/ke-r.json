@@ -102,5 +102,61 @@
     "level": "4",
     "bin": "1",
     "section": "ngoài"
+  },
+  {
+    "code": "09TBP-BE0124",
+    "name": "Dây curoa răng 25 AT10/3000",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "7",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0123",
+    "name": "Dây curoa răng trước dao cắt GT3-2400-8MGT3 Z=300 B=20 (AARZ-01286)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "6",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0122",
+    "name": "Dây curoa răng 25 AT10-1210 (AARZ-01273)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "5",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0121",
+    "name": "Dây curoa răng 5M-25 x 1420, Z=284 (AARZ-01281) (01386)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "4",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0120",
+    "name": "Dây curoa nhám 30 x 945 (AARF-01533)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "3",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0119",
+    "name": "Dây curoa răng 25 AT10/1260 (AARZ-01274)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "2",
+    "section": "trong"
+  },
+  {
+    "code": "09TBP-BE0118",
+    "name": "Dây curoa 2000-8MGT-50 (AARZ-01272)",
+    "rack": "KỆ R DÂY ĐAI",
+    "level": "1",
+    "bin": "1",
+    "section": "trong"
   }
 ]
