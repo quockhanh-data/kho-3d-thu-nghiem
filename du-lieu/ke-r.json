@@ -267,7 +267,7 @@
     "code": "09TBP-IN0072",
     "name": "Dây curoa nhựa 2mm (45*830)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "7",
     "section": "trong"
   },
@@ -275,7 +275,7 @@
     "code": "09TBP-BE0384",
     "name": "Dây đai cụm chân đẩy bao AARK-01234 POLY-V-BELT 12 PJ 945",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "6",
     "section": "trong"
   },
@@ -283,7 +283,7 @@
     "code": "09TBP-BE0452",
     "name": "Dây đai cụm chân lấy bao AARK-01234 POLY-V-BELT 12PJ 945 (đẩy bao)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "6",
     "section": "trong"
   },
@@ -291,7 +291,7 @@
     "code": "09TBP-IN0201",
     "name": "Dây đai răng 8M-2272",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "5",
     "section": "trong"
   },
@@ -299,7 +299,7 @@
     "code": "09TBP-IN0165",
     "name": "Dây curoa răng 1190-14MGT-40",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "4",
     "section": "trong"
   },
@@ -307,7 +307,7 @@
     "code": "09TBP-IN0164",
     "name": "Dây curoa răng 1260-14MGT-40",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "3",
     "section": "trong"
   },
@@ -315,7 +315,7 @@
     "code": "09TBP-IN0155",
     "name": "Dây curoa răng Gates 840H-31 mm (máy in 6 màu TW) 3496SS Z168",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "2",
     "section": "trong"
   },
@@ -323,7 +323,7 @@
     "code": "09TBP-IN0140",
     "name": "Dây curoa B2489",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "4",
+    "level": "5",
     "bin": "1",
     "section": "trong"
   },
@@ -331,7 +331,7 @@
     "code": "09TBP-IN0071",
     "name": "Dây curoa nhựa 2mm (45*2450)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "5",
+    "level": "6",
     "bin": "7",
     "section": "trong"
   },
@@ -339,7 +339,7 @@
     "code": "09TBP-IN0070",
     "name": "Dây curoa nhựa 2mm (45*2250)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "5",
+    "level": "6",
     "bin": "6",
     "section": "trong"
   },
@@ -347,7 +347,7 @@
     "code": "09TBP-IN0069",
     "name": "Dây curoa nhựa 2mm (45*1950)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "5",
+    "level": "6",
     "bin": "5",
     "section": "trong"
   },
@@ -355,7 +355,7 @@
     "code": "09TBP-IN0068",
     "name": "Dây curoa nhựa 2mm (45*1930)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "5",
+    "level": "6",
     "bin": "4",
     "section": "trong"
   },
@@ -363,7 +363,7 @@
     "code": "09TBP-IN0067",
     "name": "Dây curoa nhựa 2mm (45*1280)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "5",
+    "level": "6",
     "bin": "3",
     "section": "trong"
   },
@@ -371,7 +371,7 @@
     "code": "09TBP-IN0066",
     "name": "Dây curoa C200",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "5",
+    "level": "6",
     "bin": "2",
     "section": "trong"
   },
@@ -379,7 +379,7 @@
     "code": "09TBP-IN0052",
     "name": "Dây đai treo thắng cuộn (dây thắng in 100*5)",
     "rack": "KỆ R DÂY ĐAI",
-    "level": "5",
+    "level": "6",
     "bin": "1",
     "section": "trong"
   }
