@@ -1055,10 +1055,10 @@ function makeRackTag(code,x,z,tagY=3.8){
   name.textContent=title;
   kind.textContent=detail;
   button.append(name,kind,document.createElement('i'));
-  signMeasure.font='700 13px "Segoe UI",system-ui,sans-serif';
+  signMeasure.font='700 11px "Segoe UI",system-ui,sans-serif';
   const titleWidth=signMeasure.measureText(title).width;
-  signMeasure.font='600 11px "Segoe UI",system-ui,sans-serif';
-  const halfWidth=Math.ceil(Math.max(56,titleWidth,signMeasure.measureText(detail).width)/2)+9;
+  signMeasure.font='600 9px "Segoe UI",system-ui,sans-serif';
+  const halfWidth=Math.ceil(Math.max(46,titleWidth,signMeasure.measureText(detail).width)/2)+7;
   button.style.width=(halfWidth*2)+'px';
   button.title=[title,detail].filter(Boolean).join(' · ');
   button.setAttribute('aria-label','Chỉ đường đến '+button.title);
@@ -1084,8 +1084,8 @@ function positionRackPins(){
     if(visible && (!routeRackIds.size||active) && p.z>=-1 && p.z<=1 && x>0 && x<w && y>=0 && y<h){
       for(const [sx,sy] of [[0,30],[-28,32],[28,32],[0,48],[-54,38],[54,38]]){
         const cx=Math.max(half+3,Math.min(w-half-3,x+sx)),cy=y-sy;
-        if(cy<22||used.some(a=>Math.abs(a.x-cx)<half+a.half+7&&Math.abs(a.y-cy)<48))continue;
-        if(used.some(a=>Math.abs(a.x-x)<a.half+6&&Math.abs(a.y-y)<23||Math.abs(a.px-cx)<half+6&&Math.abs(a.py-cy)<23))continue;
+        if(cy<22||used.some(a=>Math.abs(a.x-cx)<half+a.half+7&&Math.abs(a.y-cy)<38))continue;
+        if(used.some(a=>Math.abs(a.x-x)<a.half+6&&Math.abs(a.y-y)<18||Math.abs(a.px-cx)<half+6&&Math.abs(a.py-cy)<18))continue;
         tx=cx;ty=cy;used.push({x:cx,y:cy,half,px:x,py:y});break;
       }
     }
