@@ -1021,24 +1021,105 @@ const rackTagTitles={
   E01:['KỆ E','THIẾT BỊ ĐIỆN',34,22],
   I01:['KỆ I','THIẾT BỊ ĐIỆN',34,22]
 };
+const tagLayer=document.createElement('div');
+tagLayer.className='rack-pins';
+canvas.after(tagLayer);
+const rackPicker=document.createElement('select');
+rackPicker.id='rackPicker';
+rackPicker.setAttribute('aria-label','Chọn kệ để chỉ đường');
+rackPicker.add(new Option('Chọn kệ',''));
+rackPicker.options[0].disabled=true;
+const pinToggle=new Option('Ẩn nhãn kệ','toggle');
+rackPicker.add(pinToggle);
+document.getElementById('home').after(rackPicker);
+function buildRackOptions(){
+  const sorted=[...racks].sort((a,b)=>a.tag.button.title.localeCompare(b.tag.button.title,'vi',{numeric:true}));
+  for(const r of sorted)rackPicker.add(new Option(r.tag.button.title,'rack:'+r.id));
+}
+rackPicker.onchange=()=>{
+  const value=rackPicker.value;
+  rackPicker.selectedIndex=0;
+  if(value==='toggle'){
+    tagLayer.hidden=!tagLayer.hidden;
+    if(!tagLayer.hidden)positionRackPins();
+    pinToggle.textContent=tagLayer.hidden?'Hiện nhãn kệ':'Ẩn nhãn kệ';
+  }else navigateToRack(racks.find(r=>'rack:'+r.id===value));
+};
 function makeRackTag(code,x,z,tagY=3.8){
-  const c=document.createElement('canvas');c.width=280;c.height=96;const q=c.getContext('2d');
-  q.fillStyle='#15527d';q.beginPath();q.roundRect(6,6,268,84,18);q.fill();
-  q.strokeStyle='rgba(255,255,255,0.32)';q.lineWidth=3;q.stroke();
-  q.fillStyle='#fff';q.textAlign='center';q.textBaseline='middle';
-  const t=rackTagTitles[code];
-  if(t){
-    q.font=`bold ${t[2]}px system-ui`;q.fillText(t[0],140,33);
-    q.font=`bold ${t[3]}px system-ui`;q.fillText(t[1],140,66);
-  }else{
-    q.font='bold 46px system-ui';q.fillText(code,140,48);
+  const [title,detail]=rackTagTitles[code]||[code,''];
+  const button=document.createElement('button');
+  button.type='button';
+  button.className='rack-pin';
+  button.textContent=title.replace(/^KỆ /i,'');
+  button.classList.toggle('wide',button.textContent.length>1);
+  button.title=[title,detail].filter(Boolean).join(' · ');
+  button.setAttribute('aria-label','Chỉ đường đến '+button.title);
+  button.hidden=true;
+  button.onclick=()=>navigateToRack(racks.find(r=>r.id===code));
+  tagLayer.append(button);
+  return {position:new THREE.Vector3(x,tagY,z),button,visible:true};
+}
+const pinPoint=new THREE.Vector3();
+function positionRackPins(){
+  if(tagLayer.hidden)return;
+  const w=canvas.clientWidth,h=canvas.clientHeight,used=[];
+  const pinKey=w+':'+h+':'+camera.fov+':'+camera.matrixWorld.elements.join(',')+':'+filterTargetRacks+':'+[...routeRackIds].join(',');
+  if(positionRackPins.last===pinKey)return;
+  positionRackPins.last=pinKey;
+  const ordered=routeRackIds.size?[...racks].sort((a,b)=>Number(routeRackIds.has(b.id))-Number(routeRackIds.has(a.id))):racks;
+  for(const r of ordered){
+    const {button,position,visible}=r.tag,active=routeRackIds.has(r.id);
+    const p=pinPoint.copy(position).project(camera);
+    const x=Math.round((1+p.x)*w/2),y=Math.round((1-p.y)*h/2);
+    const half=button.textContent.length>1?25:15;
+    let ty=null;
+    if(visible && p.z>=-1 && p.z<=1 && x>=half && x<=w-half && y>=0 && y<=h){
+      for(const offset of [0,-10,10,-19,19]){
+        const cy=y+offset;
+        if(cy<15||cy>h-15||used.some(a=>Math.abs(a.x-x)<half+a.half+3&&Math.abs(a.y-cy)<32))continue;
+        ty=cy;
+        used.push({x,y:cy,half});
+        break;
+      }
+    }
+    if(button.hidden!==(ty===null))button.hidden=ty===null;
+    if(ty===null)continue;
+    button.classList.toggle('target',active);
+    const transform='translate('+x+'px,'+ty+'px) translate(-50%,-50%)';
+    if(button.style.transform!==transform)button.style.transform=transform;
   }
-  const tex=new THREE.CanvasTexture(c);tex.colorSpace=THREE.SRGBColorSpace;
-  const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:tex,transparent:true,depthTest:false}));
-  sp.position.set(x,tagY,z);
-  sp.scale.set(t?2.15:1.35,t?.76:.5,1);
-  scene.add(sp);
-  return sp;
+}
+function navigateToRack(r){
+  if(!r)return;
+  if(activeTrip){toast('Hãy đóng lộ trình nhiều điểm trước khi chọn kệ.');return}
+  const route=routePoints(r,null);
+  if(!route||route.points.length<2){toast('Chưa tìm được đường đến kệ này.');return}
+  activeTrip=null;
+  selectedItem=null;
+  closeSearchPanel();
+  restoreRackColors();
+  routeRackIds=new Set([r.id]);
+  applyRackFilter();
+  lightRack(r,.18);
+  drawRoute(r,null,null,route);
+  $('top').click();
+  const bounds=new THREE.Box3().setFromPoints(route.points.map(p=>new THREE.Vector3(p.x,0,p.z)));
+  bounds.expandByPoint(new THREE.Vector3(r.x,0,r.z));
+  const center=bounds.getCenter(new THREE.Vector3()),size=bounds.getSize(new THREE.Vector3());
+  const narrow=canvas.clientWidth<=760;
+  const height=Math.max(21,Math.min(82,Math.max(size.z+6,(size.x+5)/camera.aspect)/(2*Math.tan(camera.fov*Math.PI/360)*(narrow ? .66 : .83))));
+  const cz=center.z+(narrow?height*.08:0);
+  controls.target.set(center.x,0,cz);
+  camera.position.set(center.x,height,cz+.01);
+  controls.update();
+  setTripCollapsed(false,1);
+  $('tripEdit').hidden=true;
+  $('tripNav').hidden=true;
+  $('tripSteps').innerHTML='<button type="button" class="trip-step active"><span class="trip-num">1</span><span class="trip-info"><b></b><span>Xem cận cảnh kệ</span></span></button>';
+  $('tripSteps').querySelector('b').textContent=r.tag.button.title;
+  $('tripSteps').firstElementChild.onclick=()=>focusRack(r);
+  $('tripBar').hidden=false;
+  $('statline').textContent=r.tag.button.title;
 }
 const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const maxY=new THREE.Box3().setFromObject(g).max.y;const tag=makeRackTag(id,g.userData.x,g.userData.z,maxY+0.52);return{id,section,group:g,tag,...g.userData}});
 const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./du-lieu/danh-sach.json?v=pt1-complete-055',{signal:controller.signal,cache:'no-cache'});if(!response.ok)throw new Error('Không tải được danh sách kệ');const files=await response.json();if(!Array.isArray(files)||files.some(f=>typeof f!=='string'||!/^ke-[a-z0-9-]+\.json$/.test(f))||new Set(files).size!==files.length)throw new Error('Danh sách kệ không hợp lệ');const groups=await Promise.all(files.map(async file=>{const r=await fetch('./du-lieu/'+file+'?v=pt1-complete-055',{signal:controller.signal,cache:'no-cache'});if(!r.ok)throw new Error('Không tải được dữ liệu kệ');const data=await r.json();if(!Array.isArray(data))throw new Error('Dữ liệu kệ không hợp lệ');return data}));const data=groups.flat();if(new Set(data.map(i=>String(i.code||'').toLowerCase())).size!==data.length)throw new Error('Mã vật tư bị trùng');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};const changedRacks=new Set(['A01','C04','I01','L01','B07']);if(changedRacks.has(rackId(shared.rack))&&rackId(item.rack)===rackId(shared.rack)&&String(item.bin??'')===String(shared.bin??'')&&String(item.binRow??'')===String(shared.binRow??'')&&levelNumber(item.level)===levelNumber(shared.level)+1)merged.level=shared.level;for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;updateBinCodeMarkers();renderItems();$('addItem').disabled=false;}
@@ -1484,11 +1565,11 @@ function highlightTargetLevelTags(r,item){
   }
   return levelTagHighlights;
 }
-function drawRoute(r,item,box){
+function drawRoute(r,item,box,preparedRoute=null){
   clearRoute();
   let boxPos=null;
   if(box){boxPos=new THREE.Vector3();box.getWorldPosition(boxPos)}
-  const route=routePoints(r,item,boxPos);
+  const route=preparedRoute||routePoints(r,item,boxPos);
   if(!route||route.points.length<2){toast('Chưa tìm được lối đi phù hợp đến kệ này.');return 0}
   const curvePath=buildSmoothCurvePath(route.points);
   if(!curvePath)return 0;
@@ -2165,6 +2246,7 @@ $('resetLocalData').onclick=()=>{
 
 khoiTaoTuongTacHop({THREE,canvas,camera,drawers:demoDrawers,rackA:rackRegistry[3],smallRack,rackK,rackE,rackI,rackX,rackV,rackL,rackM,rackDD,rackD,rackC,rackB,rackG,rackF,rackN,rackO,rackP,rackQ,getItems:()=>items,rackId,levelNumber,onShowItem:showItem,isPicked:code=>pickCodes.includes(code),onTogglePick:togglePickCode,onBoxOpened:()=>switchPanelTab('search')});
 function resize(){const w=canvas.clientWidth,h=canvas.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h,false)}addEventListener('resize',resize);resize();let lastAnimTime=performance.now();
+buildRackOptions();
 function animate(){
   requestAnimationFrame(animate);
   const now=performance.now(),dt=Math.min(0.05,(now-lastAnimTime)/1000),t=now/1000;
@@ -2196,6 +2278,7 @@ function animate(){
   updateCameraFlight();
   controls.update();
   renderer.render(scene,camera);
+  positionRackPins();
   if(viewStatus&&!renderer.getContext().isContextLost())viewStatus.hidden=true;
 }
 

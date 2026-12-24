@@ -241,3 +241,25 @@ aside[hidden],.box-details[hidden],.results[hidden],.statline[hidden],#tabSearch
 #tripFilter svg{grid-area:1/1}
 #tripFilter{position:relative}
 #tripFilter svg.eye-closed{position:absolute;left:10px}
+
+.rack-pins{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.rack-pin{
+ position:absolute;left:0;top:0;pointer-events:auto;touch-action:manipulation;
+ width:30px;height:28px;padding:0;border-radius:9px;border:1px solid #98b8cc;
+ background:#fffffff2;color:#103e5b;box-shadow:0 1px 3px #0d294735;
+ font:700 14px/1 system-ui,sans-serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.rack-pin.wide{width:50px;font-size:12px}
+.rack-pin:hover,.rack-pin:focus-visible{color:white;background:#006796;border-color:white}
+.rack-pin.target{color:#332102;background:#ffcf58;border-color:#fff;box-shadow:0 0 0 2px #865400}
+.rack-pin[hidden]{display:none}
+
+#rackPicker{font:600 13px system-ui;color:#164765;background:white;border:1px solid #c9d9e3;border-radius:7px;width:94px;padding:6px;cursor:pointer;flex:none}
+.controls:has(#rackPicker){flex-wrap:wrap}
+@media(max-width:760px){
+ #rackPicker{min-height:38px;width:86px;padding:4px}
+ .controls:has(#tripFilter:not([hidden])) #home span,.controls:has(#tripFilter:not([hidden])) #top span{display:none}
+ .controls #tripFilter{margin-left:auto;font-size:12px;padding-inline:6px}
+ .controls #tripFilter svg.eye-closed{left:6px}
+}
+@media(pointer:coarse){.rack-pin:before{content:"";position:absolute;inset:-2px}}
