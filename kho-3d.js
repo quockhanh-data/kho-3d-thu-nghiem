@@ -1050,14 +1050,17 @@ function makeRackTag(code,x,z,tagY=3.8){
   const button=document.createElement('button');
   button.type='button';
   button.className='rack-pin';
-  button.textContent=title.replace(/^KỆ /i,'');
-  button.classList.toggle('wide',button.textContent.length>1);
+  const prefix=document.createElement('span'),letter=document.createElement('strong');
+  prefix.textContent='Kệ ';
+  letter.textContent=title.replace(/^KỆ /i,'').replace(/^NHỎ$/,'Nhỏ');
+  button.append(prefix,letter,document.createElement('i'));
+  button.classList.toggle('wide',letter.textContent.length>1);
   button.title=[title,detail].filter(Boolean).join(' · ');
   button.setAttribute('aria-label','Chỉ đường đến '+button.title);
   button.hidden=true;
   button.onclick=()=>navigateToRack(racks.find(r=>r.id===code));
   tagLayer.append(button);
-  return {position:new THREE.Vector3(x,tagY,z),button,visible:true};
+  return {position:new THREE.Vector3(x,tagY-.48,z),button,visible:true};
 }
 const pinPoint=new THREE.Vector3();
 function positionRackPins(){
@@ -1071,21 +1074,29 @@ function positionRackPins(){
     const {button,position,visible}=r.tag,active=routeRackIds.has(r.id);
     const p=pinPoint.copy(position).project(camera);
     const x=Math.round((1+p.x)*w/2),y=Math.round((1-p.y)*h/2);
-    const half=button.textContent.length>1?25:15;
-    let ty=null;
-    if(visible && p.z>=-1 && p.z<=1 && x>=half && x<=w-half && y>=0 && y<=h){
-      for(const offset of [0,-10,10,-19,19]){
-        const cy=y+offset;
-        if(cy<15||cy>h-15||used.some(a=>Math.abs(a.x-x)<half+a.half+3&&Math.abs(a.y-cy)<32))continue;
-        ty=cy;
-        used.push({x,y:cy,half});
-        break;
+    const half=button.classList.contains('wide')?38:25;
+    let tx,ty;
+    if(visible && (!routeRackIds.size||active) && p.z>=-1 && p.z<=1 && x>0 && x<w && y>=0 && y<h){
+      for(const [sx,sy] of [[0,23],[0,34],[-20,26],[20,26]]){
+        const cx=Math.max(half+3,Math.min(w-half-3,x+sx)),cy=y-sy;
+        if(cy<15||used.some(a=>Math.abs(a.x-cx)<half+a.half+12&&Math.abs(a.y-cy)<38))continue;
+        if(used.some(a=>Math.abs(a.x-x)<a.half+6&&Math.abs(a.y-y)<19||Math.abs(a.px-cx)<half+6&&Math.abs(a.py-cy)<19))continue;
+        tx=cx;ty=cy;used.push({x:cx,y:cy,half,px:x,py:y});break;
       }
     }
-    if(button.hidden!==(ty===null))button.hidden=ty===null;
-    if(ty===null)continue;
+    const hide=ty===undefined;
+    if(button.hidden!==hide)button.hidden=hide;
+    if(hide)continue;
     button.classList.toggle('target',active);
-    const transform='translate('+x+'px,'+ty+'px) translate(-50%,-50%)';
+    const dx=x-tx,dy=y-ty-11.5;
+    if(button.dataset.offset!==dx+','+dy){
+      button.dataset.offset=dx+','+dy;
+      button.style.setProperty('--dx',dx+'px');
+      button.style.setProperty('--dy',dy+'px');
+      button.style.setProperty('--angle',Math.atan2(-dx,dy)+'rad');
+      button.style.setProperty('--length',Math.hypot(dx,dy)+'px');
+    }
+    const transform='translate('+tx+'px,'+ty+'px) translate(-50%,-50%)';
     if(button.style.transform!==transform)button.style.transform=transform;
   }
 }
