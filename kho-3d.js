@@ -1045,22 +1045,27 @@ rackPicker.onchange=()=>{
     pinToggle.textContent=tagLayer.hidden?'Hiện nhãn kệ':'Ẩn nhãn kệ';
   }else navigateToRack(racks.find(r=>'rack:'+r.id===value));
 };
+const signMeasure=document.createElement('canvas').getContext('2d');
 function makeRackTag(code,x,z,tagY=3.8){
   const [title,detail]=rackTagTitles[code]||[code,''];
   const button=document.createElement('button');
   button.type='button';
   button.className='rack-pin';
-  const prefix=document.createElement('span'),letter=document.createElement('strong');
-  prefix.textContent='Kệ ';
-  letter.textContent=title.replace(/^KỆ /i,'').replace(/^NHỎ$/,'Nhỏ');
-  button.append(prefix,letter,document.createElement('i'));
-  button.classList.toggle('wide',letter.textContent.length>1);
+  const name=document.createElement('strong'),kind=document.createElement('span');
+  name.textContent=title;
+  kind.textContent=detail;
+  button.append(name,kind,document.createElement('i'));
+  signMeasure.font='700 13px "Segoe UI",system-ui,sans-serif';
+  const titleWidth=signMeasure.measureText(title).width;
+  signMeasure.font='600 11px "Segoe UI",system-ui,sans-serif';
+  const halfWidth=Math.ceil(Math.max(56,titleWidth,signMeasure.measureText(detail).width)/2)+9;
+  button.style.width=(halfWidth*2)+'px';
   button.title=[title,detail].filter(Boolean).join(' · ');
   button.setAttribute('aria-label','Chỉ đường đến '+button.title);
   button.hidden=true;
   button.onclick=()=>navigateToRack(racks.find(r=>r.id===code));
   tagLayer.append(button);
-  return {position:new THREE.Vector3(x,tagY-.48,z),button,visible:true};
+  return {position:new THREE.Vector3(x,tagY-.48,z),button,halfWidth,visible:true};
 }
 const pinPoint=new THREE.Vector3();
 function positionRackPins(){
@@ -1074,13 +1079,13 @@ function positionRackPins(){
     const {button,position,visible}=r.tag,active=routeRackIds.has(r.id);
     const p=pinPoint.copy(position).project(camera);
     const x=Math.round((1+p.x)*w/2),y=Math.round((1-p.y)*h/2);
-    const half=button.classList.contains('wide')?38:25;
+    const half=r.tag.halfWidth;
     let tx,ty;
     if(visible && (!routeRackIds.size||active) && p.z>=-1 && p.z<=1 && x>0 && x<w && y>=0 && y<h){
-      for(const [sx,sy] of [[0,23],[0,34],[-20,26],[20,26]]){
+      for(const [sx,sy] of [[0,30],[-28,32],[28,32],[0,48],[-54,38],[54,38]]){
         const cx=Math.max(half+3,Math.min(w-half-3,x+sx)),cy=y-sy;
-        if(cy<15||used.some(a=>Math.abs(a.x-cx)<half+a.half+12&&Math.abs(a.y-cy)<38))continue;
-        if(used.some(a=>Math.abs(a.x-x)<a.half+6&&Math.abs(a.y-y)<19||Math.abs(a.px-cx)<half+6&&Math.abs(a.py-cy)<19))continue;
+        if(cy<22||used.some(a=>Math.abs(a.x-cx)<half+a.half+7&&Math.abs(a.y-cy)<48))continue;
+        if(used.some(a=>Math.abs(a.x-x)<a.half+6&&Math.abs(a.y-y)<23||Math.abs(a.px-cx)<half+6&&Math.abs(a.py-cy)<23))continue;
         tx=cx;ty=cy;used.push({x:cx,y:cy,half,px:x,py:y});break;
       }
     }
@@ -1088,7 +1093,7 @@ function positionRackPins(){
     if(button.hidden!==hide)button.hidden=hide;
     if(hide)continue;
     button.classList.toggle('target',active);
-    const dx=x-tx,dy=y-ty-11.5;
+    const dx=x-tx,dy=y-ty-18;
     if(button.dataset.offset!==dx+','+dy){
       button.dataset.offset=dx+','+dy;
       button.style.setProperty('--dx',dx+'px');
