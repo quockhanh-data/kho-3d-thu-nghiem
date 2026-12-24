@@ -13,7 +13,7 @@ import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r4-new-105';
-import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=nhin-ke-1';
+import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=tray-face-2';
 import {taoKeHang} from './ke-hang.js?v=rack-r4-new-105';
 import {demoItems} from './du-lieu-mau.js';
 
@@ -1122,7 +1122,16 @@ function navigateToRack(r){
   $('statline').textContent=r.tag.button.title;
 }
 const racks=rackRegistry.map((g,i)=>{const id=rackCodes[i],section=i<3?'Khúc 1':i<18?'Khúc 2':'Kho lạnh · Khúc 3';g.userData.rackId=id;g.userData.section=section;const maxY=new THREE.Box3().setFromObject(g).max.y;const tag=makeRackTag(id,g.userData.x,g.userData.z,maxY+0.52);return{id,section,group:g,tag,...g.userData}});
-const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){const controller=new AbortController(),timeout=setTimeout(()=>controller.abort(),15000);try{const response=await fetch('./du-lieu/danh-sach.json?v=pt1-complete-055',{signal:controller.signal,cache:'no-cache'});if(!response.ok)throw new Error('Không tải được danh sách kệ');const files=await response.json();if(!Array.isArray(files)||files.some(f=>typeof f!=='string'||!/^ke-[a-z0-9-]+\.json$/.test(f))||new Set(files).size!==files.length)throw new Error('Danh sách kệ không hợp lệ');const groups=await Promise.all(files.map(async file=>{const r=await fetch('./du-lieu/'+file+'?v=pt1-complete-055',{signal:controller.signal,cache:'no-cache'});if(!r.ok)throw new Error('Không tải được dữ liệu kệ');const data=await r.json();if(!Array.isArray(data))throw new Error('Dữ liệu kệ không hợp lệ');return data}));const data=groups.flat();if(new Set(data.map(i=>String(i.code||'').toLowerCase())).size!==data.length)throw new Error('Mã vật tư bị trùng');sharedItems=data}catch{sharedLoadError=true}finally{clearTimeout(timeout)}try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};const changedRacks=new Set(['A01','C04','I01','L01','B07']);if(changedRacks.has(rackId(shared.rack))&&rackId(item.rack)===rackId(shared.rack)&&String(item.bin??'')===String(shared.bin??'')&&String(item.binRow??'')===String(shared.binRow??'')&&levelNumber(item.level)===levelNumber(shared.level)+1)merged.level=shared.level;for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;updateBinCodeMarkers();renderItems();$('addItem').disabled=false;}
+const storageKey='warehouse3d-items-v1',deletedKey='warehouse3d-deleted-v1';let sharedItems=[],sharedLoadError=false,items=[],itemsLoading=true;async function loadItems(){try{
+  const result=await initialInventory;
+  if(result.error)throw result.error;
+  sharedItems=result;
+  sharedLoadError=false;
+}catch(error){
+  console.error('Không tải được vật tư',error);
+  sharedLoadError=true;
+}
+try{const saved=JSON.parse(localStorage.getItem(storageKey)||'null'),deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]'),local=Array.isArray(saved)?saved.filter(item=>!demoItems.some(d=>['code','name','quantity','rack','level','bin'].every(key=>item[key]===d[key]))):[];if(!localStorage.getItem('warehouse3d-u-box-top-down-v1')){let changed=false;for(const item of local){const row=String(item.binRow??'');if(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(item.rack)&&['1','2','3','4'].includes(row)){item.binRow=String(5-Number(row));changed=true}}if(changed)localStorage.setItem(storageKey,JSON.stringify(saved));localStorage.setItem('warehouse3d-u-box-top-down-v1','1')}if(!localStorage.getItem('warehouse3d-restore-u-v1')&&!sharedLoadError&&Array.isArray(deleted)){const uCodes=new Set(sharedItems.filter(i=>(['A01','KỆ U','KỆ U VẬT TƯ PHỤ'].includes(i.rack))).map(i=>i.code));localStorage.setItem(deletedKey,JSON.stringify(deleted.filter(code=>!uCodes.has(code))));deleted.splice(0,deleted.length,...deleted.filter(code=>!uCodes.has(code)));localStorage.setItem('warehouse3d-restore-u-v1','1')}items=[...local.map(item=>{const shared=sharedItems.find(x=>x.code?.toLowerCase()===item.code?.toLowerCase());if(!shared)return item;const merged={...shared,...item};const changedRacks=new Set(['A01','C04','I01','L01','B07']);if(changedRacks.has(rackId(shared.rack))&&rackId(item.rack)===rackId(shared.rack)&&String(item.bin??'')===String(shared.bin??'')&&String(item.binRow??'')===String(shared.binRow??'')&&levelNumber(item.level)===levelNumber(shared.level)+1)merged.level=shared.level;for(const key of ['level','bin','binRow'])if(merged[key]==null||merged[key]==='')merged[key]=shared[key];return merged}),...sharedItems.filter(item=>!local.some(x=>x.code?.toLowerCase()===item.code?.toLowerCase())&&!(Array.isArray(deleted)&&deleted.includes(item.code)))]}catch{items=[...sharedItems]}itemsLoading=false;updateBinCodeMarkers();renderItems();$('addItem').disabled=false;}
 let selectedItem=null,currentEditCode=null,activeTrip=null,multiSelectMode=false;const pickCodes=[];let routeGroup=new THREE.Group();scene.add(routeGroup);
 const $=id=>document.getElementById(id),search=$('search'),results=$('results'),editor=$('editor'),form=$('itemForm');
 let filterTargetRacks=false, routeRackIds=new Set();
@@ -1143,7 +1152,7 @@ const RACK_DISPLAY_NAMES={A01:'U VẬT TƯ PHỤ',A02:'S VẬT TƯ PHỤ',A03:'T
 function rackId(value){return RACK_ALIASES[value]||value}function rackFor(item){return racks.find(r=>r.id===rackId(item.rack))}
 function levelNumber(value){return Number(String(value??'').replace(/^U/i,''))}function rackDisplay(id){const rid=rackId(id);return RACK_DISPLAY_NAMES[rid]||id}function locationText(item){const r=rackFor(item);return [item.warehouse?'Kho '+item.warehouse:'',item.rack?'Kệ '+rackDisplay(item.rack):'Chưa gán kệ',item.level!=null&&item.level!==''?(rackId(item.rack)==='X01'&&levelNumber(item.level)===1.5?'Tầng chưa có nhãn (giữa X1 và X2)':rackId(item.rack)==='A01'?'Tầng U'+levelNumber(item.level):'Tầng '+item.level):'Chưa gán tầng',item.face?'Mặt '+item.face:'',item.bin?'Cột '+item.bin:'',item.binRow?'Hộp '+item.binRow:''].filter(Boolean).join(' · ')+(Array.isArray(item.extraLocations)&&item.extraLocations.length?' | Vị trí khác: '+item.extraLocations.map(l=>[l.rack?'Kệ '+rackDisplay(l.rack):'',l.level!=null&&l.level!==''?'Tầng '+l.level:'',l.bin?'Cột '+l.bin:'',l.binRow?'Hộp '+l.binRow:''].filter(Boolean).join(' · ')).join('; '):'')}
 function stockStatus(i){if(i.quantity==null)return 'Chưa có số lượng tồn';if(i.minStock!=null&&Number(i.quantity)<Number(i.minStock))return 'Dưới mức tối thiểu';if(i.maxStock!=null&&Number(i.quantity)>Number(i.maxStock))return 'Trên mức tối đa';if(i.minStock!=null||i.maxStock!=null)return 'Trong mức đã đặt';return 'Chưa đặt mức tồn'}
-function renderItems(){const query=search.value.trim().toLocaleLowerCase('vi');if(!query&&!(multiSelectMode&&pickCodes.length)){ $('statline').textContent=multiSelectMode?`Đã chọn ${pickCodes.length}`:`${items.length} mã vật tư`;results.classList.add('empty');results.textContent=itemsLoading?'Đang tải danh sách vật tư…':sharedLoadError?'Không tải được dữ liệu chung. Vui lòng kiểm tra mạng và tải lại trang.':'Nhập mã hoặc tên vật tư để tìm.';return}const found=items.filter(i=>(query?`${i.code} ${i.name} ${i.warehouse||""} ${i.rack||""} ${rackDisplay(i.rack)} ${i.level||""} ${i.face||""} ${i.bin||""} ${i.binRow||""}`.toLocaleLowerCase('vi').includes(query):pickCodes.includes(i.code)));$('statline').textContent=multiSelectMode?`Đã chọn ${pickCodes.length} · ${found.length} mã`:`${found.length}/${items.length} mã`;if(!found.length){results.textContent=itemsLoading?'Đang tải danh sách vật tư…':sharedLoadError?'Không tải được dữ liệu chung. Vui lòng kiểm tra mạng và tải lại trang.':'Chưa có vật tư hoặc không tìm thấy kết quả.';results.classList.add('empty');return}results.classList.remove('empty');results.innerHTML=found.map(i=>{const adminBtns=isAdmin?`<button data-action="edit" data-code="${esc(i.code)}">Sửa</button><button data-action="delete" data-code="${esc(i.code)}">Xóa</button>`:'';const pickIdx=pickCodes.indexOf(i.code),isPicked=pickIdx>=0;const locs=Array.isArray(i.extraLocations)&&i.extraLocations.length?[i,...i.extraLocations]:[i];const inlineRouteBtn=(!multiSelectMode&&locs.length===1)?`<button class="primary inline-route-btn" data-action="route" data-code="${esc(i.code)}" data-location="0">Chỉ đường</button>`:'';const rightHead=multiSelectMode?`<span class="pick-check" aria-hidden="true">${isPicked?pickIdx+1:''}</span>`:inlineRouteBtn;const extraRouteBtns=(!multiSelectMode&&locs.length>1)?locs.map((loc,index)=>`<button class="primary" data-action="route" data-code="${esc(i.code)}" data-location="${index}">Chỉ đường: ${esc(loc.level||"")} · Cột ${esc(loc.bin||"")} · Hộp ${esc(loc.binRow||"")}</button>`).join(""):'';const actionRow=(extraRouteBtns||adminBtns)?`<div class="itemactions">${extraRouteBtns}${adminBtns}</div>`:'';return `<article class="item ${selectedItem?.code===i.code?'active':''} ${multiSelectMode?'selectable':''} ${multiSelectMode&&isPicked?'picked':''}" ${multiSelectMode?`data-pick-code="${esc(i.code)}"`:''}><div class="itemhead"><span class="code">${esc(i.code)}</span>${rightHead}</div><div class="itemname">${esc(i.name)}</div><div class="loc-chip">📍 ${esc(locationText(i))}</div>${actionRow}</article>`}).join('')}
+function renderItems(){const query=search.value.trim().toLocaleLowerCase('vi');if(!query&&!(multiSelectMode&&pickCodes.length)){ $('statline').textContent=multiSelectMode?`Đã chọn ${pickCodes.length}`:`${items.length} mã vật tư`;results.classList.add('empty');results.textContent=itemsLoading?'Đang tải danh sách vật tư…':sharedLoadError?'Không tải được dữ liệu chung. Vui lòng kiểm tra mạng và tải lại trang.':'Nhập mã hoặc tên vật tư để tìm.';return}const found=items.filter(i=>(query?`${(i.extraLocations||[]).map(loc=>[loc.name,loc.rack,rackDisplay(loc.rack)].join(" ")).join(" ")} ${i.code} ${i.name} ${i.warehouse||""} ${i.rack||""} ${rackDisplay(i.rack)} ${i.level||""} ${i.face||""} ${i.bin||""} ${i.binRow||""}`.toLocaleLowerCase('vi').includes(query):pickCodes.includes(i.code)));$('statline').textContent=multiSelectMode?`Đã chọn ${pickCodes.length} · ${found.length} mã`:`${found.length}/${items.length} mã`;if(!found.length){results.textContent=itemsLoading?'Đang tải danh sách vật tư…':sharedLoadError?'Không tải được dữ liệu chung. Vui lòng kiểm tra mạng và tải lại trang.':'Chưa có vật tư hoặc không tìm thấy kết quả.';results.classList.add('empty');return}results.classList.remove('empty');results.innerHTML=found.map(i=>{const adminBtns=isAdmin?`<button data-action="edit" data-code="${esc(i.code)}">Sửa</button><button data-action="delete" data-code="${esc(i.code)}">Xóa</button>`:'';const pickIdx=pickCodes.indexOf(i.code),isPicked=pickIdx>=0;const locs=Array.isArray(i.extraLocations)&&i.extraLocations.length?[i,...i.extraLocations]:[i];const inlineRouteBtn=(!multiSelectMode&&locs.length===1)?`<button class="primary inline-route-btn" data-action="route" data-code="${esc(i.code)}" data-location="0">Chỉ đường</button>`:'';const rightHead=multiSelectMode?`<span class="pick-check" aria-hidden="true">${isPicked?pickIdx+1:''}</span>`:inlineRouteBtn;const extraRouteBtns=(!multiSelectMode&&locs.length>1)?locs.map((loc,index)=>`<button class="primary" data-action="route" data-code="${esc(i.code)}" data-location="${index}">Chỉ đường · ${esc(locationText({...loc,extraLocations:[]}))}</button>`).join(""):'';const actionRow=(extraRouteBtns||adminBtns)?`<div class="itemactions">${extraRouteBtns}${adminBtns}</div>`:'';return `<article class="item ${selectedItem?.code===i.code?'active':''} ${multiSelectMode?'selectable':''} ${multiSelectMode&&isPicked?'picked':''}" ${multiSelectMode?`data-pick-code="${esc(i.code)}"`:''}><div class="itemhead"><span class="code">${esc(i.code)}</span>${rightHead}</div><div class="itemname">${esc(i.name)}</div><div class="loc-chip">📍 ${esc(locationText(i))}</div>${actionRow}</article>`}).join('')}
 function toast(message){const t=$('toast');t.textContent=message;t.classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>t.classList.remove('show'),3200)}
 function clearRoute(){
   scene.remove(routeGroup);
@@ -1312,20 +1321,57 @@ function findPixelPath(start,goal,grid){
   cells.reverse();
   return cells;
 }
+// A tray consists of several sibling meshes. Keep the hit-test mesh stable.
+const trayCache=new WeakMap();
+function trayParts(box){
+  if(!box)return [];
+  if(trayCache.has(box))return trayCache.get(box);
+  const loc=box.userData.location;
+  if(!loc||!box.parent)return [box];
+  const parts=box.parent.children.filter(o=>{
+    const l=o.userData.location;
+    return o.isMesh&&l&&l.level===loc.level&&l.column===loc.column&&l.row===loc.row&&
+      l.face===loc.face&&l.section===loc.section&&o.userData.linked===box.userData.linked;
+  });
+  for(const part of parts)trayCache.set(part,parts);
+  return parts;
+}
+function trayBounds(box){
+  const bounds=new THREE.Box3();
+  for(const part of trayParts(box))bounds.expandByObject(part);
+  return bounds;
+}
+function sideCodeOf(item){
+  const face=String(item?.face||'').trim().toUpperCase();
+  if(face==='P'||face==='PHẢI')return 'P';
+  if(face==='T'||face==='TRÁI')return 'T';
+  return '';
+}
+// Use the physical side signs so mirrored aisles have opposite orientations.
+function faceDirection(r,item){
+  const side=sideCodeOf(item);
+  if(!side)return 0;
+  const sign=r.group.children.find(o=>o.userData.levelTag?.side===side);
+  return sign?Math.sign(sign.position.z):0;
+}
+function focusDestination(r,item){
+  focusRack(r,faceDirection(r,item));
+}
 function getApproachCandidates(r,item,boxPos=null,off=0.55){
   const hx=(r.axis==='x'?r.len:r.depth)/2,hz=(r.axis==='x'?r.depth:r.len)/2;
   const faces=[],ends=[];
   if(r.axis==='z'){
-    const tz=boxPos?Math.max(r.z-hz+0.35,Math.min(r.z+hz-0.35,boxPos.z)):r.z;
+    const tz=r.z;
     const front={x:r.x+hx+off,z:tz,nx:1,nz:0};
     const back={x:r.x-hx-off,z:tz,nx:-1,nz:0};
     if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
     ends.push({x:r.x,z:r.z+hz+off,nx:0,nz:1},{x:r.x,z:r.z-hz-off,nx:0,nz:-1});
   }else{
-    const tx=boxPos?Math.max(r.x-hx+0.35,Math.min(r.x+hx-0.35,boxPos.x)):r.x;
+    const side=faceDirection(r,item);
+    const tx=r.x;
     const front={x:tx,z:r.z+hz+off,nx:0,nz:1};
     const back={x:tx,z:r.z-hz-off,nx:0,nz:-1};
-    if(r.id==='E01' && [3,4].includes(levelNumber(item?.level)))faces.push(back);else if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
+    if(side)faces.push(side>0?front:back);else if(['B10','A03'].includes(r.id)||r.id==='E01' && [3,4].includes(levelNumber(item?.level)))faces.push(back);else if(item?.face==='sau')faces.push(back,front);else faces.push(front,back);
     ends.push({x:r.x-hx-off,z:r.z,nx:-1,nz:0},{x:r.x+hx+off,z:r.z,nx:1,nz:0});
   }
   return{faces,ends};
@@ -1339,6 +1385,10 @@ function routePoints(r,item,boxPos=null,start={x:3.75,z:12.75},nav=null){
       if(requireMargin&&isPointBlocked(c.x+c.nx*0.35,c.z+c.nz*0.35,obs))continue;
       const path=findPixelPath(start,c,grid);
       if(!path)continue;
+      if(faceDirection(r,item)){
+        const last=path[path.length-1];
+        if((last.z-r.z)*c.nz<r.depth/2||Math.abs(last.x-c.x)>.6)continue;
+      }
       const score=path.length;
       if(score<bestScore){
         bestScore=score;best=path;bestGoal=c;
@@ -1352,6 +1402,7 @@ function routePoints(r,item,boxPos=null,start={x:3.75,z:12.75},nav=null){
     const faceRes=tryGroup(faces,margin);
     if(faceRes)return faceRes;
   }
+  if(faceDirection(r,item))return null;
   const {ends}=getApproachCandidates(r,item,boxPos,0.55);
   const endRes=tryGroup(ends,false);
   if(endRes)return endRes;
@@ -1510,16 +1561,18 @@ function addRouteStop(endPt){
 function addTargetHighlightVisuals(r,item,box,boxPos,endPt,goal,active=true){
   let beacon=null,cageMat=null;
   if(box&&boxPos){
-    const bb=new THREE.Box3().setFromObject(box),size=new THREE.Vector3(),center=new THREE.Vector3();
+    const bb=trayBounds(box),size=new THREE.Vector3(),center=new THREE.Vector3();
     bb.getSize(size);bb.getCenter(center);
-    const cageGeo=new THREE.BoxGeometry(size.x+0.06,size.y+0.06,size.z+0.06);
+    const cageGeo=new THREE.BoxGeometry(size.x+0.025,size.y+0.02,size.z+0.035);
     cageMat=new THREE.LineBasicMaterial({color:active?'#f59e0b':'#38bdf8',transparent:true,opacity:active?0.98:0.85});
     const cage=new THREE.LineSegments(new THREE.EdgesGeometry(cageGeo),cageMat);
+    cage.renderOrder=5; cageMat.depthWrite=false;
     cage.position.copy(center);routeGroup.add(cage);
     const shell=new THREE.Mesh(cageGeo,new THREE.MeshBasicMaterial({color:active?'#fbbf24':'#38bdf8',transparent:true,opacity:active?0.34:0.20,depthWrite:false}));
     shell.position.copy(center);routeGroup.add(shell);
     if(active){
-      const gx=goal?.x??endPt.x,gz=goal?.z??endPt.z;
+      const side=faceDirection(r,item);
+      const gx=goal?.x??endPt.x,gz=side?r.z+side:(goal?.z??endPt.z);
       if(r.axis==='z')beacon=gx<r.x?addFloatingBeacon(bb.min.x-0.18,center.y,center.z,'+x'):addFloatingBeacon(bb.max.x+0.18,center.y,center.z,'-x');
       else beacon=gz<r.z?addFloatingBeacon(center.x,center.y,bb.min.z-0.18,'+z'):addFloatingBeacon(center.x,center.y,bb.max.z+0.18,'-z');
     }
@@ -1538,7 +1591,7 @@ function addTargetHighlightVisuals(r,item,box,boxPos,endPt,goal,active=true){
 function highlightTargetLevelTags(r,item){
   const hasTargetLevel=item?.level!=null&&String(item.level).trim()!=='';
   const targetLevel=levelNumber(item?.level);
-  const faceVal=String(item?.face||'').trim().toUpperCase();
+  const faceVal=sideCodeOf(item);
   const targetSide=(faceVal==='T'||faceVal==='TRÁI')?'T':(faceVal==='P'||faceVal==='PHẢI')?'P':null;
   const levelTagHighlights=[];
   if(hasTargetLevel&&Number.isInteger(targetLevel)&&targetLevel>=0){
@@ -1568,7 +1621,7 @@ function highlightTargetLevelTags(r,item){
 function drawRoute(r,item,box,preparedRoute=null){
   clearRoute();
   let boxPos=null;
-  if(box){boxPos=new THREE.Vector3();box.getWorldPosition(boxPos)}
+  if(box)boxPos=trayBounds(box).getCenter(new THREE.Vector3());
   const route=preparedRoute||routePoints(r,item,boxPos);
   if(!route||route.points.length<2){toast('Chưa tìm được lối đi phù hợp đến kệ này.');return 0}
   const curvePath=buildSmoothCurvePath(route.points);
@@ -1586,13 +1639,16 @@ function drawRoute(r,item,box,preparedRoute=null){
   return totalLen;
 }
 function highlightMatchedBox(box){
+  for(const part of trayParts(box))if(!highlightedBoxes.includes(part))highlightTrayPart(part);
+}
+function highlightTrayPart(box){
   if(!box)return;
   if(!box.userData.baseMaterial)box.userData.baseMaterial=box.material;
   box.material=box.material.clone();
-  if(box.material.transparent)box.material.opacity=.3;
+  if(box.material.transparent)box.material.opacity=.18;
   box.material.emissive?.set('#ffb300');
-  box.material.emissiveIntensity=1.2;
-  box.material.color?.set('#ffdc63');
+  box.material.emissiveIntensity=.5;
+  box.material.color?.set('#f6b733');
   if(!highlightedBoxes.includes(box))highlightedBoxes.push(box);
 }
 function setTripCollapsed(collapsed,count){
@@ -1609,10 +1665,11 @@ function updateTripBarSingle(item,r){
   if($('tripEdit'))$('tripEdit').hidden=false;
   $('tripNav').hidden=true;
   $('tripSteps').innerHTML=`<button type="button" class="trip-step active" data-focus-single="1"><span class="trip-num">1</span><span class="trip-info"><b>${esc(item.code)} · ${esc(item.name||'')}</b><span>${esc(formatShortTripLoc(r,item))}</span></span></button>`;
-  $('tripSteps').firstElementChild?.addEventListener('click',()=>focusRack(r));
+  $('tripSteps').firstElementChild?.addEventListener('click',()=>focusDestination(r,item));
   $('tripBar').hidden=false;
 }
 function showItem(item){
+  activeTrip=null;
   activeTrip=null;
   const r=rackFor(item);
   if(!r){toast('Mặt hàng chưa được gán vào dãy kệ.');return}
@@ -1728,7 +1785,7 @@ function findPickBox(r,item){
   const col=Number(item.bin),level=levelNumber(item.level),row=level===4&&r.id==='C04'?item.binRow:Number(item.binRow);
   if(!col||!row||!Number.isFinite(level))return null;
   const modelRow=(r.id==='A01'||r.id==='X02')?5-row:row;
-  return r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===modelRow&&(!['B03','C02','C03','KD1','KC1','KB1','N01','O01','P01','Q01'].includes(r.id)||o.userData.location?.face===String(item.face||'P').toUpperCase()))||null;
+  return r.group.children.find(o=>o.userData.location?.level===level&&o.userData.location?.column===col&&o.userData.location?.row===modelRow&&(!['B03','C02','C03','KD1','KC1','KB1','N01','O01','P01','Q01'].includes(r.id)||o.userData.location?.face===sideCodeOf(item)))||null;
 }
 function addNumberedStop(n,point,color='#176b94',y=1.25,size=0.34){
   const c=document.createElement('canvas');c.width=128;c.height=128;const ctx=c.getContext('2d');
@@ -1745,7 +1802,7 @@ function buildTripFromCodes(codes){
   for(const code of codes){
     const item=items.find(i=>i.code===code),r=item&&rackFor(item);
     if(!r){problems.push(`${code}: chưa có kệ`);continue}
-    const box=findPickBox(r,item),boxPos=box?box.getWorldPosition(new THREE.Vector3()):null;
+    const box=findPickBox(r,item),boxPos=box?trayBounds(box).getCenter(new THREE.Vector3()):null;
     const route=routePoints(r,item,boxPos,start,nav);
     if(!route){problems.push(`${item.code}: chưa tìm được đường`);continue}
     const curve=buildSmoothCurvePath(route.points);
@@ -1772,7 +1829,8 @@ function renderTrip(flyToActive=true){
     }
     if(s.boxPos){
       const nx=s.route?.goal?.nx??0,nz=s.route?.goal?.nz??0;
-      const px=s.boxPos.x+nx*0.24,pz=s.boxPos.z+nz*0.24;
+      const extent=trayBounds(s.box).getSize(new THREE.Vector3());
+      const px=s.boxPos.x+nx*(extent.x/2+.08),pz=s.boxPos.z+nz*(extent.z/2+.08);
       const sameBox=placedPins.filter(p=>Math.hypot(p.x-px,p.z-pz)<0.22&&Math.abs(p.y-s.boxPos.y)<0.22).length;
       const off=(sameBox%2===1?1:-1)*Math.ceil(sameBox/2)*0.22;
       const pinPt={x:px+(s.r.axis==='x'?off:0),z:pz+(s.r.axis==='z'?off:0)};
@@ -1807,7 +1865,7 @@ function renderTrip(flyToActive=true){
     return `<button type="button" class="trip-step ${isActive?'active':''}" data-trip-idx="${i}"><span class="trip-num">${i+1}</span><span class="trip-info"><b>${esc(s.item.code)} · ${esc(s.item.name||'')}</b><span>${esc(formatShortTripLoc(s.r,s.item))}</span></span></button>`;
   }).join('');
   $('tripBar').hidden=false;
-  if(flyToActive)focusRack(active.r);
+  if(flyToActive)focusDestination(active.r,active.item);
 }
 function sortPickCodesNearest(){
   if(pickCodes.length<2)return;
@@ -1818,7 +1876,7 @@ function sortPickCodesNearest(){
     for(let i=0;i<remaining.length;i++){
       const item=items.find(x=>x.code===remaining[i]),r=item&&rackFor(item);
       if(!r)continue;
-      const box=findPickBox(r,item),boxPos=box?box.getWorldPosition(new THREE.Vector3()):null;
+      const box=findPickBox(r,item),boxPos=box?trayBounds(box).getCenter(new THREE.Vector3()):null;
       const route=routePoints(r,item,boxPos,start,nav);
       if(route&&route.points.length<bestSteps){bestSteps=route.points.length;bestIdx=i;bestEnd=route.points[route.points.length-1]}
     }
@@ -1882,7 +1940,7 @@ results.addEventListener('click',e=>{
   if(b){
     const i=items.find(x=>x.code===b.dataset.code);if(!i)return;
     if(b.dataset.action==='pick'){togglePickCode(i.code);return}
-    if(b.dataset.action==='route'){const index=Number(b.dataset.location||0),loc=index>0?i.extraLocations?.[index-1]:null;if(index>0&&!loc)return;closeSearchPanel();showItem(loc?{...i,...loc,extraLocations:[]}:i)}
+    if(b.dataset.action==='route'){const index=Number(b.dataset.location||0),loc=index>0?i.extraLocations?.[index-1]:null;if(index>0&&!loc)return;closeSearchPanel();showItem(loc?{...i,section:'',face:'',binRow:'',...loc,extraLocations:[]}:i)}
     if(b.dataset.action==='edit')openEditor(i);
     if(b.dataset.action==='delete'){if(sharedItems.some(x=>x.code===i.code)){let deleted;try{deleted=JSON.parse(localStorage.getItem(deletedKey)||'[]');if(!Array.isArray(deleted))deleted=[]}catch{deleted=[]}if(!deleted.includes(i.code))deleted.push(i.code);localStorage.setItem(deletedKey,JSON.stringify(deleted))}items=items.filter(x=>x.code!==i.code);const pIdx=pickCodes.indexOf(i.code);if(pIdx>=0){pickCodes.splice(pIdx,1);renderPickList()}if(selectedItem?.code===i.code){selectedItem=null;activeTrip=null;$('tripBar').hidden=true;clearRoute();restoreRackColors()}saveItems()}
     return;
@@ -2251,7 +2309,7 @@ function animate(){
   requestAnimationFrame(animate);
   const now=performance.now(),dt=Math.min(0.05,(now-lastAnimTime)/1000),t=now/1000;
   lastAnimTime=now;
-  const pulseIntensity=0.7+1.3*(0.5+0.5*Math.sin(now/220));
+  const pulseIntensity=0.22+0.42*(0.5+0.5*Math.sin(now/220));
   for(const b of highlightedBoxes)b.material.emissiveIntensity=pulseIntensity;
   if(routeAnimState){
     routeAnimState.chevronTex.offset.x-=dt*1.15;
