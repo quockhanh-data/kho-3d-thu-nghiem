@@ -1359,7 +1359,11 @@ function faceDirection(r,item){
   return sign?Math.sign(sign.position.z):0;
 }
 function focusDestination(r,item){
-  focusRack(r,faceDirection(r,item));
+  const box=camera.aspect<1?findPickBox(r,item):null;
+  if(!box){focusRack(r,faceDirection(r,item));return}
+  const center=trayBounds(box).getCenter(new THREE.Vector3());
+  const target=r.axis==='x'?{...r,x:center.x}:{...r,z:center.z};
+  focusRack(target,faceDirection(r,item));
 }
 function getApproachCandidates(r,item,boxPos=null,off=0.55){
   const hx=(r.axis==='x'?r.len:r.depth)/2,hz=(r.axis==='x'?r.depth:r.len)/2;
