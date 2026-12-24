@@ -274,3 +274,10 @@ aside[hidden],.box-details[hidden],.results[hidden],.statline[hidden],#tabSearch
  .controls #tripFilter svg.eye-closed{left:6px}
 }
 @media(pointer:coarse){.rack-pin:before{content:"";position:absolute;inset:-2px}}
+
+.rack-pin{background:#15527d;border:1px solid #80a7c1;border-radius:7px;box-shadow:0 1px 3px #09294150;color:#fff}
+.rack-pin span{color:#fff;font-weight:700}
+.rack-pin::after,.rack-pin i{display:none}
+.rack-pin:hover,.rack-pin:focus-visible{background:#086ca5;color:white}
+.rack-pin.target{background:#15527d;color:#fff;border-color:#fbd46a;box-shadow:0 0 0 2px #fbd46a}
+.rack-pin.target span{color:#fff}
