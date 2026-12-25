@@ -13,7 +13,7 @@ import {taoHopKeX} from './mo-hinh-ke/ke-x.js?v=9';
 import {taoKhayKeI} from './mo-hinh-ke/ke-i.js?v=so0-1';
 import {taoHopKeK} from './mo-hinh-ke/ke-k.js?v=so0-1';
 import {khoiTaoTuongTacHop} from './tuong-tac-hop.js?v=rack-r4-new-105';
-import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=tray-face-2';
+import { taoDieuKhienCamera } from './dieu-khien-camera.js?v=rack-r-camera-1';
 import {taoKeHang} from './ke-hang.js?v=rack-r4-new-105';
 import {demoItems} from './du-lieu-mau.js';
 
@@ -1375,9 +1375,13 @@ function faceDirection(r,item){
   return sign?Math.sign(sign.position.z):0;
 }
 function focusDestination(r,item){
-  const box=camera.aspect<1?findPickBox(r,item):null;
+  const box=r.id==='B10'||camera.aspect<1?findPickBox(r,item):null;
   if(!box){focusRack(r,faceDirection(r,item));return}
   const center=trayBounds(box).getCenter(new THREE.Vector3());
+  if(r.id==='B10'){
+    focusRack(r,-1,{target:center,distance:2.2});
+    return;
+  }
   const target=r.axis==='x'?{...r,x:center.x}:{...r,z:center.z};
   focusRack(target,faceDirection(r,item));
 }
