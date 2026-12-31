@@ -1,7 +1,7 @@
 // Relative dimensions estimated from the entrance walkthrough. +x right, +z toward entrance.
 // IDs are drawing references only. No item or warehouse rack codes are assigned.
-// Kho 2 doubleBins: 1.45 between posts plus .11 for the uprights.
-const rackWidth=(1.45+.11)/1.65,pitch=2.05,first=2.85
+// Kho 2 doubleBins: match rack A outer proportions, including .11 posts on both axes.
+const rackLength=2.54,rackWidth=rackLength*(1.45+.11)/(8.05+.11),pitch=2.05,first=2.85
 const roman=['I','II','III','IV','V','VI','VII','VIII','IX']
 export const room={left:-6.55,right:first+roman.length*pitch,front:3.2,back:-3.2,door:0}
 export const start=[0,3.1]
@@ -24,7 +24,7 @@ place('belts','Kệ dây đai',3,7.93,2.81,4.15,.64,'belts',5,[7.8,2.04])
 export const sideEntry=(p,side)=>p.faces.includes(side)?[p.x+side*pitch/2,p.z]:null
 roman.forEach((label,i)=>{
  const x=first+pitch*i
- place(i===8?'rear':'blue'+i,'Kệ '+label,2,x,-.08,rackWidth,2.54,'blue',7,[x-pitch/2,-.08])
+ place(i===8?'rear':'blue'+i,'Kệ '+label,2,x,-.08,rackWidth,rackLength,'blue',7,[x-pitch/2,-.08])
  points.at(-1).roman=label
  points.at(-1).faces=i===0?[-1]:[-1,1]
 })

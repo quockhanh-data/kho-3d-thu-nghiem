@@ -70,6 +70,10 @@ export function addRack(T,p){
  if(p.roman&&!single){
   // Native doubleBins batches five blue parts per tray, level → face → row → column.
   const bins=g.children.find(o=>o.isInstancedMesh&&o.material.color.getHex()===0x315bcb)
+  // Keep tray lips behind the .08-deep rails as depth decreases.
+  // Scale both tray and label batches along local Z only.
+  const depthFit=Math.min(1,(g.userData.depth/2-.065)/(g.userData.depth*.46))
+  for(const batch of g.children)if(batch.isInstancedMesh)batch.scale.z=depthFit
   const columns=2*halfColumns
   bins.userData.slotAt=instance=>{
    const n=Math.floor(instance/5),row=Math.floor(n/columns)
