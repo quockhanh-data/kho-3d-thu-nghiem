@@ -305,7 +305,18 @@ function draw(){
  entrance.style.left=Math.max(34,Math.min(W-34,x))+'px'
  entrance.style.top=y+'px'
 }
+let pendingFrame=0,touchRotate=true
+function cameraChanged(){
+ if(pendingFrame)return
+ pendingFrame=requestAnimationFrame(()=>{
+  pendingFrame=0
+  controls.update()
+  draw()
+ })
+}
 function view(next){
+ cancelAnimationFrame(pendingFrame)
+ pendingFrame=0
  mode=next
  controls?.dispose()
  W=main.clientWidth;H=main.clientHeight
@@ -366,9 +377,15 @@ function view(next){
  controls.target.copy(target)
  controls.maxPolarAngle=door?pi*.6:pi*.49
  controls.minZoom=5;controls.maxZoom=850;controls.minDistance=.28;controls.maxDistance=next==='all'?100:23
- controls.zoomToCursor=next==='all'
+ // Kho 2 gestures with Kho 1's own view limits.
+ controls.enableDamping=true
+ controls.dampingFactor=.05
+ controls.rotateSpeed=1.2
+ controls.screenSpacePanning=true
+ controls.zoomToCursor=true
+ controls.touches.ONE=touchRotate?T.TOUCH.ROTATE:T.TOUCH.PAN
  controls.update()
- controls.addEventListener('change',draw)
+ controls.addEventListener('change',cameraChanged)
  for(const id of ['all','door','top'])$(id).setAttribute('aria-pressed',id===mode)
  draw()
 }
@@ -409,10 +426,45 @@ rackList.onchange=()=>{
  rackList.value=''
 }
 const ray=new T.Raycaster()
+for(const id of ['touchMove','touchRotate'])$(id).onclick=()=>{
+ touchRotate=id==='touchRotate'
+ controls.touches.ONE=touchRotate?T.TOUCH.ROTATE:T.TOUCH.PAN
+ for(const button of ['touchMove','touchRotate']){
+  $(button).classList.toggle('on',button===id)
+  $(button).setAttribute('aria-pressed',button===id)
+ }
+ toggleTools(false)
+}
+// Small pixel deltas pan in screen space. Pinch and wheel ticks stay with OrbitControls.
+canvas.addEventListener('wheel',e=>{
+ if(e.ctrlKey||e.deltaMode!==0||Math.abs(e.deltaY)>=90)return
+ e.preventDefault()
+ e.stopImmediatePropagation()
+ const height=camera.isPerspectiveCamera
+  ?2*camera.position.distanceTo(controls.target)*Math.tan(T.MathUtils.degToRad(camera.fov/2))
+  :camera.top-camera.bottom
+ const scale=height/(canvas.clientHeight*camera.zoom)
+ const delta=new V().setFromMatrixColumn(camera.matrix,0).multiplyScalar(e.deltaX*scale)
+ delta.addScaledVector(new V().setFromMatrixColumn(camera.matrix,1),-e.deltaY*scale)
+ camera.position.add(delta)
+ controls.target.add(delta)
+ controls.update()
+},{capture:true,passive:false})
 let down=null
-canvas.addEventListener('pointerdown',e=>{down=e.isPrimary&&$('tools').hidden?[e.clientX,e.clientY]:null;toggleTools(false)})
+function checkDrag(e){
+ if(down&&(down.id!==e.pointerId||Math.hypot(e.clientX-down.x,e.clientY-down.y)>5))down=null
+}
+canvas.addEventListener('pointerdown',e=>{
+ down=e.isPrimary&&e.button===0&&!e.shiftKey&&!e.ctrlKey&&!e.metaKey&&$('tools').hidden
+  ?{id:e.pointerId,x:e.clientX,y:e.clientY}:null
+ toggleTools(false)
+})
+canvas.addEventListener('pointermove',checkDrag)
+canvas.addEventListener('pointercancel',()=>{down=null})
 canvas.addEventListener('pointerup',e=>{
- if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>5)return
+ checkDrag(e)
+ if(!down)return
+ down=null
  const r=canvas.getBoundingClientRect()
  ray.setFromCamera(new T.Vector2((e.clientX-r.left)*2/W-1,1-(e.clientY-r.top)*2/H),camera)
  if(mode==='focus')return

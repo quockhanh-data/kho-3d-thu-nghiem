@@ -102,3 +102,6 @@ article{width:min(320px,94%)}
  .rack-number{width:31px}
  .rack-number::before{content:none}
 }
+.revision{font:600 10px system-ui;color:#15527d;background:#e8f3fc;padding:2px 4px;border-radius:4px;white-space:nowrap;vertical-align:middle}
+#tools .touch-mode{display:none}
+@media (any-pointer:coarse){#tools .touch-mode{display:flex}}

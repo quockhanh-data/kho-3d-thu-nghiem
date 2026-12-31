@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="data:,">
 <title>Sơ đồ kho 1</title>
-  <link rel="stylesheet" href="./map.css">
+  <link rel="stylesheet" href="./map.css?v=cam2">
 </head>
 <body>
   <header>
@@ -18,7 +18,7 @@
         </svg>
       </button>
       <div class="brand-text">
-        <h1>Sơ đồ kho 1</h1><small>Bản thử bố cục · Chưa có vật tư</small>
+        <h1>Sơ đồ kho 1 <span class="revision">Thử · C2</span></h1><small>Bản thử bố cục · Chưa có vật tư</small>
       </div>
     </div>
     <div class="controls" role="toolbar" aria-label="Góc nhìn kho">
@@ -57,6 +57,10 @@
       </div>
       <label for="rackList">Chọn kệ</label>
       <select id="rackList"><option value="">Chọn kệ để chỉ đường</option></select>
+      <div class="touch-mode">
+        <button id="touchRotate" class="on" aria-pressed="true">Xoay</button>
+        <button id="touchMove" aria-pressed="false">Di chuyển</button>
+      </div>
       <div class="angles">
       <button id="walls">Ẩn tường</button>
       <button id="door">Nhìn từ cửa</button>
@@ -64,6 +68,6 @@
       <div><button id="plus">Phóng to</button><button id="minus">Thu nhỏ</button></div>
     </aside>
   </main>
-  <script type="module" src="map.js"></script>
+  <script type="module" src="map.js?v=cam2"></script>
 </body>
 </html>
