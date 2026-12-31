@@ -1,7 +1,7 @@
-import {addRack} from './rack.js?v=c7'
+import {addRack} from './rack.js?v=c8'
 import * as T from './three.js'
 import {OrbitControls} from './orbit.js'
-import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c7'
+import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c8'
 const $=id=>document.getElementById(id),main=document.querySelector('main')
 $('status').textContent='Không thể mở mô hình. Hãy tải lại hoặc bật WebGL.'
 const renderer=new T.WebGLRenderer({antialias:true,alpha:true})
@@ -254,7 +254,7 @@ function highlight(item){
 }
 function choose(p,face=-1,next='top',item=null){
  highlight(item)
- side=face
+ side=p.faces&&!p.faces.includes(face)?p.faces[0]:face
  selected=p
  toggleTools(false)
  document.querySelector('article').hidden=false
@@ -295,7 +295,7 @@ function draw(){
  fixtures.visible=!solo
  pathGroup.visible=!detail
 
- $('flip').hidden=!detail||selected?.kind!=='blue'
+ $('flip').hidden=!detail||selected?.faces?.length!==2
  $('focus').textContent=detail?'Chỉ đường':'Xem cận cảnh'
  if(selected){
   const blueRack=selected.kind==='blue'
@@ -397,7 +397,7 @@ function view(next){
  for(const id of ['all','door','top'])$(id).setAttribute('aria-pressed',id===mode)
  draw()
 }
-$('flip').onclick=()=>choose(selected,-side,'focus',chosen)
+$('flip').onclick=()=>selected?.faces?.length===2&&choose(selected,-side,'focus',chosen)
 $('focus').onclick=()=>view(mode==='focus'?'top':'focus')
 for(const id of ['all','door','top'])$(id).onclick=()=>{toggleTools(false);view(id)}
 $('tripFilter').onclick=()=>{isolate=!isolate;draw()}

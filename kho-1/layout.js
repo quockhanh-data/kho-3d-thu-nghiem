@@ -21,11 +21,12 @@ place('cartons','Kệ thùng carton',3,3.85,2.80,3.8,.68,'boxes',5,[3.9,2.05])
 place('belts','Kệ dây đai',3,7.93,2.81,4.15,.64,'belts',5,[7.8,2.04])
 // Preview dimensions only. Preserve the rear ID for the easternmost rack.
 
-export const sideEntry=(p,side)=>[p.x+side*pitch/2,p.z]
+export const sideEntry=(p,side)=>p.faces.includes(side)?[p.x+side*pitch/2,p.z]:null
 roman.forEach((label,i)=>{
  const x=first+pitch*i
  place(i===8?'rear':'blue'+i,'Kệ '+label,2,x,-.08,rackWidth,2.54,'blue',7,[x-pitch/2,-.08])
  points.at(-1).roman=label
+ points.at(-1).faces=i===0?[-1]:[-1,1]
 })
 const fan=[-1.72,-2.26,.38,.42]
 export const clutter=[fan]
@@ -36,6 +37,7 @@ export function free([x,z]){
 }
 const key=([x,z])=>x+','+z
 export function route(p){
+ if(!p.entry)return []
  const grid=v=>v.map(x=>Math.round(x*20))
  const world=v=>v.map(x=>x/20)
  const source=grid(start),end=grid(p.entry)
