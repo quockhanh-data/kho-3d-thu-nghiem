@@ -162,12 +162,13 @@ const markers=points.filter(p=>p.deckHeights).map(p=>{
 })
 function drawNumbers(){
  const used=[]
- const project=(p,t=0)=>{
-  const v=new V(p.x+(p.roman?0:t*p.w),p.h,p.z+(p.roman?t*p.d:0)).project(camera)
+ pins.classList.toggle("angled",mode==="all")
+ const project=p=>{
+  const v=new V(p.x,p.h,p.z).project(camera)
   return {x:Math.round((1+v.x)*W/2),y:Math.round((1-v.y)*H/2),depth:v.z}
  }
- // Fan the numbers out above the scene when the projected ends are too close.
- const row=markers.filter(m=>m.p.roman).map(({p})=>({...project(p,-.42),p})).sort((a,b)=>a.x-b.x)
+ // Fan the numbers out above the scene when the projected centers are too close.
+ const row=markers.filter(m=>m.p.roman).map(({p})=>({...project(p),p})).sort((a,b)=>a.x-b.x)
  const fanOut=!selected&&mode==='all'&&W<=820&&row.every(a=>a.y>80&&a.x>0&&a.x<W)&&
   Math.hypot(row[0].x-row[8].x,row[0].y-row[8].y)<205
  const pitch=Math.min(40,(W-6)/row.length)
@@ -194,21 +195,27 @@ function drawNumbers(){
    return true
   }
   if(fanOut&&p.roman){
-   const a=project(p,-.42)
+   const a=project(p)
    const rank=row.findIndex(b=>b.p===p)
    if(put(a,W/2+(rank-4)*pitch,row.reduce((y,b)=>Math.min(y,b.y),H)-66))continue
   }
-  const anchors=(p.roman?[.39,-.39,0,.2,-.2]:[0,.24,-.24,.4,-.4]).map(t=>project(p,t))
-   .filter(a=>Math.abs(a.depth)<=1&&a.x>=0&&a.x<=W&&a.y>=0&&a.y<=H)
-  // Leave the small-screen rack ends clear of the longer perimeter names.
-  if(fanOut&&anchors.length&&!p.roman){
-   const a=anchors[0]
+  const a=project(p)
+  if(Math.abs(a.depth)>1||a.x<0||a.x>W||a.y<0||a.y>H){el.hidden=true;continue}
+  if(fanOut&&!p.roman){
    const dx={steel:-103,white:-36,cloth:-46,near:0,cartons:50,belts:30}[p.id]
    const dy={steel:-2,white:-27,cloth:36,near:52,cartons:22,belts:-10}[p.id]
    if(dx!==undefined&&put(a,a.x+dx,a.y+dy))continue
   }
-  const offsets=fanOut?[[0,0],[0,36],[0,-36],[-45,0],[45,0],[0,70],[0,-70]]:[[0,0],[0,-26],[0,26],[-30,0],[30,0]]
-  el.hidden=!offsets.some(([dx,dy])=>anchors.some(a=>put(a,a.x+dx,a.y+dy)))
+  // Keep the projected centerline. Only separate overlapping labels vertically.
+  if(p.roman&&mode==='all'&&!selected&&!fanOut&&Math.abs(row[8].y-row[0].y)>85&&
+     row.some((b,i)=>i&&b.x-row[i-1].x<2*w+2&&Math.abs(b.y-row[i-1].y)<2*h+2)){
+   const rank=row.findIndex(b=>b.p===p)
+   const y=row[4].y+(rank-4)*Math.sign(row[8].y-row[0].y)*(2*h+3)
+   if(Math.abs(y-a.y)<56&&put(a,a.x,y))continue
+  }
+  const shifts=[0,-14,14,-28,28,-42,42,-56,56,-70,70,-84,84]
+  el.hidden=!shifts.some(dy=>put(a,a.x,a.y+dy))
+
  }
 }
 {
