@@ -21,4 +21,30 @@ export function addRack(T,p){
  }
  g.scale.set(1/1.65,p.h/(top+.05),1/1.65)
  p.deckHeights=Array.from({length:p.levels},(_,i)=>(base+step*i)*g.scale.y)
+ if(p.roman){
+  const signs=p.tierSigns=new T.Group()
+  g.add(signs)
+  const plane=new T.PlaneGeometry(.86,.30)
+  for(let level=0;level<p.levels;level++){
+   const text=p.roman+'.'+level
+   const canvas=document.createElement('canvas')
+   canvas.width=320;canvas.height=96
+   const ctx=canvas.getContext('2d')
+   ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,320,96)
+   ctx.lineWidth=4;ctx.strokeStyle='#c9b078';ctx.strokeRect(2,2,316,92)
+   ctx.fillStyle='#24333c';ctx.font='bold 66px system-ui'
+   ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,160,51,298)
+   const map=new T.CanvasTexture(canvas)
+   map.colorSpace=T.SRGBColorSpace
+   const material=new T.MeshBasicMaterial({map,toneMapped:false})
+   // Match the rail center and clear the middle post on each picking face.
+   for(const face of [-1,1]){
+    const sign=new T.Mesh(plane,material)
+    sign.position.set(0,base+level*step+.07,face*(g.userData.depth/2+.062))
+    sign.rotation.y=face<0?Math.PI:0
+    sign.userData.levelTag={text,level,face}
+    signs.add(sign)
+   }
+  }
+ }
 }

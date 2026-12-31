@@ -1,7 +1,7 @@
-import {addRack} from './rack.js'
+import {addRack} from './rack.js?v=c4'
 import * as T from './three.js'
 import {OrbitControls} from './orbit.js'
-import {room,start,points,clutter,zones,route,sideEntry} from './layout.js'
+import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c4'
 const $=id=>document.getElementById(id),main=document.querySelector('main')
 $('status').textContent='Không thể mở mô hình. Hãy tải lại hoặc bật WebGL.'
 const renderer=new T.WebGLRenderer({antialias:true,alpha:true})
@@ -290,7 +290,14 @@ function draw(){
  $('tripFilter').title=title
  $('tripFilter').setAttribute('aria-label',title)
  $('tripFilter').setAttribute('aria-pressed',isolate)
- for(const p of points)p.group.visible=!solo||selected===p
+ const eye=camera.getWorldDirection(new V())
+ for(const p of points){
+  p.group.visible=!solo||selected===p
+  if(!p.tierSigns)continue
+  const scale=camera.isOrthographicCamera?camera.zoom:
+   H*camera.zoom/(2*Math.tan(T.MathUtils.degToRad(camera.fov/2))*camera.position.distanceTo(new V(p.x,p.h/2,p.z)))
+  p.tierSigns.visible=p.group.visible&&Math.abs(eye.x)>.3&&(detail||scale>=76)
+ }
  fixtures.visible=!solo
  pathGroup.visible=!detail
 

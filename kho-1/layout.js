@@ -22,7 +22,7 @@ const pitch=.90
 export const sideEntry=(p,side)=>[p.x+side*pitch/2,p.z]
 roman.forEach((label,i)=>{
  const x=2.25+pitch*i
- place(i===8?'rear':'blue'+i,'Kệ '+label,2,x,-.08,.40,2.54,'blue',5,[x-pitch/2,-.08])
+ place(i===8?'rear':'blue'+i,'Kệ '+label,2,x,-.08,.40,2.54,'blue',7,[x-pitch/2,-.08])
  points.at(-1).roman=label
 })
 const fan=[-1.72,-2.26,.38,.42]
