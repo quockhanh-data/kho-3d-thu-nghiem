@@ -7,10 +7,15 @@ export function addRack(T,p){
   beam:mat('#2472a6'),dark:mat('#172d48')})
  const alongZ=p.d>p.w
  const length=alongZ?p.d:p.w,depth=alongZ?p.w:p.d
- const base=.28,step=.57,top=base+p.levels*step+.03
+ const base=.28,step=.57,originalTop=base+p.levels*step+.03
+ const scaleY=p.h/(originalTop+.05)
+ // doubleBins adds its own final deck with flush rails. Count it as .6.
+ const levels=p.roman?p.levels-1:p.levels
+ const top=p.roman?base+levels*step:originalTop
+ if(p.roman)p.h=(top+.05)*scaleY
  const g=rack(p.x,p.z,length*1.65-.11,depth*1.65-.11,alongZ?'z':'x',0,{
-  style:'doubleBins',empty:true,levels:p.levels,roof:false,
-  postH:top,topY:top,baseY:base,levelStep:step
+  style:'doubleBins',empty:true,levels,roof:false,
+  postH:p.roman?top+.05:top,topY:top,baseY:base,levelStep:step
  })
  // The first rack in each Kho 2 registry omits its front rails.
  for(const rail of [...g.children]){
@@ -19,7 +24,7 @@ export function addRack(T,p){
   front.position.z=-rail.position.z
   g.add(front)
  }
- g.scale.set(1/1.65,p.h/(top+.05),1/1.65)
+ g.scale.set(1/1.65,scaleY,1/1.65)
  p.deckHeights=Array.from({length:p.levels},(_,i)=>(base+step*i)*g.scale.y)
  if(p.roman){
   const signs=p.tierSigns=new T.Group()

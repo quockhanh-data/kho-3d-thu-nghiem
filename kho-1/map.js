@@ -1,4 +1,4 @@
-import {addRack} from './rack.js?v=c5'
+import {addRack} from './rack.js?v=c6'
 import * as T from './three.js'
 import {OrbitControls} from './orbit.js'
 import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c4'
@@ -115,13 +115,13 @@ scene.add(fixtures)
 for(const p of points){
  p.group=new T.Group();scene.add(p.group)
  const {x,z,w,d,kind:k}=p
- const h=p.h=({desk:1.04,cabinet:1.02,exit:2.2,cloth:1.75,blue:2.14})[k]||2
+ p.h=({desk:1.04,cabinet:1.02,exit:2.2,cloth:1.75,blue:2.14})[k]||2
  for(let i=1;i<4;i++){
   const o=new T.Mesh(cube,shadow)
   o.scale.set(w+i*.07,.002,d+i*.066);o.position.set(x+.035,.004+i*.001,z-.03);p.group.add(o)
  }
  const hit=new T.Mesh(cube,new T.MeshBasicMaterial({visible:false}))
- hit.position.set(x,h/2,z);hit.scale.set(w,h,d);hit.userData=p
+ hit.userData=p
  scene.add(hit);pick.push(hit)
  if(k==='desk'){
   box(x,.76,z,w,.08,d,0xd18d59)
@@ -142,6 +142,7 @@ for(const p of points){
  }else{
   addRack(T,p)
  }
+ hit.position.set(x,p.h/2,z);hit.scale.set(w,p.h,d)
  flush(p.group)
 }
 // Screen-facing nameplates, anchored to the upper rail of each rack.
@@ -336,7 +337,7 @@ function view(next){
  let dir=new V(-28,24,20)
  if(overhead)dir=tall?new V(.001,1,0):new V(0,1,.001)
  if(close){
-  target.set(selected.x,.95,selected.z)
+  target.set(selected.x,selected.roman?selected.h/2:.95,selected.z)
   if(selected.kind==='blue')dir.set(side,.075,0)
   else dir.set(selected.entry[0]-selected.x,.28,selected.entry[1]-selected.z)
   if(W<=1100)target.y=.68
