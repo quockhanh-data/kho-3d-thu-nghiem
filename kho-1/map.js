@@ -1,7 +1,7 @@
-import {addRack} from './rack.js?v=c6'
+import {addRack} from './rack.js?v=c7'
 import * as T from './three.js'
 import {OrbitControls} from './orbit.js'
-import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c4'
+import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c7'
 const $=id=>document.getElementById(id),main=document.querySelector('main')
 $('status').textContent='Không thể mở mô hình. Hãy tải lại hoặc bật WebGL.'
 const renderer=new T.WebGLRenderer({antialias:true,alpha:true})
@@ -87,7 +87,7 @@ for(const side of ['back','left','right','front']){
   box(c,1.48,B-.055,R-L,2.96,.1,0xe8dfcf)
   box(c,2.98,B-.055,R-L,.06,.13,tin)
   box(c,.08,B,R-L,.16,.05,steel)
-  for(let i=0;i<10;i++){
+  for(let i=0;L+1+i*1.64<R-.5;i++){
    const x=L+1+i*1.64
    box(x,2.49,B,.91,.71,.07,steel)
    box(x,2.49,B+.034,.82,.62,.04,0xd1f5ff)
@@ -299,7 +299,7 @@ function draw(){
  $('focus').textContent=detail?'Chỉ đường':'Xem cận cảnh'
  if(selected){
   const blueRack=selected.kind==='blue'
-  const face=side===-1?'Mặt phía bàn':'Mặt phía cuối kho'
+  const face=side===-1?'Mặt trái (T) · phía bàn':'Mặt phải (P) · phía cuối kho'
   $('zone').textContent=blueRack?face:zones[selected.zone]
   $('name').textContent=chosen?chosen.code+' · '+chosen.rack+' · Tầng '+chosen.level+' · Hộp '+chosen.bin:selected.stockLabel||selected.name
   $('info').textContent=detail?'Chọn Chỉ đường để xem lối đi':(reachable?'Từ cửa vào, theo mũi tên đến chấm vàng.':'Chưa xác định được lối đi.')
@@ -477,7 +477,10 @@ canvas.addEventListener('pointerup',e=>{
  ray.setFromCamera(new T.Vector2((e.clientX-r.left)*2/W-1,1-(e.clientY-r.top)*2/H),camera)
  if(mode==='focus')return
  const hit=ray.intersectObjects(pick.filter(m=>m.userData.group.visible),false)[0]
- if(hit)choose(hit.object.userData)
+ if(hit){
+  const p=hit.object.userData
+  choose(p,p.roman&&hit.point.x>p.x?1:-1)
+ }
 })
 window.onresize=()=>view(mode)
 view('all')

@@ -1,6 +1,9 @@
 // Relative dimensions estimated from the entrance walkthrough. +x right, +z toward entrance.
 // IDs are drawing references only. No item or warehouse rack codes are assigned.
-export const room={left:-6.55,right:10.35,front:3.2,back:-3.2,door:0}
+// Kho 2 doubleBins: 1.45 between posts plus .11 for the uprights.
+const rackWidth=(1.45+.11)/1.65,pitch=2.05,first=2.85
+const roman=['I','II','III','IV','V','VI','VII','VIII','IX']
+export const room={left:-6.55,right:first+roman.length*pitch,front:3.2,back:-3.2,door:0}
 export const start=[0,3.1]
 export const zones=['Khu cửa vào','Khu bao hàng','Dãy kệ giữa kho','Kệ sát tường']
 export const points=[]
@@ -17,12 +20,11 @@ place('steel','Kệ sắt sát cửa sổ',3,4.92,-2.83,6.03,.63,'steel',5,[4.9,
 place('cartons','Kệ thùng carton',3,3.85,2.80,3.8,.68,'boxes',5,[3.9,2.05])
 place('belts','Kệ dây đai',3,7.93,2.81,4.15,.64,'belts',5,[7.8,2.04])
 // Preview dimensions only. Preserve the rear ID for the easternmost rack.
-const roman=['I','II','III','IV','V','VI','VII','VIII','IX']
-const pitch=.90
+
 export const sideEntry=(p,side)=>[p.x+side*pitch/2,p.z]
 roman.forEach((label,i)=>{
- const x=2.25+pitch*i
- place(i===8?'rear':'blue'+i,'Kệ '+label,2,x,-.08,.40,2.54,'blue',7,[x-pitch/2,-.08])
+ const x=first+pitch*i
+ place(i===8?'rear':'blue'+i,'Kệ '+label,2,x,-.08,rackWidth,2.54,'blue',7,[x-pitch/2,-.08])
  points.at(-1).roman=label
 })
 const fan=[-1.72,-2.26,.38,.42]
