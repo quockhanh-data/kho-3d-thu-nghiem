@@ -1,7 +1,7 @@
-import {addRack} from './rack.js?v=c8'
+import {addRack} from './rack.js?v=c81'
 import * as T from './three.js'
 import {OrbitControls} from './orbit.js'
-import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c8'
+import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c81'
 const $=id=>document.getElementById(id),main=document.querySelector('main')
 $('status').textContent='Không thể mở mô hình. Hãy tải lại hoặc bật WebGL.'
 const renderer=new T.WebGLRenderer({antialias:true,alpha:true})

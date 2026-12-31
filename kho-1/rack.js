@@ -2,20 +2,21 @@ import {taoKeHang} from './ke-hang.js'
 
 // Illustrative slots only. Five columns on each side of the centre post.
 const halfColumns=5
-// Two large trays per bay so the middle upright stays clear.
+// Rack I has one uninterrupted row of five large trays.
 // Local -Z rotates to world -X (desk). Blank label strips face the opening.
 function deskBins(T,g,p,levels,base,step,mat){
- const perBay=2,columns=2*perBay,count=columns*levels
+ const columns=5,count=columns*levels
  const cube=new T.BoxGeometry(1,1,1)
  const body=new T.InstancedMesh(cube,mat('#315bcb'),count*5)
- const labels=new T.InstancedMesh(cube,mat('#e6b0a7'),count)
- const pitch=(g.userData.len/2-.22)/perBay,edge=g.userData.depth/2-.075
+ const labels=new T.InstancedMesh(cube,mat('#fff1ce'),count)
+ const trim=new T.InstancedMesh(cube,mat('#bf4842'),count)
+ const pitch=(g.userData.len-.30)/columns,edge=g.userData.depth/2-.075
  const matrix=new T.Matrix4()
  // Kho 2 K lower-bin profile, fitted to this frame's full depth.
  const front=-edge,back=edge,depth=back-front,width=pitch-.025
  let part=0
  for(let level=0;level<levels;level++)for(let col=0;col<columns;col++){
-  const x=(col<perBay?-g.userData.len/2+.15:.07)+(col%perBay+.5)*pitch
+  const x=(col-(columns-1)/2)*pitch
   const floor=base+level*step+.05
   function add(px,py,pz,w,h,d){
    body.setMatrixAt(part++,matrix.makeScale(w,h,d).setPosition(px,floor+py,pz))
@@ -25,12 +26,13 @@ function deskBins(T,g,p,levels,base,step,mat){
   for(const side of [-1,1])add(x+side*(width/2-.018),.18,0,.035,.34,depth)
   add(x,.065,front,width,.13,.035)
   // Lift the blank strip above the lower rail.
-  labels.setMatrixAt(level*columns+col,matrix.makeScale(width*.86,.06,.012).setPosition(x,floor+.10,front-.022))
+  trim.setMatrixAt(level*columns+col,matrix.makeScale(width*.86,.014,.012).setPosition(x,floor+.078,front-.023))
+  labels.setMatrixAt(level*columns+col,matrix.makeScale(width*.86,.046,.012).setPosition(x,floor+.108,front-.022))
  }
  const slot=n=>({rack:p.id,level:Math.floor(n/columns),face:'T',row:1,column:n%columns+1})
  body.userData.slotAt=i=>slot(Math.floor(i/5))
  labels.userData.labelAt=slot
- g.add(body,labels)
+ g.add(body,labels,trim)
 }
 export function addRack(T,p){
  const mat=color=>new T.MeshStandardMaterial({color,roughness:.82})
@@ -59,7 +61,12 @@ export function addRack(T,p){
  }
  g.scale.set(1/1.65,scaleY,1/1.65)
  p.deckHeights=Array.from({length:p.levels},(_,i)=>(base+step*i)*g.scale.y)
- if(single)deskBins(T,g,p,levels,base,step,mat)
+ if(single){
+  // Retain the rear support. The desk-facing rail spans all five openings.
+  const middle=g.children.find(o=>o.position.z<0&&Math.abs(o.position.x)<1e-6&&o.material.color.getHex()===0x174f7a)
+  if(middle)g.remove(middle)
+  deskBins(T,g,p,levels,base,step,mat)
+ }
  if(p.roman&&!single){
   // Native doubleBins batches five blue parts per tray, level → face → row → column.
   const bins=g.children.find(o=>o.isInstancedMesh&&o.material.color.getHex()===0x315bcb)
@@ -95,7 +102,7 @@ export function addRack(T,p){
    end.userData.levelTag={text,level,face:0,side:face}
    signs.add(end)
    const sign=new T.Mesh(plane,material)
-   sign.position.set(-halfL+.17,y,face*(halfD+.062))
+   sign.position.set(single?0:-halfL+.17,y,face*(halfD+.062))
    sign.rotation.y=face<0?Math.PI:0
    sign.userData.levelTag={text,level,face}
    signs.add(sign)
