@@ -24,23 +24,31 @@ export function addRack(T,p){
  if(p.roman){
   const signs=p.tierSigns=new T.Group()
   g.add(signs)
-  const plane=new T.PlaneGeometry(.86,.30)
+  const plane=new T.PlaneGeometry(.31,.14)
+  // Local -X is the aisle end nearest the entrance (world +Z).
+  const halfL=g.userData.len/2,halfD=g.userData.depth/2
   for(let level=0;level<p.levels;level++){
    const text=p.roman+'.'+level
    const canvas=document.createElement('canvas')
-   canvas.width=320;canvas.height=96
+   canvas.width=200;canvas.height=96
    const ctx=canvas.getContext('2d')
-   ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,320,96)
-   ctx.lineWidth=4;ctx.strokeStyle='#c9b078';ctx.strokeRect(2,2,316,92)
-   ctx.fillStyle='#24333c';ctx.font='bold 66px system-ui'
-   ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,160,51,298)
+   ctx.fillStyle='#f4dfaa';ctx.fillRect(0,0,200,96)
+   ctx.lineWidth=4;ctx.strokeStyle='#c9b078';ctx.strokeRect(2,2,196,92)
+   ctx.fillStyle='#24333c';ctx.font='bold 58px system-ui'
+   ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,100,51,188)
    const map=new T.CanvasTexture(canvas)
    map.colorSpace=T.SRGBColorSpace
-   const material=new T.MeshBasicMaterial({map,toneMapped:false})
-   // Match the rail center and clear the middle post on each picking face.
+   const material=new T.MeshBasicMaterial({map})
+   // One shared end plate: the narrow frame has one address per tier.
+   const y=base+level*step
+   const end=new T.Mesh(plane,material)
+   end.position.set(-halfL-.062,y,0)
+   end.rotation.y=-Math.PI/2
+   end.userData.levelTag={text,level,face:0}
+   signs.add(end)
    for(const face of [-1,1]){
     const sign=new T.Mesh(plane,material)
-    sign.position.set(0,base+level*step+.07,face*(g.userData.depth/2+.062))
+    sign.position.set(-halfL+.17,y,face*(halfD+.062))
     sign.rotation.y=face<0?Math.PI:0
     sign.userData.levelTag={text,level,face}
     signs.add(sign)

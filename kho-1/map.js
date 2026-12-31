@@ -1,4 +1,4 @@
-import {addRack} from './rack.js?v=c4'
+import {addRack} from './rack.js?v=c5'
 import * as T from './three.js'
 import {OrbitControls} from './orbit.js'
 import {room,start,points,clutter,zones,route,sideEntry} from './layout.js?v=c4'
@@ -290,14 +290,7 @@ function draw(){
  $('tripFilter').title=title
  $('tripFilter').setAttribute('aria-label',title)
  $('tripFilter').setAttribute('aria-pressed',isolate)
- const eye=camera.getWorldDirection(new V())
- for(const p of points){
-  p.group.visible=!solo||selected===p
-  if(!p.tierSigns)continue
-  const scale=camera.isOrthographicCamera?camera.zoom:
-   H*camera.zoom/(2*Math.tan(T.MathUtils.degToRad(camera.fov/2))*camera.position.distanceTo(new V(p.x,p.h/2,p.z)))
-  p.tierSigns.visible=p.group.visible&&Math.abs(eye.x)>.3&&(detail||scale>=76)
- }
+ for(const p of points)p.group.visible=!solo||selected===p
  fixtures.visible=!solo
  pathGroup.visible=!detail
 
