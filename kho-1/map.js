@@ -108,28 +108,6 @@ function chair(x,z){
  for(let i=0;i<3;i++)box(x,.065,z,.54,.045,.043,ink,cube,0,i*pi/3)
 }
 const pick=[],shadow=new T.MeshBasicMaterial({color:0x3c2516,transparent:true,opacity:.125,depthWrite:false})
-const markers=points.filter(p=>p.roman).map(p=>{
- const el=document.createElement('span')
- el.className='rack-number'
- el.textContent=p.roman
- el.setAttribute('aria-hidden','true')
- main.append(el)
- return {p,el}
-})
-function drawNumbers(){
- const overhead=camera.getWorldDirection(new V()).y<-.48
- for(const {p,el} of markers){
-  const v=new V(p.x,p.h,p.z).project(camera)
-  const right=new V(p.x+p.w,p.h,p.z).project(camera)
-  const spacing=Math.hypot((right.x-v.x)*W,(right.y-v.y)*H)/2
-  el.hidden=!overhead||mode==='focus'||!p.group.visible||Math.abs(v.z)>1||spacing<10
-  if(el.hidden)continue
-  el.style.left=(1+v.x)*W/2+'px'
-  el.style.top=(1-v.y)*H/2+'px'
-  el.style.fontSize=Math.max(11,Math.min(19,spacing*.55))+'px'
-  el.classList.toggle('active',selected===p)
- }
-}
 const entrance=$('entrance')
 entrance.onclick=()=>view('door')
 const fixtures=new T.Group()
@@ -165,6 +143,73 @@ for(const p of points){
   addRack(T,p)
  }
  flush(p.group)
+}
+// Screen-facing nameplates, anchored to the upper rail of each rack.
+const pins=document.createElement('div')
+pins.className='rack-pins'
+main.insertBefore(pins,entrance)
+const markers=points.filter(p=>p.deckHeights).map(p=>{
+ const el=document.createElement('button')
+ el.type='button'
+ el.className=p.roman?'rack-pin rack-number':'rack-pin'
+ el.textContent=p.roman||p.name
+ el.title=p.name
+ el.setAttribute('aria-label','Chỉ đường đến '+p.name)
+ el.onclick=()=>{toggleTools(false);choose(p)}
+ const line=document.createElement('i')
+ pins.append(line,el)
+ return {p,el,line}
+})
+function drawNumbers(){
+ const used=[]
+ const project=(p,t=0)=>{
+  const v=new V(p.x+(p.roman?0:t*p.w),p.h,p.z+(p.roman?t*p.d:0)).project(camera)
+  return {x:Math.round((1+v.x)*W/2),y:Math.round((1-v.y)*H/2),depth:v.z}
+ }
+ // Fan the numbers out above the scene when the projected ends are too close.
+ const row=markers.filter(m=>m.p.roman).map(({p})=>({...project(p,-.42),p})).sort((a,b)=>a.x-b.x)
+ const fanOut=!selected&&mode==='all'&&W<=820&&row.every(a=>a.y>80&&a.x>0&&a.x<W)&&
+  Math.hypot(row[0].x-row[8].x,row[0].y-row[8].y)<205
+ const pitch=Math.min(40,(W-6)/row.length)
+ const sizes=markers.map(({el,line,p})=>{
+  line.hidden=true
+  el.hidden=mode==='focus'||!p.group.visible||!!selected&&selected!==p
+  el.classList.toggle('target',p===selected)
+  return el.hidden?null:{el,line,p}
+ })
+ for(const m of sizes)if(m){m.w=m.el.offsetWidth/2;m.h=m.el.offsetHeight/2}
+ for(const m of sizes){
+  if(!m)continue
+  const {el,line,p,w,h}=m
+  const put=(a,tx,ty)=>{
+   const x=Math.max(w+3,Math.min(W-w-3,tx)),y=Math.max(h+3,Math.min(H-h-3,ty))
+   if(used.some(b=>Math.abs(b.x-x)<w+b.w+2&&Math.abs(b.y-y)<h+b.h+2))return false
+   used.push({x,y,w,h})
+   el.style.left=x+'px';el.style.top=y+'px'
+   const d=Math.hypot(a.x-x,a.y-y)
+   if(d>h){
+    line.hidden=false
+    line.style.cssText='left:'+x+'px;top:'+y+'px;width:'+d+'px;transform:rotate('+Math.atan2(a.y-y,a.x-x)+'rad)'
+   }
+   return true
+  }
+  if(fanOut&&p.roman){
+   const a=project(p,-.42)
+   const rank=row.findIndex(b=>b.p===p)
+   if(put(a,W/2+(rank-4)*pitch,row.reduce((y,b)=>Math.min(y,b.y),H)-66))continue
+  }
+  const anchors=(p.roman?[.39,-.39,0,.2,-.2]:[0,.24,-.24,.4,-.4]).map(t=>project(p,t))
+   .filter(a=>Math.abs(a.depth)<=1&&a.x>=0&&a.x<=W&&a.y>=0&&a.y<=H)
+  // Leave the small-screen rack ends clear of the longer perimeter names.
+  if(fanOut&&anchors.length&&!p.roman){
+   const a=anchors[0]
+   const dx={steel:-103,white:-36,cloth:-46,near:0,cartons:50,belts:30}[p.id]
+   const dy={steel:-2,white:-27,cloth:36,near:52,cartons:22,belts:-10}[p.id]
+   if(dx!==undefined&&put(a,a.x+dx,a.y+dy))continue
+  }
+  const offsets=fanOut?[[0,0],[0,36],[0,-36],[-45,0],[45,0],[0,70],[0,-70]]:[[0,0],[0,-26],[0,26],[-30,0],[30,0]]
+  el.hidden=!offsets.some(([dx,dy])=>anchors.some(a=>put(a,a.x+dx,a.y+dy)))
+ }
 }
 {
   const [x,z]=clutter[0] // fan

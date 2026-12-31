@@ -85,5 +85,20 @@ article{width:min(320px,94%)}
  h1{font-size:13px}
 }
 
-.rack-number{pointer-events:none;user-select:none;transform:translate(-50%,-50%);font:700 16px/1.25 system-ui;color:white;text-shadow:0 1px 3px #10243d;background:#142d4b;padding:1px 3px;border-radius:3px}
-.rack-number.active{background:#ffc646;color:#142d4b;text-shadow:none}
+.rack-pins{isolation:isolate;inset:0;overflow:hidden;pointer-events:none}
+.rack-pins i{position:absolute;transform-origin:left center;height:1px;background:#15527d;box-shadow:0 0 1px white}
+.rack-pin{
+ position:absolute;z-index:1;transform:translate(-50%,-50%);pointer-events:auto;touch-action:manipulation;
+ border:1px solid #80a7c1;border-radius:7px;background:#15527d;color:#fff;
+ box-shadow:0 1px 3px #09294150;font:700 11px/1.15 "Segoe UI",system-ui,sans-serif;
+ letter-spacing:.25px;min-height:30px;padding:4px 7px;white-space:nowrap;user-select:none
+}
+.rack-number{width:50px;min-height:24px}
+.rack-number::before{content:"Kệ "}
+.rack-pin:hover,.rack-pin:focus-visible{background:#086ca5;color:white;border-color:white}
+.rack-pin.target{border-color:#fbd46a;box-shadow:0 0 0 2px #fbd46a}
+@media(max-width:1100px){
+ .rack-pin{white-space:normal;width:78px;min-height:24px;padding:3px;letter-spacing:0}
+ .rack-number{width:31px}
+ .rack-number::before{content:none}
+}
