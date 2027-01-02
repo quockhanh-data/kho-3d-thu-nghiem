@@ -1,7 +1,8 @@
 // Relative dimensions estimated from the entrance walkthrough. +x right, +z toward entrance.
 // IDs are drawing references only. No item or warehouse rack codes are assigned.
 // Kho 2 doubleBins: match rack A outer proportions, including .11 posts on both axes.
-const rackLength=2.54,rackWidth=rackLength*(1.45+.11)/(8.05+.11),pitch=2.05,first=2.85
+const rackLength=2.54,scaleA=rackLength/(8.05+.11)
+const rackWidth=(1.45+.11)*scaleA,pitch=3.40*scaleA,first=2.85
 const roman=['I','II','III','IV','V','VI','VII','VIII','IX']
 export const room={left:-6.55,right:first+roman.length*pitch,front:3.2,back:-3.2,door:0}
 export const start=[0,3.1]
